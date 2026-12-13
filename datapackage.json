@@ -288,7 +288,7 @@
             "y": "v",
             "text": "t",
             "dx": 6,
-            "dy": -6,
+            "dy": 6,
             "textAnchor": "start",
             "fontSize": 11,
             "fill": "#111827"
@@ -342,7 +342,7 @@
             "y": "v",
             "text": "t",
             "dx": 6,
-            "dy": 6,
+            "dy": -6,
             "textAnchor": "start",
             "fontSize": 11,
             "fill": "#7c3aed"
