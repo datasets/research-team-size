@@ -1,0 +1,390 @@
+{
+  "name": "research-team-size",
+  "title": "Research Team Size: Journal Articles by Number of Authors, by Field, 1950-2025",
+  "description": "Single-author papers have gone from the norm to a minority in almost every field. In 1950 most journal articles with recorded authors had one author: 64% in physics, 63% in medicine, 89% in mathematics. By 2025 the shares were 16%, 12% and 27%, and about 12% of medicine articles had more than ten authors. The humanities remain mostly single-authored, at 71%. Counts of journal articles by number of authors for 26 fields and every year from 1950 to 2025, from OpenAlex, the open catalogue of scholarly works.",
+  "status": "structured",
+  "version": "2026.12.0",
+  "keywords": [
+    "research team size",
+    "co-authorship",
+    "number of authors",
+    "single-author papers",
+    "team science",
+    "scientific collaboration",
+    "OpenAlex",
+    "scholarly publishing",
+    "authorship trends",
+    "hyperauthorship"
+  ],
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero: OpenAlex data is released to the public domain under CC0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenAlex works API (OurResearch), journal articles grouped by publication year and number of authors, retrieved 13 December 2026",
+      "path": "https://api.openalex.org/works"
+    },
+    {
+      "title": "OpenAlex documentation",
+      "path": "https://docs.openalex.org/"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-13"
+  },
+  "resources": [
+    {
+      "path": "data/team-size.csv",
+      "name": "team-size",
+      "title": "Share of articles by number of authors, by field and year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "field",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "field",
+            "type": "string",
+            "description": "OpenAlex field of the article's primary topic (26 fields), or \"All fields\" for every article, including those without a primary topic."
+          },
+          {
+            "name": "domain",
+            "type": "string",
+            "description": "OpenAlex domain the field belongs to (Health, Life, Physical or Social Sciences); empty for All fields."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Publication year."
+          },
+          {
+            "name": "articles",
+            "type": "integer",
+            "description": "Works published that year that OpenAlex classifies as type article (reviews, letters and other journal content have their own types)."
+          },
+          {
+            "name": "articles_with_authors",
+            "type": "integer",
+            "description": "Articles with at least one author recorded; the shares below are of these."
+          },
+          {
+            "name": "one_author_pct",
+            "type": "number",
+            "description": "Share of articles with exactly one author among articles with at least one recorded author, percent."
+          },
+          {
+            "name": "two_or_three_pct",
+            "type": "number",
+            "description": "Share with two or three authors among articles with at least one recorded author, percent."
+          },
+          {
+            "name": "four_to_ten_pct",
+            "type": "number",
+            "description": "Share with four to ten authors among articles with at least one recorded author, percent."
+          },
+          {
+            "name": "eleven_plus_pct",
+            "type": "number",
+            "description": "Share with eleven or more authors among articles with at least one recorded author, percent."
+          },
+          {
+            "name": "median_authors",
+            "type": "string",
+            "description": "Median number of authors per article with recorded authors: the middle article, or the mean of the two middle articles (hence values such as 3.5); \"11+\" if the median falls among articles with eleven or more authors."
+          },
+          {
+            "name": "no_author_data_pct",
+            "type": "number",
+            "description": "Share of all articles that year with no author recorded in OpenAlex, percent."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/single-author-share.csv",
+      "name": "single-author-share",
+      "title": "Share of articles with a single author, selected fields, 1950-2025",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Publication year."
+          },
+          {
+            "name": "all_fields",
+            "type": "number",
+            "description": "Share of All fields articles with exactly one author, percent."
+          },
+          {
+            "name": "physics",
+            "type": "number",
+            "description": "Share of Physics and Astronomy articles with exactly one author, percent."
+          },
+          {
+            "name": "medicine",
+            "type": "number",
+            "description": "Share of Medicine articles with exactly one author, percent."
+          },
+          {
+            "name": "mathematics",
+            "type": "number",
+            "description": "Share of Mathematics articles with exactly one author, percent."
+          },
+          {
+            "name": "economics",
+            "type": "number",
+            "description": "Share of Economics, Econometrics and Finance articles with exactly one author, percent."
+          },
+          {
+            "name": "arts_humanities",
+            "type": "number",
+            "description": "Share of Arts and Humanities articles with exactly one author, percent."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/articles-by-authors.csv",
+      "name": "articles-by-authors",
+      "title": "Journal articles by number of authors, field and year (counts)",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "field",
+          "year",
+          "authors"
+        ],
+        "fields": [
+          {
+            "name": "field",
+            "type": "string",
+            "description": "OpenAlex field of the article's primary topic (26 fields), or \"All fields\" for every article, including those without a primary topic."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Publication year."
+          },
+          {
+            "name": "authors",
+            "type": "string",
+            "description": "Number of authors: 0 (none recorded), 1 to 10, or 11+.",
+            "constraints": {
+              "enum": [
+                "0",
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8",
+                "9",
+                "10",
+                "11+"
+              ]
+            }
+          },
+          {
+            "name": "articles",
+            "type": "integer",
+            "description": "Journal articles with that number of authors."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "single-author",
+      "title": "Single-author articles are a minority in 25 of 26 fields in 2025; the humanities are the exception",
+      "resourceName": "single-author-share",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 44,
+        "marginRight": 110,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            0,
+            100
+          ],
+          "label": "Single-author articles, % of those with recorded authors"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "all_fields",
+            "stroke": "#111827",
+            "strokeWidth": 2.5
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "physics",
+            "stroke": "#1d4ed8",
+            "strokeWidth": 1.5
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "medicine",
+            "stroke": "#b91c1c",
+            "strokeWidth": 1.5
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "mathematics",
+            "stroke": "#7c3aed",
+            "strokeWidth": 1.5
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "economics",
+            "stroke": "#047857",
+            "strokeWidth": 1.5
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "arts_humanities",
+            "stroke": "#b45309",
+            "strokeWidth": 1.5
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "v": 25.3,
+                "t": "All fields 25%"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "t",
+            "dx": 6,
+            "dy": -6,
+            "textAnchor": "start",
+            "fontSize": 11,
+            "fill": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "v": 16.4,
+                "t": "Physics 16%"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "t",
+            "dx": 6,
+            "dy": 0,
+            "textAnchor": "start",
+            "fontSize": 11,
+            "fill": "#1d4ed8"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "v": 11.7,
+                "t": "Medicine 12%"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "t",
+            "dx": 6,
+            "dy": 4,
+            "textAnchor": "start",
+            "fontSize": 11,
+            "fill": "#b91c1c"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "v": 26.8,
+                "t": "Maths 27%"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "t",
+            "dx": 6,
+            "dy": 6,
+            "textAnchor": "start",
+            "fontSize": 11,
+            "fill": "#7c3aed"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "v": 36.3,
+                "t": "Economics 36%"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "t",
+            "dx": 6,
+            "dy": 0,
+            "textAnchor": "start",
+            "fontSize": 11,
+            "fill": "#047857"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "v": 70.8,
+                "t": "Humanities 71%"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "t",
+            "dx": 6,
+            "dy": 0,
+            "textAnchor": "start",
+            "fontSize": 11,
+            "fill": "#b45309"
+          }
+        ]
+      }
+    }
+  ]
+}

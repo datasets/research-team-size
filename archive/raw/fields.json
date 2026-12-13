@@ -1,0 +1,132 @@
+[
+ {
+  "id": "https://openalex.org/fields/33",
+  "display_name": "Social Sciences",
+  "domain": "Social Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/27",
+  "display_name": "Medicine",
+  "domain": "Health Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/12",
+  "display_name": "Arts and Humanities",
+  "domain": "Social Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/11",
+  "display_name": "Agricultural and Biological Sciences",
+  "domain": "Life Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/22",
+  "display_name": "Engineering",
+  "domain": "Physical Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/17",
+  "display_name": "Computer Science",
+  "domain": "Physical Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/23",
+  "display_name": "Environmental Science",
+  "domain": "Physical Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/14",
+  "display_name": "Business, Management and Accounting",
+  "domain": "Social Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/13",
+  "display_name": "Biochemistry, Genetics and Molecular Biology",
+  "domain": "Life Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/31",
+  "display_name": "Physics and Astronomy",
+  "domain": "Physical Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/19",
+  "display_name": "Earth and Planetary Sciences",
+  "domain": "Physical Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/20",
+  "display_name": "Economics, Econometrics and Finance",
+  "domain": "Social Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/16",
+  "display_name": "Chemistry",
+  "domain": "Physical Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/25",
+  "display_name": "Materials Science",
+  "domain": "Physical Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/32",
+  "display_name": "Psychology",
+  "domain": "Social Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/26",
+  "display_name": "Mathematics",
+  "domain": "Physical Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/28",
+  "display_name": "Neuroscience",
+  "domain": "Life Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/24",
+  "display_name": "Immunology and Microbiology",
+  "domain": "Life Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/36",
+  "display_name": "Health Professions",
+  "domain": "Health Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/21",
+  "display_name": "Energy",
+  "domain": "Physical Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/18",
+  "display_name": "Decision Sciences",
+  "domain": "Social Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/29",
+  "display_name": "Nursing",
+  "domain": "Health Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/35",
+  "display_name": "Dentistry",
+  "domain": "Health Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/30",
+  "display_name": "Pharmacology, Toxicology and Pharmaceutics",
+  "domain": "Life Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/15",
+  "display_name": "Chemical Engineering",
+  "domain": "Physical Sciences"
+ },
+ {
+  "id": "https://openalex.org/fields/34",
+  "display_name": "Veterinary",
+  "domain": "Health Sciences"
+ }
+]

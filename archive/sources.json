@@ -1,0 +1,16 @@
+{
+  "retrieved": "2026-12-13",
+  "api": "https://api.openalex.org",
+  "files": [
+    {
+      "name": "raw/counts.json",
+      "bytes": 333006,
+      "sha256": "7dcce4234972bb7f06dcf5072f3a780db1038b931722be7ef107e01aad36e07c"
+    },
+    {
+      "name": "raw/fields.json",
+      "bytes": 3143,
+      "sha256": "8a6a0fa8ebbc5ff8b951150928ef4b31e2f678ca3b4eafd17c8faebc201f6a21"
+    }
+  ]
+}

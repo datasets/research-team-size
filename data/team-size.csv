@@ -1,0 +1,2053 @@
+field,domain,year,articles,articles_with_authors,one_author_pct,two_or_three_pct,four_to_ten_pct,eleven_plus_pct,median_authors,no_author_data_pct
+All fields,,1950,240115,212623,69.9,26.9,3.1,0.1,1,11.4
+All fields,,1951,246994,217808,68.2,28.2,3.5,0.1,1,11.8
+All fields,,1952,256954,226842,67.7,28.5,3.7,0.1,1,11.7
+All fields,,1953,268137,237834,66.4,29.6,3.9,0.1,1,11.3
+All fields,,1954,275095,245206,65.9,29.9,4.2,0.1,1,10.9
+All fields,,1955,281877,251261,65.1,30.5,4.4,0.1,1,10.9
+All fields,,1956,287348,256117,64.1,30.9,4.9,0.1,1,10.9
+All fields,,1957,303698,269888,63.6,31.3,5.0,0.1,1,11.1
+All fields,,1958,316803,283769,63.3,31.4,5.2,0.2,1,10.4
+All fields,,1959,335481,302424,62.7,31.6,5.5,0.1,1,9.9
+All fields,,1960,380908,346676,62.5,31.8,5.5,0.2,1,9.0
+All fields,,1961,372527,338689,61.0,32.9,5.9,0.2,1,9.1
+All fields,,1962,390416,355104,60.0,33.5,6.4,0.2,1,9.0
+All fields,,1963,424565,383916,58.7,34.4,6.8,0.1,1,9.6
+All fields,,1964,449863,411726,57.4,35.3,7.1,0.2,1,8.5
+All fields,,1965,487651,450797,57.5,35.0,7.3,0.2,1,7.6
+All fields,,1966,518984,475928,56.8,35.4,7.7,0.2,1,8.3
+All fields,,1967,553928,512447,55.7,36.0,8.1,0.2,1,7.5
+All fields,,1968,593648,550827,55.1,36.4,8.4,0.2,1,7.2
+All fields,,1969,618024,576490,54.6,36.5,8.7,0.2,1,6.7
+All fields,,1970,696485,654946,54.8,36.3,8.7,0.2,1,6.0
+All fields,,1971,660446,619182,53.1,37.3,9.5,0.2,1,6.2
+All fields,,1972,682806,640047,52.6,37.5,9.7,0.2,1,6.3
+All fields,,1973,694406,651884,51.6,37.7,10.5,0.2,1,6.1
+All fields,,1974,706516,664148,50.7,37.8,11.3,0.2,1,6.0
+All fields,,1975,736729,693529,49.3,38.5,12.0,0.2,2,5.9
+All fields,,1976,756582,713698,48.6,38.5,12.7,0.3,2,5.7
+All fields,,1977,788477,743832,47.5,38.7,13.5,0.3,2,5.7
+All fields,,1978,824032,777937,47.0,38.5,14.1,0.3,2,5.6
+All fields,,1979,851968,804546,47.0,38.1,14.5,0.3,2,5.6
+All fields,,1980,942912,896084,46.4,38.3,15.0,0.3,2,5.0
+All fields,,1981,921257,874326,45.4,37.9,16.3,0.4,2,5.1
+All fields,,1982,949606,902073,45.0,37.5,17.0,0.5,2,5.0
+All fields,,1983,983217,934006,44.6,37.2,17.7,0.4,2,5.0
+All fields,,1984,1014603,964613,43.7,37.4,18.5,0.4,2,4.9
+All fields,,1985,1057255,1005211,43.1,37.2,19.3,0.4,2,4.9
+All fields,,1986,1099735,1044532,42.7,36.9,19.9,0.5,2,5.0
+All fields,,1987,1146745,1088996,42.2,36.4,20.9,0.5,2,5.0
+All fields,,1988,1200783,1142460,41.9,36.1,21.5,0.5,2,4.9
+All fields,,1989,1260590,1202345,41.5,36.0,22.0,0.6,2,4.6
+All fields,,1990,1380448,1321877,41.6,36.1,21.8,0.5,2,4.2
+All fields,,1991,1350609,1291139,41.3,35.6,22.6,0.6,2,4.4
+All fields,,1992,1412492,1351318,41.4,35.0,23.0,0.6,2,4.3
+All fields,,1993,1469709,1407488,40.8,35.0,23.5,0.7,2,4.2
+All fields,,1994,1554705,1491818,41.1,34.6,23.6,0.7,2,4.0
+All fields,,1995,1631720,1568258,41.0,34.0,24.3,0.8,2,3.9
+All fields,,1996,1749645,1682540,41.9,33.2,24.0,0.9,2,3.8
+All fields,,1997,1822810,1753369,42.1,32.8,24.2,0.9,2,3.8
+All fields,,1998,1905761,1835599,42.2,32.5,24.2,1.0,2,3.7
+All fields,,1999,2020921,1947563,43.6,31.5,23.9,1.0,2,3.6
+All fields,,2000,2300741,2224108,45.6,30.5,23.0,1.0,2,3.3
+All fields,,2001,2403871,2323314,47.1,29.2,22.7,1.0,2,3.4
+All fields,,2002,2606774,2520712,47.7,28.6,22.6,1.1,2,3.3
+All fields,,2003,2822649,2731319,47.7,28.2,22.9,1.2,2,3.2
+All fields,,2004,3051204,2962048,47.7,27.5,23.5,1.2,2,2.9
+All fields,,2005,3301006,3206274,47.9,27.3,23.5,1.3,2,2.9
+All fields,,2006,3572153,3475565,47.8,27.3,23.5,1.4,2,2.7
+All fields,,2007,3794943,3696215,48.8,26.5,23.3,1.4,2,2.6
+All fields,,2008,4088446,3966417,48.8,26.2,23.4,1.5,2,3.0
+All fields,,2009,4357313,4254680,48.4,26.5,23.6,1.5,2,2.4
+All fields,,2010,4624479,4525364,47.9,26.5,24.0,1.6,2,2.1
+All fields,,2011,4912124,4815816,47.3,26.7,24.3,1.7,2,2.0
+All fields,,2012,5079750,4976964,45.7,27.4,25.1,1.8,2,2.0
+All fields,,2013,5297319,5199869,43.9,28.2,26.0,1.9,2,1.8
+All fields,,2014,5448212,5349666,42.3,28.7,26.9,2.1,2,1.8
+All fields,,2015,5491852,5388249,41.2,29.2,27.3,2.2,2,1.9
+All fields,,2016,5439328,5326244,37.0,30.3,30.1,2.5,2,2.1
+All fields,,2017,5211287,5104194,35.4,31.0,30.8,2.8,2,2.1
+All fields,,2018,5237420,5127590,33.6,31.5,32.0,2.9,2,2.1
+All fields,,2019,5493918,5349154,32.5,31.7,32.7,3.1,2,2.6
+All fields,,2020,5783806,5666661,30.5,31.8,34.1,3.5,3,2.0
+All fields,,2021,5580713,5466418,26.8,32.2,36.8,4.2,3,2.0
+All fields,,2022,5237538,5104309,23.2,32.4,39.7,4.6,3,2.5
+All fields,,2023,5564908,5380590,23.7,32.8,39.0,4.5,3,3.3
+All fields,,2024,6089401,5954648,23.3,32.4,39.6,4.7,3,2.2
+All fields,,2025,7065458,6927761,25.3,31.7,38.4,4.7,3,1.9
+Agricultural and Biological Sciences,Life Sciences,1950,23322,22317,70.9,26.6,2.4,0.1,1,4.3
+Agricultural and Biological Sciences,Life Sciences,1951,15434,14447,64.6,31.8,3.4,0.1,1,6.4
+Agricultural and Biological Sciences,Life Sciences,1952,16407,15444,64.6,31.6,3.6,0.1,1,5.9
+Agricultural and Biological Sciences,Life Sciences,1953,17590,16512,62.8,32.9,4.1,0.1,1,6.1
+Agricultural and Biological Sciences,Life Sciences,1954,17986,16911,62.0,33.7,4.3,0.0,1,6.0
+Agricultural and Biological Sciences,Life Sciences,1955,18164,17203,60.6,35.0,4.2,0.1,1,5.3
+Agricultural and Biological Sciences,Life Sciences,1956,18879,18004,59.8,35.4,4.6,0.1,1,4.6
+Agricultural and Biological Sciences,Life Sciences,1957,19568,18670,59.1,35.9,4.9,0.1,1,4.6
+Agricultural and Biological Sciences,Life Sciences,1958,20799,19886,59.1,35.6,5.2,0.1,1,4.4
+Agricultural and Biological Sciences,Life Sciences,1959,21652,20785,57.8,36.6,5.6,0.1,1,4.0
+Agricultural and Biological Sciences,Life Sciences,1960,39688,38653,62.4,33.7,3.9,0.0,1,2.6
+Agricultural and Biological Sciences,Life Sciences,1961,23897,22966,58.2,36.5,5.2,0.1,1,3.9
+Agricultural and Biological Sciences,Life Sciences,1962,24995,23967,56.7,37.6,5.6,0.1,1,4.1
+Agricultural and Biological Sciences,Life Sciences,1963,26189,25132,55.9,38.3,5.7,0.1,1,4.0
+Agricultural and Biological Sciences,Life Sciences,1964,27004,26061,53.4,40.3,6.3,0.1,1,3.5
+Agricultural and Biological Sciences,Life Sciences,1965,30028,29051,54.6,38.7,6.7,0.1,1,3.3
+Agricultural and Biological Sciences,Life Sciences,1966,31321,30229,53.6,39.9,6.4,0.1,1,3.5
+Agricultural and Biological Sciences,Life Sciences,1967,32295,31248,52.3,40.8,6.8,0.1,1,3.2
+Agricultural and Biological Sciences,Life Sciences,1968,33393,32409,51.5,41.4,7.0,0.1,1,2.9
+Agricultural and Biological Sciences,Life Sciences,1969,34904,33943,50.0,42.6,7.3,0.1,2,2.8
+Agricultural and Biological Sciences,Life Sciences,1970,64600,63617,51.6,42.0,6.4,0.1,1,1.5
+Agricultural and Biological Sciences,Life Sciences,1971,37374,36364,47.7,44.2,8.0,0.1,2,2.7
+Agricultural and Biological Sciences,Life Sciences,1972,36925,36012,46.5,45.2,8.1,0.1,2,2.5
+Agricultural and Biological Sciences,Life Sciences,1973,37338,36428,46.2,45.3,8.4,0.1,2,2.4
+Agricultural and Biological Sciences,Life Sciences,1974,37776,36951,44.5,46.2,9.1,0.1,2,2.2
+Agricultural and Biological Sciences,Life Sciences,1975,39316,38511,43.5,46.6,9.7,0.1,2,2.0
+Agricultural and Biological Sciences,Life Sciences,1976,41213,40427,42.9,47.2,9.8,0.1,2,1.9
+Agricultural and Biological Sciences,Life Sciences,1977,42725,41894,41.8,47.7,10.3,0.1,2,1.9
+Agricultural and Biological Sciences,Life Sciences,1978,44465,43567,41.0,48.0,10.9,0.1,2,2.0
+Agricultural and Biological Sciences,Life Sciences,1979,46853,45963,40.7,47.9,11.3,0.1,2,1.9
+Agricultural and Biological Sciences,Life Sciences,1980,83733,82794,40.8,47.6,11.4,0.1,2,1.1
+Agricultural and Biological Sciences,Life Sciences,1981,51414,50550,39.2,48.5,12.1,0.2,2,1.7
+Agricultural and Biological Sciences,Life Sciences,1982,53145,52361,38.3,48.9,12.6,0.2,2,1.5
+Agricultural and Biological Sciences,Life Sciences,1983,55129,54303,37.6,48.9,13.4,0.1,2,1.5
+Agricultural and Biological Sciences,Life Sciences,1984,57851,56887,37.1,49.1,13.7,0.1,2,1.7
+Agricultural and Biological Sciences,Life Sciences,1985,59266,58377,36.8,48.8,14.3,0.1,2,1.5
+Agricultural and Biological Sciences,Life Sciences,1986,62605,61709,35.8,49.1,14.9,0.2,2,1.4
+Agricultural and Biological Sciences,Life Sciences,1987,64021,63120,34.8,49.1,16.0,0.1,2,1.4
+Agricultural and Biological Sciences,Life Sciences,1988,67474,66482,33.3,49.5,17.0,0.1,2,1.5
+Agricultural and Biological Sciences,Life Sciences,1989,70882,70001,32.9,49.4,17.6,0.1,2,1.2
+Agricultural and Biological Sciences,Life Sciences,1990,107396,106530,32.8,49.1,17.9,0.1,2,0.8
+Agricultural and Biological Sciences,Life Sciences,1991,75105,74166,32.3,48.5,19.0,0.2,2,1.3
+Agricultural and Biological Sciences,Life Sciences,1992,80555,79675,32.5,47.8,19.5,0.2,2,1.1
+Agricultural and Biological Sciences,Life Sciences,1993,84246,83271,31.9,47.3,20.5,0.2,2,1.2
+Agricultural and Biological Sciences,Life Sciences,1994,88750,87831,31.5,47.1,21.2,0.2,2,1.0
+Agricultural and Biological Sciences,Life Sciences,1995,91135,90214,30.6,46.7,22.5,0.2,2,1.0
+Agricultural and Biological Sciences,Life Sciences,1996,96234,95230,31.2,45.4,23.2,0.3,2,1.0
+Agricultural and Biological Sciences,Life Sciences,1997,99707,98569,30.5,45.0,24.2,0.3,2,1.1
+Agricultural and Biological Sciences,Life Sciences,1998,106844,105805,29.8,44.4,25.4,0.3,2,1.0
+Agricultural and Biological Sciences,Life Sciences,1999,111562,110533,31.7,42.8,25.2,0.3,2,0.9
+Agricultural and Biological Sciences,Life Sciences,2000,150830,149629,31.6,41.7,26.3,0.4,2,0.8
+Agricultural and Biological Sciences,Life Sciences,2001,133207,132109,34.2,39.1,26.3,0.5,2,0.8
+Agricultural and Biological Sciences,Life Sciences,2002,142482,141293,34.1,37.5,27.8,0.6,2,0.8
+Agricultural and Biological Sciences,Life Sciences,2003,149989,148918,33.8,36.9,28.7,0.6,2,0.7
+Agricultural and Biological Sciences,Life Sciences,2004,161470,160284,32.8,36.4,30.0,0.7,2,0.7
+Agricultural and Biological Sciences,Life Sciences,2005,176195,174937,33.1,35.5,30.7,0.7,2,0.7
+Agricultural and Biological Sciences,Life Sciences,2006,189371,188000,33.5,35.1,30.5,0.9,2,0.7
+Agricultural and Biological Sciences,Life Sciences,2007,201545,200085,34.5,32.7,32.0,0.8,2,0.7
+Agricultural and Biological Sciences,Life Sciences,2008,216714,215153,35.1,31.8,32.2,0.9,2,0.7
+Agricultural and Biological Sciences,Life Sciences,2009,246370,244565,32.0,32.5,34.5,0.9,3,0.7
+Agricultural and Biological Sciences,Life Sciences,2010,260592,258719,31.1,32.1,35.8,1.0,3,0.7
+Agricultural and Biological Sciences,Life Sciences,2011,266322,264760,34.6,30.1,34.3,1.1,3,0.6
+Agricultural and Biological Sciences,Life Sciences,2012,272598,271038,32.1,30.6,36.0,1.2,3,0.6
+Agricultural and Biological Sciences,Life Sciences,2013,284381,282456,29.7,31.6,37.4,1.3,3,0.7
+Agricultural and Biological Sciences,Life Sciences,2014,289626,287219,27.3,32.3,38.9,1.5,3,0.8
+Agricultural and Biological Sciences,Life Sciences,2015,292777,290384,24.8,32.8,40.7,1.6,3,0.8
+Agricultural and Biological Sciences,Life Sciences,2016,289583,286791,20.2,33.4,44.6,1.9,3,1.0
+Agricultural and Biological Sciences,Life Sciences,2017,281191,278135,18.3,34.3,45.2,2.1,3,1.1
+Agricultural and Biological Sciences,Life Sciences,2018,288205,285464,17.1,33.8,46.8,2.4,3,1.0
+Agricultural and Biological Sciences,Life Sciences,2019,296272,293177,16.0,32.9,48.3,2.7,4,1.0
+Agricultural and Biological Sciences,Life Sciences,2020,312808,309275,14.1,32.6,50.3,3.0,4,1.1
+Agricultural and Biological Sciences,Life Sciences,2021,298988,295368,12.8,31.9,51.7,3.6,4,1.2
+Agricultural and Biological Sciences,Life Sciences,2022,289616,282221,10.5,30.3,54.6,4.5,4,2.6
+Agricultural and Biological Sciences,Life Sciences,2023,296371,292921,10.9,30.6,53.9,4.7,4,1.2
+Agricultural and Biological Sciences,Life Sciences,2024,329600,325514,10.4,28.9,55.7,4.9,4,1.2
+Agricultural and Biological Sciences,Life Sciences,2025,381166,376977,11.3,28.0,55.4,5.3,4,1.1
+Arts and Humanities,Social Sciences,1950,26580,23903,83.8,15.0,1.1,0.1,1,10.1
+Arts and Humanities,Social Sciences,1951,27091,24327,83.4,15.5,1.1,0.1,1,10.2
+Arts and Humanities,Social Sciences,1952,27436,24481,83.6,15.2,1.0,0.1,1,10.8
+Arts and Humanities,Social Sciences,1953,28224,25341,82.4,16.4,1.2,0.1,1,10.2
+Arts and Humanities,Social Sciences,1954,29256,26464,82.9,15.9,1.1,0.1,1,9.5
+Arts and Humanities,Social Sciences,1955,29396,26612,82.5,16.1,1.2,0.1,1,9.5
+Arts and Humanities,Social Sciences,1956,29469,26594,83.4,15.2,1.2,0.1,1,9.8
+Arts and Humanities,Social Sciences,1957,31035,27925,83.3,15.0,1.3,0.4,1,10.0
+Arts and Humanities,Social Sciences,1958,32562,29623,82.7,15.4,1.5,0.4,1,9.0
+Arts and Humanities,Social Sciences,1959,33664,30684,82.4,15.8,1.5,0.3,1,8.9
+Arts and Humanities,Social Sciences,1960,35199,32278,83.4,14.8,1.5,0.3,1,8.3
+Arts and Humanities,Social Sciences,1961,36063,32839,82.4,15.6,1.6,0.4,1,8.9
+Arts and Humanities,Social Sciences,1962,37240,34077,82.5,15.5,1.7,0.3,1,8.5
+Arts and Humanities,Social Sciences,1963,38857,35392,83.8,14.6,1.3,0.3,1,8.9
+Arts and Humanities,Social Sciences,1964,40106,36634,82.8,15.6,1.4,0.2,1,8.7
+Arts and Humanities,Social Sciences,1965,42244,38816,82.6,15.6,1.5,0.2,1,8.1
+Arts and Humanities,Social Sciences,1966,43044,39615,83.0,15.2,1.6,0.2,1,8.0
+Arts and Humanities,Social Sciences,1967,44835,41442,83.6,14.4,1.8,0.2,1,7.6
+Arts and Humanities,Social Sciences,1968,48920,45268,81.6,16.4,1.8,0.2,1,7.5
+Arts and Humanities,Social Sciences,1969,48699,45483,82.1,16.0,1.8,0.2,1,6.6
+Arts and Humanities,Social Sciences,1970,55791,52749,83.4,14.7,1.7,0.2,1,5.5
+Arts and Humanities,Social Sciences,1971,51832,48900,82.6,15.4,1.8,0.2,1,5.7
+Arts and Humanities,Social Sciences,1972,53653,50583,83.2,15.0,1.6,0.2,1,5.7
+Arts and Humanities,Social Sciences,1973,57424,54492,83.2,15.0,1.6,0.2,1,5.1
+Arts and Humanities,Social Sciences,1974,58053,55042,83.7,14.6,1.5,0.2,1,5.2
+Arts and Humanities,Social Sciences,1975,60045,57099,82.6,15.4,1.8,0.2,1,4.9
+Arts and Humanities,Social Sciences,1976,62949,59752,82.4,15.6,1.8,0.2,1,5.1
+Arts and Humanities,Social Sciences,1977,64386,61404,81.6,16.5,1.8,0.2,1,4.6
+Arts and Humanities,Social Sciences,1978,66932,64028,82.0,16.0,1.9,0.1,1,4.3
+Arts and Humanities,Social Sciences,1979,69672,66937,82.3,15.8,1.8,0.1,1,3.9
+Arts and Humanities,Social Sciences,1980,75454,72652,82.6,15.5,1.7,0.2,1,3.7
+Arts and Humanities,Social Sciences,1981,75036,72509,82.6,15.3,1.9,0.1,1,3.4
+Arts and Humanities,Social Sciences,1982,77076,74682,83.0,15.1,1.8,0.1,1,3.1
+Arts and Humanities,Social Sciences,1983,80790,78315,83.3,14.8,1.8,0.1,1,3.1
+Arts and Humanities,Social Sciences,1984,83424,80834,83.5,14.8,1.6,0.1,1,3.1
+Arts and Humanities,Social Sciences,1985,85742,83231,83.4,14.8,1.7,0.1,1,2.9
+Arts and Humanities,Social Sciences,1986,90475,87709,83.4,14.7,1.7,0.1,1,3.1
+Arts and Humanities,Social Sciences,1987,92699,89930,83.9,14.3,1.7,0.1,1,3.0
+Arts and Humanities,Social Sciences,1988,94706,92311,83.7,14.5,1.7,0.1,1,2.5
+Arts and Humanities,Social Sciences,1989,102319,99859,83.8,14.3,1.8,0.1,1,2.4
+Arts and Humanities,Social Sciences,1990,106819,104307,83.8,14.4,1.7,0.1,1,2.4
+Arts and Humanities,Social Sciences,1991,110187,107560,83.8,14.3,1.7,0.1,1,2.4
+Arts and Humanities,Social Sciences,1992,116261,113581,83.5,14.7,1.7,0.1,1,2.3
+Arts and Humanities,Social Sciences,1993,123464,121043,84.5,13.6,1.8,0.1,1,2.0
+Arts and Humanities,Social Sciences,1994,133394,130915,84.6,13.6,1.7,0.1,1,1.9
+Arts and Humanities,Social Sciences,1995,138437,135836,84.6,13.5,1.8,0.1,1,1.9
+Arts and Humanities,Social Sciences,1996,149057,146452,85.0,13.3,1.7,0.1,1,1.7
+Arts and Humanities,Social Sciences,1997,160735,157949,85.1,13.1,1.7,0.1,1,1.7
+Arts and Humanities,Social Sciences,1998,169009,165917,85.2,13.0,1.7,0.1,1,1.8
+Arts and Humanities,Social Sciences,1999,185567,182246,86.3,12.0,1.6,0.1,1,1.8
+Arts and Humanities,Social Sciences,2000,200609,197133,86.1,12.3,1.5,0.1,1,1.7
+Arts and Humanities,Social Sciences,2001,214998,211300,87.0,11.4,1.5,0.1,1,1.7
+Arts and Humanities,Social Sciences,2002,239581,235178,87.2,11.3,1.4,0.1,1,1.8
+Arts and Humanities,Social Sciences,2003,256290,252545,87.6,10.9,1.4,0.1,1,1.5
+Arts and Humanities,Social Sciences,2004,275784,271964,87.8,10.7,1.4,0.1,1,1.4
+Arts and Humanities,Social Sciences,2005,299921,295837,87.7,10.7,1.5,0.1,1,1.4
+Arts and Humanities,Social Sciences,2006,322127,317862,87.4,10.9,1.5,0.1,1,1.3
+Arts and Humanities,Social Sciences,2007,356027,351429,87.5,10.8,1.5,0.1,1,1.3
+Arts and Humanities,Social Sciences,2008,384989,378866,87.2,11.1,1.5,0.1,1,1.6
+Arts and Humanities,Social Sciences,2009,417394,412121,87.1,11.3,1.5,0.1,1,1.3
+Arts and Humanities,Social Sciences,2010,447555,442345,86.6,11.5,1.7,0.2,1,1.2
+Arts and Humanities,Social Sciences,2011,466397,459288,86.0,12.2,1.7,0.1,1,1.5
+Arts and Humanities,Social Sciences,2012,484037,479190,85.2,12.9,1.8,0.1,1,1.0
+Arts and Humanities,Social Sciences,2013,497766,492771,84.5,13.5,1.9,0.1,1,1.0
+Arts and Humanities,Social Sciences,2014,515299,508996,83.5,14.4,2.0,0.1,1,1.2
+Arts and Humanities,Social Sciences,2015,534128,526932,82.8,14.9,2.2,0.2,1,1.3
+Arts and Humanities,Social Sciences,2016,502410,495998,80.9,16.3,2.6,0.2,1,1.3
+Arts and Humanities,Social Sciences,2017,456222,450076,80.6,16.6,2.7,0.2,1,1.3
+Arts and Humanities,Social Sciences,2018,454339,448049,79.6,17.5,2.7,0.2,1,1.4
+Arts and Humanities,Social Sciences,2019,463559,454066,77.6,19.2,3.0,0.2,1,2.0
+Arts and Humanities,Social Sciences,2020,462140,455074,76.5,20.1,3.2,0.2,1,1.5
+Arts and Humanities,Social Sciences,2021,415567,409250,73.8,22.2,3.8,0.2,1,1.5
+Arts and Humanities,Social Sciences,2022,367674,360316,72.1,23.6,4.1,0.2,1,2.0
+Arts and Humanities,Social Sciences,2023,391242,383416,70.2,24.9,4.7,0.2,1,2.0
+Arts and Humanities,Social Sciences,2024,418076,411755,68.4,26.0,5.4,0.2,1,1.5
+Arts and Humanities,Social Sciences,2025,558291,543014,70.8,23.7,5.3,0.2,1,2.7
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1950,8147,7924,55.3,39.7,5.0,0.0,1,2.7
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1951,7830,7561,50.8,43.9,5.3,0.0,1,3.4
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1952,8943,8616,50.3,43.6,6.1,0.0,1,3.7
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1953,9714,9408,50.9,43.2,5.8,0.0,1,3.2
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1954,10207,9924,48.9,44.3,6.8,0.0,2,2.8
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1955,10577,10239,48.7,44.6,6.7,0.0,2,3.2
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1956,11251,10980,47.4,45.3,7.2,0.1,2,2.4
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1957,11874,11581,46.3,46.1,7.6,0.0,2,2.5
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1958,12428,12164,46.0,46.1,7.9,0.0,2,2.1
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1959,13913,13646,46.8,45.0,8.1,0.1,2,1.9
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1960,16554,16277,46.4,45.9,7.6,0.0,2,1.7
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1961,16238,15945,44.2,47.9,7.9,0.1,2,1.8
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1962,17285,16998,42.3,48.7,8.9,0.1,2,1.7
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1963,19508,19029,40.6,49.5,9.8,0.0,2,2.5
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1964,20944,20595,39.1,51.0,9.9,0.0,2,1.7
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1965,22449,22090,38.4,51.2,10.3,0.1,2,1.6
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1966,23957,23520,37.0,52.4,10.6,0.0,2,1.8
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1967,26748,26325,36.3,52.8,10.9,0.1,2,1.6
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1968,28264,27808,34.9,53.5,11.6,0.0,2,1.6
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1969,30562,30101,33.2,54.9,11.9,0.1,2,1.5
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1970,34079,33640,33.3,54.4,12.3,0.0,2,1.3
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1971,33082,32616,29.9,56.7,13.3,0.0,2,1.4
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1972,35061,34622,28.3,57.2,14.4,0.1,2,1.3
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1973,35677,35212,26.9,57.5,15.6,0.1,2,1.3
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1974,37381,37065,25.8,57.1,17.1,0.0,2,0.8
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1975,38478,38099,24.4,57.5,18.1,0.1,2,1.0
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1976,39287,38859,23.3,57.4,19.2,0.1,2,1.1
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1977,41675,41220,22.8,56.5,20.6,0.1,2,1.1
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1978,44155,43553,21.6,56.1,22.2,0.1,2,1.4
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1979,44397,43752,20.3,56.0,23.6,0.1,2,1.5
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1980,50065,49559,20.5,55.3,24.0,0.2,2,1.0
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1981,49857,49301,18.9,54.4,26.5,0.2,3,1.1
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1982,52076,51541,18.8,53.5,27.5,0.3,3,1.0
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1983,51865,51219,17.9,52.5,29.3,0.3,3,1.2
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1984,53819,53296,16.7,51.9,31.2,0.2,3,1.0
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1985,56366,55551,16.1,51.0,32.7,0.3,3,1.4
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1986,58944,58069,15.6,49.8,34.3,0.3,3,1.5
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1987,60641,59718,15.1,48.4,36.2,0.4,3,1.5
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1988,64787,63900,14.9,47.1,37.6,0.4,3,1.4
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1989,66733,65776,14.3,46.7,38.7,0.4,3,1.4
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1990,74586,73605,14.8,46.0,38.8,0.4,3,1.3
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1991,71585,70481,13.5,44.5,41.4,0.5,3,1.5
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1992,74808,73642,13.7,43.0,42.7,0.6,3,1.6
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1993,77297,76122,13.1,42.8,43.5,0.7,3,1.5
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1994,82174,81113,12.6,41.4,45.2,0.8,3,1.3
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1995,85456,84274,12.3,39.7,46.9,1.0,3,1.4
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1996,91463,89737,12.6,38.0,47.8,1.6,3,1.9
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1997,92316,90639,12.4,37.2,48.6,1.8,4,1.8
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1998,94343,93085,12.3,36.0,49.7,1.9,4,1.3
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,1999,97946,96859,13.3,34.5,50.0,2.2,4,1.1
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2000,106144,104450,15.0,33.2,49.5,2.3,4,1.6
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2001,108426,106709,16.5,31.3,49.6,2.6,4,1.6
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2002,113273,111529,16.8,30.8,49.5,2.9,4,1.5
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2003,119391,117665,16.3,29.6,50.9,3.2,4,1.4
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2004,129332,127445,16.3,28.3,51.8,3.6,4,1.5
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2005,133490,131595,16.9,27.4,51.6,4.0,4,1.4
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2006,142163,139513,17.5,27.4,50.8,4.3,4,1.9
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2007,145049,143048,18.9,25.5,51.0,4.7,4,1.4
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2008,152424,150002,19.3,25.1,50.6,5.0,4,1.6
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2009,160507,157608,18.5,25.2,51.0,5.3,4,1.8
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2010,166634,164000,18.1,24.6,51.5,5.9,4,1.6
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2011,172274,169994,18.7,23.4,51.3,6.6,4,1.3
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2012,173707,171563,17.5,23.0,52.6,6.9,4,1.2
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2013,181295,178928,16.4,22.8,53.2,7.6,4,1.3
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2014,183248,180873,14.9,22.3,54.6,8.3,5,1.3
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2015,181402,179448,13.6,22.1,55.2,9.1,5,1.1
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2016,183481,181711,11.2,22.1,57.0,9.7,5,1.0
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2017,174898,173081,11.1,21.3,57.1,10.5,5,1.0
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2018,173281,171395,10.4,20.8,57.7,11.2,5,1.1
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2019,176173,173351,9.3,19.9,58.7,12.2,5,1.6
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2020,179667,177760,8.4,19.3,59.6,12.7,5,1.1
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2021,177975,176297,7.1,18.6,60.1,14.2,6,0.9
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2022,170901,169033,5.8,17.6,61.4,15.3,6,1.1
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2023,163410,161717,6.7,17.6,60.3,15.5,6,1.0
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2024,175653,173911,6.7,16.9,60.2,16.2,6,1.0
+"Biochemistry, Genetics and Molecular Biology",Life Sciences,2025,186448,184864,7.5,16.5,59.0,17.0,6,0.8
+"Business, Management and Accounting",Social Sciences,1950,2225,1831,86.6,12.6,0.8,0.1,1,17.7
+"Business, Management and Accounting",Social Sciences,1951,2436,1990,87.7,11.1,0.8,0.4,1,18.3
+"Business, Management and Accounting",Social Sciences,1952,2421,1967,88.1,11.0,0.9,0.1,1,18.8
+"Business, Management and Accounting",Social Sciences,1953,2452,1944,87.5,11.4,1.1,0.0,1,20.7
+"Business, Management and Accounting",Social Sciences,1954,2433,1958,88.2,10.4,1.4,0.0,1,19.5
+"Business, Management and Accounting",Social Sciences,1955,2421,1954,88.7,10.1,1.0,0.2,1,19.3
+"Business, Management and Accounting",Social Sciences,1956,2530,2043,86.8,12.0,1.0,0.1,1,19.2
+"Business, Management and Accounting",Social Sciences,1957,2696,2184,88.2,10.2,1.5,0.1,1,19.0
+"Business, Management and Accounting",Social Sciences,1958,3042,2483,88.4,10.4,1.1,0.0,1,18.4
+"Business, Management and Accounting",Social Sciences,1959,3263,2681,87.2,11.2,1.5,0.1,1,17.8
+"Business, Management and Accounting",Social Sciences,1960,3548,2906,87.0,12.1,0.9,0.0,1,18.1
+"Business, Management and Accounting",Social Sciences,1961,3912,3322,85.4,12.6,1.7,0.2,1,15.1
+"Business, Management and Accounting",Social Sciences,1962,3846,3220,86.0,12.5,1.2,0.2,1,16.3
+"Business, Management and Accounting",Social Sciences,1963,4349,3613,85.8,12.4,1.6,0.2,1,16.9
+"Business, Management and Accounting",Social Sciences,1964,4748,4037,85.8,13.0,1.0,0.2,1,15.0
+"Business, Management and Accounting",Social Sciences,1965,4936,4240,85.8,12.7,1.3,0.2,1,14.1
+"Business, Management and Accounting",Social Sciences,1966,5282,4533,85.4,12.9,1.5,0.2,1,14.2
+"Business, Management and Accounting",Social Sciences,1967,5771,5003,86.5,12.1,1.2,0.2,1,13.3
+"Business, Management and Accounting",Social Sciences,1968,6726,6086,86.6,12.3,1.1,0.1,1,9.5
+"Business, Management and Accounting",Social Sciences,1969,7570,6835,86.2,12.6,1.0,0.1,1,9.7
+"Business, Management and Accounting",Social Sciences,1970,8981,8202,85.3,13.3,1.3,0.1,1,8.7
+"Business, Management and Accounting",Social Sciences,1971,8376,7557,85.4,13.5,1.1,0.0,1,9.8
+"Business, Management and Accounting",Social Sciences,1972,9046,8090,84.5,14.4,1.1,0.1,1,10.6
+"Business, Management and Accounting",Social Sciences,1973,9248,8324,84.9,14.0,1.1,0.0,1,10.0
+"Business, Management and Accounting",Social Sciences,1974,9474,8500,82.5,16.2,1.3,0.1,1,10.3
+"Business, Management and Accounting",Social Sciences,1975,9914,8877,81.5,17.0,1.5,0.0,1,10.5
+"Business, Management and Accounting",Social Sciences,1976,10761,9592,81.0,17.6,1.3,0.1,1,10.9
+"Business, Management and Accounting",Social Sciences,1977,11066,10002,79.3,19.2,1.5,0.0,1,9.6
+"Business, Management and Accounting",Social Sciences,1978,12029,10756,78.9,19.6,1.4,0.0,1,10.6
+"Business, Management and Accounting",Social Sciences,1979,12260,11115,78.8,19.6,1.4,0.1,1,9.3
+"Business, Management and Accounting",Social Sciences,1980,13893,12661,78.4,19.8,1.7,0.1,1,8.9
+"Business, Management and Accounting",Social Sciences,1981,13468,12458,78.0,20.4,1.6,0.1,1,7.5
+"Business, Management and Accounting",Social Sciences,1982,14238,13176,77.7,20.7,1.5,0.0,1,7.5
+"Business, Management and Accounting",Social Sciences,1983,14974,13895,76.9,21.5,1.6,0.0,1,7.2
+"Business, Management and Accounting",Social Sciences,1984,15858,14774,76.5,21.8,1.7,0.1,1,6.8
+"Business, Management and Accounting",Social Sciences,1985,16830,15758,75.5,22.7,1.7,0.1,1,6.4
+"Business, Management and Accounting",Social Sciences,1986,17687,16597,75.9,22.0,2.1,0.1,1,6.2
+"Business, Management and Accounting",Social Sciences,1987,18503,17456,75.2,22.9,1.9,0.0,1,5.7
+"Business, Management and Accounting",Social Sciences,1988,19232,18359,73.8,24.4,1.8,0.0,1,4.5
+"Business, Management and Accounting",Social Sciences,1989,21466,20523,74.1,24.0,1.9,0.0,1,4.4
+"Business, Management and Accounting",Social Sciences,1990,24021,23040,73.5,24.5,2.0,0.0,1,4.1
+"Business, Management and Accounting",Social Sciences,1991,25082,24146,72.5,25.4,2.1,0.0,1,3.7
+"Business, Management and Accounting",Social Sciences,1992,26828,25642,71.9,26.0,2.1,0.0,1,4.4
+"Business, Management and Accounting",Social Sciences,1993,29313,28124,70.9,26.5,2.6,0.0,1,4.1
+"Business, Management and Accounting",Social Sciences,1994,34279,33064,70.7,26.6,2.5,0.1,1,3.5
+"Business, Management and Accounting",Social Sciences,1995,37457,36151,70.4,26.9,2.7,0.1,1,3.5
+"Business, Management and Accounting",Social Sciences,1996,43222,41931,71.4,26.1,2.5,0.0,1,3.0
+"Business, Management and Accounting",Social Sciences,1997,49724,48162,72.2,25.2,2.5,0.0,1,3.1
+"Business, Management and Accounting",Social Sciences,1998,53194,51471,71.4,25.9,2.7,0.1,1,3.2
+"Business, Management and Accounting",Social Sciences,1999,59495,57603,71.4,25.9,2.6,0.1,1,3.2
+"Business, Management and Accounting",Social Sciences,2000,72182,70312,72.2,25.1,2.6,0.0,1,2.6
+"Business, Management and Accounting",Social Sciences,2001,80831,78784,72.3,25.0,2.6,0.1,1,2.5
+"Business, Management and Accounting",Social Sciences,2002,92348,90109,72.2,25.0,2.7,0.1,1,2.4
+"Business, Management and Accounting",Social Sciences,2003,102741,100184,71.6,25.6,2.7,0.1,1,2.5
+"Business, Management and Accounting",Social Sciences,2004,113170,110932,71.5,25.5,3.0,0.1,1,2.0
+"Business, Management and Accounting",Social Sciences,2005,126541,123581,70.8,26.0,3.2,0.1,1,2.3
+"Business, Management and Accounting",Social Sciences,2006,139086,135799,70.1,26.5,3.3,0.1,1,2.4
+"Business, Management and Accounting",Social Sciences,2007,148285,145375,69.1,27.1,3.7,0.1,1,2.0
+"Business, Management and Accounting",Social Sciences,2008,159152,156120,68.4,27.5,4.0,0.1,1,1.9
+"Business, Management and Accounting",Social Sciences,2009,172381,170245,66.5,29.2,4.3,0.1,1,1.2
+"Business, Management and Accounting",Social Sciences,2010,184716,182641,65.5,29.8,4.6,0.1,1,1.1
+"Business, Management and Accounting",Social Sciences,2011,204424,202238,63.7,31.3,5.0,0.1,1,1.1
+"Business, Management and Accounting",Social Sciences,2012,213361,211341,61.6,32.7,5.5,0.1,1,0.9
+"Business, Management and Accounting",Social Sciences,2013,222789,220617,59.3,34.5,6.1,0.1,1,1.0
+"Business, Management and Accounting",Social Sciences,2014,240523,238325,58.3,35.3,6.3,0.1,1,0.9
+"Business, Management and Accounting",Social Sciences,2015,249663,246754,56.5,37.0,6.4,0.1,1,1.2
+"Business, Management and Accounting",Social Sciences,2016,235470,232293,52.4,40.1,7.4,0.1,1,1.3
+"Business, Management and Accounting",Social Sciences,2017,228448,225371,48.7,42.9,8.4,0.1,2,1.3
+"Business, Management and Accounting",Social Sciences,2018,233772,229940,45.2,45.3,9.5,0.1,2,1.6
+"Business, Management and Accounting",Social Sciences,2019,255263,250858,43.2,46.2,10.5,0.1,2,1.7
+"Business, Management and Accounting",Social Sciences,2020,269273,264706,39.4,48.4,12.1,0.1,2,1.7
+"Business, Management and Accounting",Social Sciences,2021,260119,254410,34.9,50.4,14.5,0.2,2,2.2
+"Business, Management and Accounting",Social Sciences,2022,251175,246577,28.8,53.9,17.2,0.2,2,1.8
+"Business, Management and Accounting",Social Sciences,2023,301394,296378,27.6,53.8,18.4,0.2,2,1.7
+"Business, Management and Accounting",Social Sciences,2024,347977,342953,26.6,53.2,19.9,0.2,2,1.4
+"Business, Management and Accounting",Social Sciences,2025,413387,408314,28.3,51.3,20.1,0.3,2,1.2
+Chemical Engineering,Physical Sciences,1950,1266,1164,48.8,46.7,4.5,0.0,2,8.1
+Chemical Engineering,Physical Sciences,1951,1343,1247,43.9,51.2,4.8,0.1,2,7.1
+Chemical Engineering,Physical Sciences,1952,1328,1236,43.9,50.2,6.0,0.0,2,6.9
+Chemical Engineering,Physical Sciences,1953,1446,1335,43.3,52.7,4.0,0.0,2,7.7
+Chemical Engineering,Physical Sciences,1954,1566,1418,43.9,48.9,7.2,0.0,2,9.5
+Chemical Engineering,Physical Sciences,1955,1559,1406,43.0,51.3,5.7,0.0,2,9.8
+Chemical Engineering,Physical Sciences,1956,1617,1408,44.5,49.4,6.1,0.0,2,12.9
+Chemical Engineering,Physical Sciences,1957,1616,1443,45.4,48.2,6.4,0.0,2,10.7
+Chemical Engineering,Physical Sciences,1958,1702,1514,43.1,50.6,6.3,0.0,2,11.0
+Chemical Engineering,Physical Sciences,1959,1887,1677,43.0,51.4,5.6,0.0,2,11.1
+Chemical Engineering,Physical Sciences,1960,2159,1934,45.3,47.6,7.1,0.0,2,10.4
+Chemical Engineering,Physical Sciences,1961,2251,2059,46.1,48.6,5.3,0.0,2,8.5
+Chemical Engineering,Physical Sciences,1962,2051,1891,41.5,50.4,8.0,0.1,2,7.8
+Chemical Engineering,Physical Sciences,1963,2226,2096,39.1,54.4,6.5,0.0,2,5.8
+Chemical Engineering,Physical Sciences,1964,2272,2161,38.6,53.7,7.5,0.1,2,4.9
+Chemical Engineering,Physical Sciences,1965,2617,2500,41.6,51.8,6.5,0.0,2,4.5
+Chemical Engineering,Physical Sciences,1966,2826,2713,39.9,52.6,7.5,0.0,2,4.0
+Chemical Engineering,Physical Sciences,1967,3094,2992,38.0,53.7,8.3,0.0,2,3.3
+Chemical Engineering,Physical Sciences,1968,3101,2996,37.9,53.9,8.1,0.1,2,3.4
+Chemical Engineering,Physical Sciences,1969,3175,3084,35.8,55.4,8.8,0.0,2,2.9
+Chemical Engineering,Physical Sciences,1970,3485,3397,36.2,55.5,8.2,0.1,2,2.5
+Chemical Engineering,Physical Sciences,1971,3491,3430,35.1,54.9,9.9,0.1,2,1.7
+Chemical Engineering,Physical Sciences,1972,3655,3605,33.6,56.3,10.0,0.1,2,1.4
+Chemical Engineering,Physical Sciences,1973,3544,3485,33.9,56.9,9.1,0.1,2,1.7
+Chemical Engineering,Physical Sciences,1974,3757,3712,31.3,57.2,11.4,0.1,2,1.2
+Chemical Engineering,Physical Sciences,1975,3942,3891,28.9,59.5,11.6,0.1,2,1.3
+Chemical Engineering,Physical Sciences,1976,3886,3816,29.8,56.9,13.2,0.1,2,1.8
+Chemical Engineering,Physical Sciences,1977,4053,3995,28.3,58.0,13.7,0.0,2,1.4
+Chemical Engineering,Physical Sciences,1978,4072,4006,29.0,57.0,13.9,0.0,2,1.6
+Chemical Engineering,Physical Sciences,1979,4302,4182,30.3,55.7,13.9,0.1,2,2.8
+Chemical Engineering,Physical Sciences,1980,4785,4705,29.1,56.2,14.6,0.1,2,1.7
+Chemical Engineering,Physical Sciences,1981,4629,4558,28.3,56.0,15.6,0.1,2,1.5
+Chemical Engineering,Physical Sciences,1982,4955,4878,27.5,56.1,16.3,0.1,2,1.6
+Chemical Engineering,Physical Sciences,1983,5016,4910,27.7,56.6,15.7,0.0,2,2.1
+Chemical Engineering,Physical Sciences,1984,5165,5075,27.7,54.6,17.7,0.0,2,1.7
+Chemical Engineering,Physical Sciences,1985,5324,5250,26.2,55.0,18.7,0.1,2,1.4
+Chemical Engineering,Physical Sciences,1986,5770,5681,24.4,54.9,20.6,0.1,2,1.5
+Chemical Engineering,Physical Sciences,1987,5814,5700,24.0,55.8,20.1,0.0,2,2.0
+Chemical Engineering,Physical Sciences,1988,6035,5920,23.1,55.8,21.0,0.1,2,1.9
+Chemical Engineering,Physical Sciences,1989,6151,6064,21.5,56.7,21.6,0.2,2,1.4
+Chemical Engineering,Physical Sciences,1990,6746,6625,22.3,55.5,22.1,0.0,2,1.8
+Chemical Engineering,Physical Sciences,1991,6811,6665,22.8,54.5,22.6,0.1,2,2.1
+Chemical Engineering,Physical Sciences,1992,6962,6852,21.7,54.9,23.4,0.0,2,1.6
+Chemical Engineering,Physical Sciences,1993,7115,7030,20.8,54.0,25.1,0.1,3,1.2
+Chemical Engineering,Physical Sciences,1994,7691,7607,20.5,54.8,24.6,0.1,3,1.1
+Chemical Engineering,Physical Sciences,1995,7981,7873,20.9,52.2,26.9,0.1,3,1.4
+Chemical Engineering,Physical Sciences,1996,8201,8045,21.1,52.2,26.6,0.2,3,1.9
+Chemical Engineering,Physical Sciences,1997,8616,8390,20.8,50.5,28.7,0.1,3,2.6
+Chemical Engineering,Physical Sciences,1998,8696,8563,21.1,51.1,27.6,0.2,3,1.5
+Chemical Engineering,Physical Sciences,1999,9427,9276,22.0,49.5,28.4,0.2,3,1.6
+Chemical Engineering,Physical Sciences,2000,11205,11109,26.0,45.6,28.3,0.1,3,0.9
+Chemical Engineering,Physical Sciences,2001,11577,11466,28.1,41.9,29.8,0.2,3,1.0
+Chemical Engineering,Physical Sciences,2002,12235,11966,27.6,42.9,29.2,0.3,3,2.2
+Chemical Engineering,Physical Sciences,2003,13160,12812,29.1,40.3,30.3,0.2,3,2.6
+Chemical Engineering,Physical Sciences,2004,13846,13700,27.6,40.8,31.3,0.3,3,1.1
+Chemical Engineering,Physical Sciences,2005,14860,14719,26.7,40.0,33.0,0.3,3,0.9
+Chemical Engineering,Physical Sciences,2006,15788,15534,27.1,38.4,34.2,0.3,3,1.6
+Chemical Engineering,Physical Sciences,2007,16202,16057,28.1,37.6,34.0,0.3,3,0.9
+Chemical Engineering,Physical Sciences,2008,17585,17467,28.5,36.1,35.1,0.3,3,0.7
+Chemical Engineering,Physical Sciences,2009,18556,18433,27.6,35.9,36.2,0.3,3,0.7
+Chemical Engineering,Physical Sciences,2010,20165,20054,26.4,35.7,37.6,0.3,3,0.6
+Chemical Engineering,Physical Sciences,2011,21950,21833,25.7,34.8,39.1,0.4,3,0.5
+Chemical Engineering,Physical Sciences,2012,22744,22627,23.3,35.4,40.8,0.6,3,0.5
+Chemical Engineering,Physical Sciences,2013,24531,24359,20.6,35.3,43.5,0.6,3,0.7
+Chemical Engineering,Physical Sciences,2014,25642,25486,18.1,35.5,45.9,0.5,3,0.6
+Chemical Engineering,Physical Sciences,2015,25109,24911,15.5,35.7,48.2,0.7,3,0.8
+Chemical Engineering,Physical Sciences,2016,27027,26840,11.1,35.4,52.8,0.8,4,0.7
+Chemical Engineering,Physical Sciences,2017,25962,25761,10.6,35.2,53.2,1.0,4,0.8
+Chemical Engineering,Physical Sciences,2018,27142,26960,9.8,32.6,56.2,1.4,4,0.7
+Chemical Engineering,Physical Sciences,2019,28234,28083,8.6,31.8,58.2,1.4,4,0.5
+Chemical Engineering,Physical Sciences,2020,29566,29353,7.9,30.6,59.6,1.9,4,0.7
+Chemical Engineering,Physical Sciences,2021,29153,28935,6.5,29.3,61.9,2.2,4,0.7
+Chemical Engineering,Physical Sciences,2022,29405,29153,5.3,26.9,64.9,2.9,5,0.9
+Chemical Engineering,Physical Sciences,2023,29987,29798,5.8,26.3,64.6,3.3,5,0.6
+Chemical Engineering,Physical Sciences,2024,33680,33501,5.6,23.9,66.9,3.6,5,0.5
+Chemical Engineering,Physical Sciences,2025,36194,36035,6.4,23.1,66.1,4.5,5,0.4
+Chemistry,Physical Sciences,1950,9504,9214,38.0,56.6,5.4,0.1,2,3.1
+Chemistry,Physical Sciences,1951,10777,10502,35.7,57.7,6.5,0.0,2,2.6
+Chemistry,Physical Sciences,1952,11496,11183,36.1,57.1,6.8,0.0,2,2.7
+Chemistry,Physical Sciences,1953,12211,11935,37.0,56.2,6.7,0.0,2,2.3
+Chemistry,Physical Sciences,1954,12718,12391,35.0,57.5,7.5,0.1,2,2.6
+Chemistry,Physical Sciences,1955,13601,13182,37.3,55.3,7.3,0.1,2,3.1
+Chemistry,Physical Sciences,1956,14192,13789,37.7,54.7,7.5,0.1,2,2.8
+Chemistry,Physical Sciences,1957,14755,14337,37.9,55.0,7.1,0.1,2,2.8
+Chemistry,Physical Sciences,1958,16131,15651,37.2,55.3,7.5,0.0,2,3.0
+Chemistry,Physical Sciences,1959,18010,17505,38.8,53.4,7.7,0.0,2,2.8
+Chemistry,Physical Sciences,1960,19937,19389,38.4,54.1,7.5,0.0,2,2.7
+Chemistry,Physical Sciences,1961,20869,20364,36.5,55.8,7.7,0.0,2,2.4
+Chemistry,Physical Sciences,1962,22813,22190,35.4,55.7,8.9,0.0,2,2.7
+Chemistry,Physical Sciences,1963,24334,23710,33.4,57.2,9.4,0.0,2,2.6
+Chemistry,Physical Sciences,1964,26646,26019,32.2,58.5,9.2,0.0,2,2.4
+Chemistry,Physical Sciences,1965,29660,29082,31.6,58.7,9.7,0.0,2,1.9
+Chemistry,Physical Sciences,1966,30587,29884,28.8,60.4,10.7,0.0,2,2.3
+Chemistry,Physical Sciences,1967,34340,33580,29.7,58.9,11.3,0.0,2,2.2
+Chemistry,Physical Sciences,1968,36180,35554,26.1,61.6,12.2,0.1,2,1.7
+Chemistry,Physical Sciences,1969,35034,34511,20.6,65.6,13.7,0.0,2,1.5
+Chemistry,Physical Sciences,1970,35791,35302,20.0,65.5,14.4,0.1,2,1.4
+Chemistry,Physical Sciences,1971,37112,36572,19.5,64.8,15.7,0.0,2,1.5
+Chemistry,Physical Sciences,1972,38804,38133,18.5,65.0,16.4,0.0,2,1.7
+Chemistry,Physical Sciences,1973,37791,37240,16.8,65.2,17.9,0.0,2,1.5
+Chemistry,Physical Sciences,1974,37474,36955,16.7,64.5,18.7,0.1,2,1.4
+Chemistry,Physical Sciences,1975,37816,37272,16.2,64.1,19.7,0.0,2,1.4
+Chemistry,Physical Sciences,1976,38285,37707,15.6,63.8,20.6,0.0,2,1.5
+Chemistry,Physical Sciences,1977,38838,38272,15.3,62.7,21.9,0.1,2,1.5
+Chemistry,Physical Sciences,1978,39561,39050,14.9,62.5,22.5,0.1,2,1.3
+Chemistry,Physical Sciences,1979,39770,39246,14.7,61.3,23.9,0.1,3,1.3
+Chemistry,Physical Sciences,1980,41060,40472,14.9,60.0,24.9,0.1,3,1.4
+Chemistry,Physical Sciences,1981,41775,41244,14.0,59.5,26.4,0.1,3,1.3
+Chemistry,Physical Sciences,1982,42816,42249,14.2,58.5,27.0,0.3,3,1.3
+Chemistry,Physical Sciences,1983,44036,43375,14.0,57.4,28.5,0.1,3,1.5
+Chemistry,Physical Sciences,1984,45295,44719,13.4,56.5,29.9,0.1,3,1.3
+Chemistry,Physical Sciences,1985,45969,45360,12.8,56.6,30.5,0.1,3,1.3
+Chemistry,Physical Sciences,1986,46633,45991,12.9,55.1,31.9,0.1,3,1.4
+Chemistry,Physical Sciences,1987,47894,47221,12.6,54.2,33.0,0.2,3,1.4
+Chemistry,Physical Sciences,1988,48679,47927,12.6,53.5,33.8,0.1,3,1.5
+Chemistry,Physical Sciences,1989,50145,49401,11.8,53.8,34.0,0.3,3,1.5
+Chemistry,Physical Sciences,1990,52655,51890,12.1,53.3,34.5,0.2,3,1.5
+Chemistry,Physical Sciences,1991,53698,53001,11.9,52.1,35.8,0.2,3,1.3
+Chemistry,Physical Sciences,1992,55040,54358,12.2,50.7,36.8,0.3,3,1.2
+Chemistry,Physical Sciences,1993,56461,55529,11.5,50.6,37.6,0.2,3,1.7
+Chemistry,Physical Sciences,1994,58293,57489,11.3,50.2,38.3,0.2,3,1.4
+Chemistry,Physical Sciences,1995,58699,58040,10.8,49.3,39.6,0.3,3,1.1
+Chemistry,Physical Sciences,1996,61355,60542,10.7,48.0,40.7,0.6,3,1.3
+Chemistry,Physical Sciences,1997,62340,61579,10.4,47.9,41.2,0.5,3,1.2
+Chemistry,Physical Sciences,1998,63213,62687,10.8,46.4,42.3,0.5,3,0.8
+Chemistry,Physical Sciences,1999,65704,65242,12.0,45.4,42.0,0.6,3,0.7
+Chemistry,Physical Sciences,2000,68040,67579,14.5,43.5,41.5,0.5,3,0.7
+Chemistry,Physical Sciences,2001,70314,69928,15.3,41.4,42.8,0.5,3,0.5
+Chemistry,Physical Sciences,2002,74529,73404,15.6,40.7,43.1,0.6,3,1.5
+Chemistry,Physical Sciences,2003,78633,77435,16.3,38.5,44.5,0.7,3,1.5
+Chemistry,Physical Sciences,2004,81701,81164,16.0,37.6,45.5,0.8,3,0.7
+Chemistry,Physical Sciences,2005,86570,86064,16.0,36.9,46.1,1.0,3,0.6
+Chemistry,Physical Sciences,2006,91327,90574,16.0,36.1,46.8,1.1,3,0.8
+Chemistry,Physical Sciences,2007,93199,92716,17.0,34.4,47.6,1.0,3,0.5
+Chemistry,Physical Sciences,2008,94759,94198,17.4,33.0,48.5,1.1,3,0.6
+Chemistry,Physical Sciences,2009,98326,97741,17.2,32.0,49.6,1.2,4,0.6
+Chemistry,Physical Sciences,2010,102041,101517,16.8,31.2,50.7,1.3,4,0.5
+Chemistry,Physical Sciences,2011,109357,108818,16.5,31.2,51.0,1.4,4,0.5
+Chemistry,Physical Sciences,2012,109115,108527,15.2,30.6,52.7,1.4,4,0.5
+Chemistry,Physical Sciences,2013,112227,111546,14.3,30.4,53.6,1.6,4,0.6
+Chemistry,Physical Sciences,2014,110575,109996,12.2,30.3,55.8,1.7,4,0.5
+Chemistry,Physical Sciences,2015,106988,106459,10.4,29.9,57.8,1.9,4,0.5
+Chemistry,Physical Sciences,2016,106369,105726,7.9,29.2,60.8,2.1,4,0.6
+Chemistry,Physical Sciences,2017,101076,100388,8.1,28.8,60.9,2.3,4,0.7
+Chemistry,Physical Sciences,2018,100578,99879,7.5,27.8,62.1,2.5,4,0.7
+Chemistry,Physical Sciences,2019,100199,99618,6.7,27.1,63.3,2.9,4,0.6
+Chemistry,Physical Sciences,2020,100197,99543,6.3,26.7,63.7,3.2,5,0.7
+Chemistry,Physical Sciences,2021,95405,94820,5.5,25.8,65.0,3.7,5,0.6
+Chemistry,Physical Sciences,2022,93303,92221,4.9,24.1,66.8,4.2,5,1.2
+Chemistry,Physical Sciences,2023,91982,91379,5.0,23.9,66.6,4.5,5,0.7
+Chemistry,Physical Sciences,2024,97055,96530,5.2,22.2,67.6,5.0,5,0.5
+Chemistry,Physical Sciences,2025,100072,99586,6.1,21.4,67.1,5.4,5,0.5
+Computer Science,Physical Sciences,1950,730,684,83.6,15.4,0.9,0.1,1,6.3
+Computer Science,Physical Sciences,1951,780,741,81.1,18.2,0.7,0.0,1,5.0
+Computer Science,Physical Sciences,1952,822,775,82.7,16.4,0.8,0.1,1,5.7
+Computer Science,Physical Sciences,1953,1091,1040,82.1,17.1,0.8,0.0,1,4.7
+Computer Science,Physical Sciences,1954,985,912,83.1,15.4,1.4,0.1,1,7.4
+Computer Science,Physical Sciences,1955,1033,980,83.0,16.3,0.7,0.0,1,5.1
+Computer Science,Physical Sciences,1956,1208,1111,79.9,17.8,2.2,0.1,1,8.0
+Computer Science,Physical Sciences,1957,1153,1092,81.2,17.6,1.2,0.0,1,5.3
+Computer Science,Physical Sciences,1958,1510,1435,80.0,18.6,1.3,0.1,1,5.0
+Computer Science,Physical Sciences,1959,1665,1573,77.1,21.2,1.6,0.1,1,5.5
+Computer Science,Physical Sciences,1960,1871,1779,79.8,18.9,1.2,0.1,1,4.9
+Computer Science,Physical Sciences,1961,2167,2052,77.9,20.7,1.2,0.1,1,5.3
+Computer Science,Physical Sciences,1962,2449,2330,77.9,20.6,1.5,0.1,1,4.9
+Computer Science,Physical Sciences,1963,2810,2701,77.3,20.8,1.8,0.1,1,3.9
+Computer Science,Physical Sciences,1964,3125,2999,75.2,22.7,2.1,0.0,1,4.0
+Computer Science,Physical Sciences,1965,3525,3437,74.7,23.8,1.5,0.0,1,2.5
+Computer Science,Physical Sciences,1966,3895,3795,75.0,23.0,2.0,0.0,1,2.6
+Computer Science,Physical Sciences,1967,4369,4255,73.0,24.4,2.5,0.0,1,2.6
+Computer Science,Physical Sciences,1968,5149,5008,72.7,24.8,2.4,0.0,1,2.7
+Computer Science,Physical Sciences,1969,5733,5621,74.5,23.2,2.3,0.0,1,2.0
+Computer Science,Physical Sciences,1970,6982,6834,71.8,24.7,3.4,0.1,1,2.1
+Computer Science,Physical Sciences,1971,6966,6829,70.3,27.1,2.6,0.1,1,2.0
+Computer Science,Physical Sciences,1972,7527,7351,70.3,27.4,2.2,0.1,1,2.3
+Computer Science,Physical Sciences,1973,8045,7839,69.5,27.9,2.5,0.1,1,2.6
+Computer Science,Physical Sciences,1974,8305,8137,67.2,29.9,2.9,0.0,1,2.0
+Computer Science,Physical Sciences,1975,9309,9052,65.4,31.3,3.3,0.0,1,2.8
+Computer Science,Physical Sciences,1976,9562,9338,63.5,33.0,3.5,0.1,1,2.3
+Computer Science,Physical Sciences,1977,10220,9967,62.4,33.8,3.7,0.0,1,2.5
+Computer Science,Physical Sciences,1978,10679,10348,61.4,34.6,4.0,0.0,1,3.1
+Computer Science,Physical Sciences,1979,11290,10951,61.3,34.4,4.3,0.0,1,3.0
+Computer Science,Physical Sciences,1980,12080,11652,62.2,33.6,4.2,0.0,1,3.5
+Computer Science,Physical Sciences,1981,12828,12296,60.0,35.4,4.6,0.1,1,4.1
+Computer Science,Physical Sciences,1982,13597,13146,60.0,35.7,4.3,0.0,1,3.3
+Computer Science,Physical Sciences,1983,15004,14418,58.9,36.6,4.4,0.0,1,3.9
+Computer Science,Physical Sciences,1984,16318,15690,58.3,37.1,4.5,0.0,1,3.8
+Computer Science,Physical Sciences,1985,17693,17045,56.6,37.6,5.8,0.1,1,3.7
+Computer Science,Physical Sciences,1986,19984,19233,57.2,37.3,5.5,0.0,1,3.8
+Computer Science,Physical Sciences,1987,21976,21237,55.6,38.2,6.1,0.1,1,3.4
+Computer Science,Physical Sciences,1988,23884,23394,53.1,40.0,6.8,0.1,1,2.1
+Computer Science,Physical Sciences,1989,26019,25603,50.4,42.5,7.1,0.1,1,1.6
+Computer Science,Physical Sciences,1990,28199,27789,49.1,43.3,7.5,0.1,2,1.5
+Computer Science,Physical Sciences,1991,30857,30500,48.9,42.9,8.1,0.1,2,1.2
+Computer Science,Physical Sciences,1992,32888,32533,46.8,44.5,8.6,0.1,2,1.1
+Computer Science,Physical Sciences,1993,35434,35071,45.2,45.5,9.1,0.1,2,1.0
+Computer Science,Physical Sciences,1994,38013,37634,42.5,47.6,9.7,0.1,2,1.0
+Computer Science,Physical Sciences,1995,39337,38870,41.5,48.0,10.4,0.2,2,1.2
+Computer Science,Physical Sciences,1996,43392,42987,41.3,48.0,10.6,0.1,2,0.9
+Computer Science,Physical Sciences,1997,45776,45352,41.0,47.6,11.2,0.2,2,0.9
+Computer Science,Physical Sciences,1998,49988,49458,39.3,48.3,12.1,0.2,2,1.1
+Computer Science,Physical Sciences,1999,53168,52658,41.8,46.2,11.8,0.2,2,1.0
+Computer Science,Physical Sciences,2000,63376,62633,44.8,43.1,11.9,0.2,2,1.2
+Computer Science,Physical Sciences,2001,68645,67707,47.1,40.9,11.8,0.2,2,1.4
+Computer Science,Physical Sciences,2002,78328,77335,47.5,40.2,12.1,0.2,2,1.3
+Computer Science,Physical Sciences,2003,92325,91354,47.8,39.7,12.4,0.2,2,1.1
+Computer Science,Physical Sciences,2004,103109,102373,48.0,38.8,12.9,0.2,2,0.7
+Computer Science,Physical Sciences,2005,114829,114243,47.8,38.1,13.7,0.3,2,0.5
+Computer Science,Physical Sciences,2006,128555,127851,47.5,38.2,14.0,0.3,2,0.5
+Computer Science,Physical Sciences,2007,139595,138850,49.0,36.8,14.0,0.2,2,0.5
+Computer Science,Physical Sciences,2008,143892,143221,48.1,36.7,15.0,0.3,2,0.5
+Computer Science,Physical Sciences,2009,150699,150082,47.0,36.8,15.9,0.3,2,0.4
+Computer Science,Physical Sciences,2010,161647,161115,44.4,38.5,16.9,0.2,2,0.3
+Computer Science,Physical Sciences,2011,171689,171113,41.9,39.8,18.0,0.3,2,0.3
+Computer Science,Physical Sciences,2012,178268,177651,38.1,42.4,19.2,0.3,2,0.3
+Computer Science,Physical Sciences,2013,187653,186914,35.3,43.9,20.4,0.3,2,0.4
+Computer Science,Physical Sciences,2014,188766,187829,32.3,45.6,21.8,0.3,2,0.5
+Computer Science,Physical Sciences,2015,180320,178788,30.8,46.3,22.5,0.3,2,0.8
+Computer Science,Physical Sciences,2016,176813,174536,26.1,47.6,25.9,0.4,2,1.3
+Computer Science,Physical Sciences,2017,175016,172661,25.9,47.6,26.1,0.4,2,1.3
+Computer Science,Physical Sciences,2018,186404,184692,24.1,47.3,28.1,0.4,2,0.9
+Computer Science,Physical Sciences,2019,200728,197501,23.3,46.0,30.2,0.5,3,1.6
+Computer Science,Physical Sciences,2020,208694,205935,22.1,44.6,32.7,0.7,3,1.3
+Computer Science,Physical Sciences,2021,205998,203718,18.5,44.3,36.4,0.9,3,1.1
+Computer Science,Physical Sciences,2022,203955,201590,15.3,43.6,40.2,0.9,3,1.2
+Computer Science,Physical Sciences,2023,229723,225527,16.6,41.8,40.6,1.0,3,1.8
+Computer Science,Physical Sciences,2024,270373,266821,18.5,40.0,40.5,1.1,3,1.3
+Computer Science,Physical Sciences,2025,333900,330298,21.4,38.2,39.3,1.1,3,1.1
+Decision Sciences,Social Sciences,1950,425,409,80.4,18.6,1.0,0.0,1,3.8
+Decision Sciences,Social Sciences,1951,407,391,79.3,19.7,1.0,0.0,1,3.9
+Decision Sciences,Social Sciences,1952,484,473,74.2,24.1,1.7,0.0,1,2.3
+Decision Sciences,Social Sciences,1953,544,525,74.7,25.0,0.4,0.0,1,3.5
+Decision Sciences,Social Sciences,1954,644,617,73.1,25.3,1.6,0.0,1,4.2
+Decision Sciences,Social Sciences,1955,623,597,72.9,25.8,1.3,0.0,1,4.2
+Decision Sciences,Social Sciences,1956,700,673,73.8,25.0,1.2,0.0,1,3.9
+Decision Sciences,Social Sciences,1957,736,695,70.4,27.3,2.3,0.0,1,5.6
+Decision Sciences,Social Sciences,1958,788,760,71.3,26.2,2.5,0.0,1,3.6
+Decision Sciences,Social Sciences,1959,912,874,71.1,26.5,2.4,0.0,1,4.2
+Decision Sciences,Social Sciences,1960,954,925,71.2,27.1,1.6,0.0,1,3.0
+Decision Sciences,Social Sciences,1961,1035,1004,72.2,26.0,1.7,0.1,1,3.0
+Decision Sciences,Social Sciences,1962,1173,1149,74.0,24.5,1.6,0.0,1,2.0
+Decision Sciences,Social Sciences,1963,1219,1188,70.3,27.4,2.2,0.1,1,2.5
+Decision Sciences,Social Sciences,1964,1411,1369,66.5,31.1,2.0,0.4,1,3.0
+Decision Sciences,Social Sciences,1965,1503,1451,67.3,30.7,1.9,0.1,1,3.5
+Decision Sciences,Social Sciences,1966,1847,1802,68.6,29.3,2.1,0.0,1,2.4
+Decision Sciences,Social Sciences,1967,2021,1975,68.9,28.6,2.4,0.2,1,2.3
+Decision Sciences,Social Sciences,1968,2097,2048,68.2,29.8,1.9,0.1,1,2.3
+Decision Sciences,Social Sciences,1969,2293,2228,67.8,29.6,2.6,0.1,1,2.8
+Decision Sciences,Social Sciences,1970,2653,2587,66.8,30.5,2.7,0.0,1,2.5
+Decision Sciences,Social Sciences,1971,2674,2626,66.2,31.2,2.6,0.0,1,1.8
+Decision Sciences,Social Sciences,1972,2956,2916,64.0,33.5,2.5,0.0,1,1.4
+Decision Sciences,Social Sciences,1973,3044,2985,63.1,34.8,1.9,0.1,1,1.9
+Decision Sciences,Social Sciences,1974,3191,3126,64.5,33.2,2.2,0.1,1,2.0
+Decision Sciences,Social Sciences,1975,3381,3326,60.7,37.0,2.3,0.1,1,1.6
+Decision Sciences,Social Sciences,1976,3479,3418,60.2,36.7,3.0,0.0,1,1.8
+Decision Sciences,Social Sciences,1977,3719,3657,58.7,38.1,3.1,0.1,1,1.7
+Decision Sciences,Social Sciences,1978,3940,3860,60.7,36.2,3.1,0.0,1,2.0
+Decision Sciences,Social Sciences,1979,3893,3802,58.6,38.2,3.2,0.1,1,2.3
+Decision Sciences,Social Sciences,1980,4252,4156,57.7,39.2,3.1,0.0,1,2.3
+Decision Sciences,Social Sciences,1981,4405,4341,58.7,37.8,3.4,0.2,1,1.5
+Decision Sciences,Social Sciences,1982,4458,4387,58.1,37.5,4.3,0.1,1,1.6
+Decision Sciences,Social Sciences,1983,4454,4375,56.7,39.7,3.6,0.0,1,1.8
+Decision Sciences,Social Sciences,1984,4956,4864,56.2,40.0,3.7,0.0,1,1.9
+Decision Sciences,Social Sciences,1985,5199,5110,56.6,39.9,3.4,0.1,1,1.7
+Decision Sciences,Social Sciences,1986,5529,5429,55.6,40.3,4.1,0.0,1,1.8
+Decision Sciences,Social Sciences,1987,5593,5496,54.9,40.8,4.2,0.1,1,1.7
+Decision Sciences,Social Sciences,1988,5831,5707,53.1,42.6,4.2,0.1,1,2.1
+Decision Sciences,Social Sciences,1989,6357,6254,52.3,42.9,4.7,0.1,1,1.6
+Decision Sciences,Social Sciences,1990,6509,6420,51.6,43.3,5.1,0.0,1,1.4
+Decision Sciences,Social Sciences,1991,6816,6719,49.8,45.5,4.6,0.1,2,1.4
+Decision Sciences,Social Sciences,1992,7364,7263,48.7,46.2,5.0,0.1,2,1.4
+Decision Sciences,Social Sciences,1993,7589,7474,48.4,46.2,5.3,0.1,2,1.5
+Decision Sciences,Social Sciences,1994,8054,7936,46.7,47.1,6.1,0.0,2,1.5
+Decision Sciences,Social Sciences,1995,8418,8248,46.4,47.0,6.5,0.1,2,2.0
+Decision Sciences,Social Sciences,1996,9313,9169,47.4,46.6,5.8,0.1,2,1.5
+Decision Sciences,Social Sciences,1997,9910,9660,46.7,46.8,6.5,0.1,2,2.5
+Decision Sciences,Social Sciences,1998,10473,10296,46.4,46.7,6.8,0.2,2,1.7
+Decision Sciences,Social Sciences,1999,11495,11336,47.3,45.4,7.2,0.1,2,1.4
+Decision Sciences,Social Sciences,2000,13443,13280,50.6,42.6,6.8,0.1,1,1.2
+Decision Sciences,Social Sciences,2001,15135,14931,50.6,42.4,6.9,0.1,1,1.3
+Decision Sciences,Social Sciences,2002,17171,16971,50.9,41.6,7.4,0.1,1,1.2
+Decision Sciences,Social Sciences,2003,19463,19278,50.7,41.9,7.3,0.1,1,1.0
+Decision Sciences,Social Sciences,2004,21233,21072,51.3,40.8,7.8,0.1,1,0.8
+Decision Sciences,Social Sciences,2005,23639,23463,51.0,40.3,8.5,0.2,1,0.7
+Decision Sciences,Social Sciences,2006,26884,26716,49.8,41.7,8.4,0.1,2,0.6
+Decision Sciences,Social Sciences,2007,30273,30071,51.9,39.1,8.8,0.2,1,0.7
+Decision Sciences,Social Sciences,2008,32712,32530,50.5,39.7,9.6,0.2,1,0.6
+Decision Sciences,Social Sciences,2009,35061,34880,48.8,41.1,9.9,0.2,2,0.5
+Decision Sciences,Social Sciences,2010,37946,37763,48.2,41.3,10.4,0.2,2,0.5
+Decision Sciences,Social Sciences,2011,41658,41481,44.9,43.3,11.4,0.3,2,0.4
+Decision Sciences,Social Sciences,2012,42671,42513,42.3,44.8,12.7,0.3,2,0.4
+Decision Sciences,Social Sciences,2013,45962,45774,39.4,46.7,13.6,0.3,2,0.4
+Decision Sciences,Social Sciences,2014,47035,46850,36.6,48.4,14.7,0.3,2,0.4
+Decision Sciences,Social Sciences,2015,45785,45579,35.3,49.2,15.1,0.4,2,0.4
+Decision Sciences,Social Sciences,2016,45645,45226,30.5,51.7,17.3,0.5,2,0.9
+Decision Sciences,Social Sciences,2017,44696,44324,28.4,53.6,17.7,0.3,2,0.8
+Decision Sciences,Social Sciences,2018,46932,46588,26.3,53.8,19.6,0.3,2,0.7
+Decision Sciences,Social Sciences,2019,49424,48832,26.3,52.2,21.1,0.4,2,1.2
+Decision Sciences,Social Sciences,2020,51772,51129,24.6,52.5,22.5,0.4,2,1.2
+Decision Sciences,Social Sciences,2021,51079,50119,21.6,52.7,25.2,0.5,3,1.9
+Decision Sciences,Social Sciences,2022,51124,49995,21.4,51.5,26.5,0.6,3,2.2
+Decision Sciences,Social Sciences,2023,54394,53818,22.8,50.3,26.4,0.5,3,1.1
+Decision Sciences,Social Sciences,2024,61900,61245,23.8,49.0,26.6,0.6,3,1.1
+Decision Sciences,Social Sciences,2025,70996,70000,25.1,48.0,26.3,0.6,3,1.4
+Dentistry,Health Sciences,1950,2377,2248,81.5,16.8,1.7,0.0,1,5.4
+Dentistry,Health Sciences,1951,2926,2743,82.4,16.6,1.1,0.0,1,6.3
+Dentistry,Health Sciences,1952,2608,2464,81.1,17.1,1.8,0.0,1,5.5
+Dentistry,Health Sciences,1953,2822,2648,77.9,19.5,2.5,0.0,1,6.2
+Dentistry,Health Sciences,1954,2870,2750,75.7,21.5,2.8,0.0,1,4.2
+Dentistry,Health Sciences,1955,2401,2248,76.2,21.2,2.7,0.0,1,6.4
+Dentistry,Health Sciences,1956,1640,1493,67.4,27.9,4.7,0.0,1,9.0
+Dentistry,Health Sciences,1957,1713,1570,66.9,26.8,6.3,0.1,1,8.3
+Dentistry,Health Sciences,1958,1784,1656,63.8,30.7,5.4,0.1,1,7.2
+Dentistry,Health Sciences,1959,1941,1822,64.4,28.1,7.5,0.0,1,6.1
+Dentistry,Health Sciences,1960,2140,2023,61.8,29.1,9.0,0.0,1,5.5
+Dentistry,Health Sciences,1961,2064,1927,63.9,31.3,4.8,0.0,1,6.6
+Dentistry,Health Sciences,1962,1973,1851,60.6,32.4,7.0,0.0,1,6.2
+Dentistry,Health Sciences,1963,2181,2063,59.4,31.8,8.7,0.0,1,5.4
+Dentistry,Health Sciences,1964,2377,2285,60.6,32.9,6.5,0.0,1,3.9
+Dentistry,Health Sciences,1965,5671,5470,68.1,27.4,4.4,0.0,1,3.5
+Dentistry,Health Sciences,1966,6164,5875,66.7,27.5,5.7,0.1,1,4.7
+Dentistry,Health Sciences,1967,6656,6314,65.7,29.0,5.3,0.0,1,5.1
+Dentistry,Health Sciences,1968,7387,7062,63.0,31.0,5.9,0.1,1,4.4
+Dentistry,Health Sciences,1969,7366,7053,60.5,32.5,7.0,0.0,1,4.2
+Dentistry,Health Sciences,1970,7972,7670,60.3,31.8,7.8,0.1,1,3.8
+Dentistry,Health Sciences,1971,7822,7558,58.7,33.0,8.3,0.1,1,3.4
+Dentistry,Health Sciences,1972,7330,7092,56.9,34.3,8.7,0.1,1,3.2
+Dentistry,Health Sciences,1973,7554,7334,54.6,36.1,9.3,0.1,1,2.9
+Dentistry,Health Sciences,1974,7657,7419,52.5,36.8,10.7,0.0,1,3.1
+Dentistry,Health Sciences,1975,7778,7494,51.2,37.0,11.6,0.1,1,3.7
+Dentistry,Health Sciences,1976,7489,7228,51.7,36.8,11.3,0.2,1,3.5
+Dentistry,Health Sciences,1977,8052,7800,48.2,38.4,13.2,0.1,2,3.1
+Dentistry,Health Sciences,1978,8099,7899,45.4,39.7,14.8,0.2,2,2.5
+Dentistry,Health Sciences,1979,8041,7856,45.3,39.3,15.3,0.2,2,2.3
+Dentistry,Health Sciences,1980,8321,8103,43.5,39.7,16.5,0.3,2,2.6
+Dentistry,Health Sciences,1981,8605,8352,42.7,39.4,17.7,0.2,2,2.9
+Dentistry,Health Sciences,1982,9309,8994,41.5,39.3,18.8,0.4,2,3.4
+Dentistry,Health Sciences,1983,10013,9729,40.6,39.3,19.7,0.4,2,2.8
+Dentistry,Health Sciences,1984,10767,10494,38.1,40.0,21.6,0.2,2,2.5
+Dentistry,Health Sciences,1985,11368,11089,36.1,40.1,23.5,0.3,2,2.5
+Dentistry,Health Sciences,1986,11780,11485,35.3,39.8,24.6,0.3,2,2.5
+Dentistry,Health Sciences,1987,12097,11767,34.6,40.1,24.7,0.6,2,2.7
+Dentistry,Health Sciences,1988,12464,12091,34.1,40.5,24.7,0.7,2,3.0
+Dentistry,Health Sciences,1989,12979,12699,32.2,41.0,26.3,0.5,2,2.2
+Dentistry,Health Sciences,1990,12728,12454,30.5,41.8,27.1,0.7,2,2.2
+Dentistry,Health Sciences,1991,11664,11409,32.1,40.3,26.9,0.6,2,2.2
+Dentistry,Health Sciences,1992,10518,10223,28.9,41.2,29.1,0.8,3,2.8
+Dentistry,Health Sciences,1993,10169,9922,27.8,41.4,30.1,0.7,3,2.4
+Dentistry,Health Sciences,1994,10533,10279,26.9,41.1,31.4,0.6,3,2.4
+Dentistry,Health Sciences,1995,11477,11152,24.0,41.0,34.4,0.7,3,2.8
+Dentistry,Health Sciences,1996,11762,11387,25.4,39.2,34.9,0.6,3,3.2
+Dentistry,Health Sciences,1997,12571,12212,23.7,39.7,35.8,0.8,3,2.9
+Dentistry,Health Sciences,1998,12763,12412,23.3,38.4,37.4,0.8,3,2.8
+Dentistry,Health Sciences,1999,13371,13040,23.1,38.1,38.1,0.7,3,2.5
+Dentistry,Health Sciences,2000,14135,13759,23.7,36.6,38.9,0.8,3,2.7
+Dentistry,Health Sciences,2001,14880,14549,25.2,36.0,38.0,0.9,3,2.2
+Dentistry,Health Sciences,2002,16705,16208,24.7,34.9,39.6,0.7,3,3.0
+Dentistry,Health Sciences,2003,17859,17442,24.4,34.4,40.3,0.8,3,2.3
+Dentistry,Health Sciences,2004,18744,18267,25.3,33.2,40.7,0.8,3,2.5
+Dentistry,Health Sciences,2005,20635,19790,26.4,31.5,41.2,0.8,3,4.1
+Dentistry,Health Sciences,2006,22025,21267,26.2,31.4,41.5,1.0,3,3.4
+Dentistry,Health Sciences,2007,24208,23493,26.4,30.3,42.5,0.9,3,3.0
+Dentistry,Health Sciences,2008,25662,24935,27.4,28.9,42.7,1.0,3,2.8
+Dentistry,Health Sciences,2009,27686,26828,27.1,28.7,43.4,0.9,3,3.1
+Dentistry,Health Sciences,2010,30234,29502,25.7,28.6,44.9,0.9,3,2.4
+Dentistry,Health Sciences,2011,32734,32110,23.6,29.3,46.1,0.9,3,1.9
+Dentistry,Health Sciences,2012,34373,33629,22.3,29.2,47.4,1.1,3,2.2
+Dentistry,Health Sciences,2013,36485,35911,20.9,29.0,49.0,1.1,4,1.6
+Dentistry,Health Sciences,2014,37914,37297,19.9,29.2,49.6,1.2,4,1.6
+Dentistry,Health Sciences,2015,39768,39088,18.1,29.9,50.8,1.2,4,1.7
+Dentistry,Health Sciences,2016,39307,38590,17.1,29.6,52.0,1.4,4,1.8
+Dentistry,Health Sciences,2017,41624,40889,18.2,29.2,51.0,1.6,4,1.8
+Dentistry,Health Sciences,2018,41699,41168,17.2,29.2,52.0,1.7,4,1.3
+Dentistry,Health Sciences,2019,43308,41940,15.7,29.5,52.9,1.8,4,3.2
+Dentistry,Health Sciences,2020,48516,47473,14.2,30.0,53.7,2.1,4,2.1
+Dentistry,Health Sciences,2021,48636,47768,11.6,28.8,57.3,2.4,4,1.8
+Dentistry,Health Sciences,2022,43803,43242,9.1,29.3,59.1,2.6,4,1.3
+Dentistry,Health Sciences,2023,44633,44100,9.9,29.5,58.0,2.7,4,1.2
+Dentistry,Health Sciences,2024,50129,49716,10.3,27.7,59.0,3.0,4,0.8
+Dentistry,Health Sciences,2025,57405,56905,11.3,27.8,57.6,3.3,4,0.9
+Earth and Planetary Sciences,Physical Sciences,1950,4726,4435,79.5,19.3,1.2,0.0,1,6.2
+Earth and Planetary Sciences,Physical Sciences,1951,4850,4575,78.5,19.9,1.6,0.0,1,5.7
+Earth and Planetary Sciences,Physical Sciences,1952,5046,4766,77.9,20.4,1.7,0.0,1,5.5
+Earth and Planetary Sciences,Physical Sciences,1953,5319,5058,75.4,23.0,1.6,0.0,1,4.9
+Earth and Planetary Sciences,Physical Sciences,1954,5570,5310,75.4,22.8,1.7,0.1,1,4.7
+Earth and Planetary Sciences,Physical Sciences,1955,5857,5573,75.1,23.0,1.8,0.1,1,4.8
+Earth and Planetary Sciences,Physical Sciences,1956,5868,5583,73.1,24.6,2.3,0.0,1,4.9
+Earth and Planetary Sciences,Physical Sciences,1957,6084,5756,72.2,25.2,2.5,0.1,1,5.4
+Earth and Planetary Sciences,Physical Sciences,1958,6729,6403,72.2,25.2,2.6,0.0,1,4.8
+Earth and Planetary Sciences,Physical Sciences,1959,7358,7076,72.5,25.0,2.3,0.2,1,3.8
+Earth and Planetary Sciences,Physical Sciences,1960,8127,7814,71.0,26.1,2.6,0.2,1,3.9
+Earth and Planetary Sciences,Physical Sciences,1961,8656,8329,69.1,27.8,3.0,0.1,1,3.8
+Earth and Planetary Sciences,Physical Sciences,1962,9422,9068,69.7,27.4,2.8,0.1,1,3.8
+Earth and Planetary Sciences,Physical Sciences,1963,10140,9753,66.7,30.1,3.2,0.0,1,3.8
+Earth and Planetary Sciences,Physical Sciences,1964,10731,10356,66.0,30.4,3.5,0.1,1,3.5
+Earth and Planetary Sciences,Physical Sciences,1965,11930,11445,66.6,29.6,3.7,0.1,1,4.1
+Earth and Planetary Sciences,Physical Sciences,1966,12658,12207,63.4,32.6,3.9,0.1,1,3.6
+Earth and Planetary Sciences,Physical Sciences,1967,13646,13277,63.8,32.0,4.1,0.1,1,2.7
+Earth and Planetary Sciences,Physical Sciences,1968,13752,13404,61.5,33.9,4.5,0.1,1,2.5
+Earth and Planetary Sciences,Physical Sciences,1969,15221,14804,61.3,33.8,4.7,0.1,1,2.7
+Earth and Planetary Sciences,Physical Sciences,1970,16578,16245,59.1,35.3,5.5,0.2,1,2.0
+Earth and Planetary Sciences,Physical Sciences,1971,16544,16141,57.9,36.0,6.0,0.1,1,2.4
+Earth and Planetary Sciences,Physical Sciences,1972,17026,16692,55.6,38.0,6.3,0.1,1,2.0
+Earth and Planetary Sciences,Physical Sciences,1973,18250,17860,54.1,38.6,7.0,0.2,1,2.1
+Earth and Planetary Sciences,Physical Sciences,1974,19020,18683,53.1,39.2,7.5,0.2,1,1.8
+Earth and Planetary Sciences,Physical Sciences,1975,19220,18936,52.4,39.9,7.5,0.2,1,1.5
+Earth and Planetary Sciences,Physical Sciences,1976,20022,19715,51.3,40.1,8.3,0.2,1,1.5
+Earth and Planetary Sciences,Physical Sciences,1977,20672,20206,50.4,41.0,8.5,0.2,1,2.3
+Earth and Planetary Sciences,Physical Sciences,1978,21566,21328,50.0,41.1,8.8,0.2,1,1.1
+Earth and Planetary Sciences,Physical Sciences,1979,23082,22589,48.1,41.9,9.7,0.3,2,2.1
+Earth and Planetary Sciences,Physical Sciences,1980,23405,22979,47.9,41.8,10.0,0.2,2,1.8
+Earth and Planetary Sciences,Physical Sciences,1981,24550,24115,47.3,42.4,10.1,0.2,2,1.8
+Earth and Planetary Sciences,Physical Sciences,1982,25416,24947,46.2,42.9,10.6,0.3,2,1.8
+Earth and Planetary Sciences,Physical Sciences,1983,25553,25018,46.3,42.7,10.7,0.2,2,2.1
+Earth and Planetary Sciences,Physical Sciences,1984,27793,27353,44.3,44.0,11.5,0.2,2,1.6
+Earth and Planetary Sciences,Physical Sciences,1985,28379,27614,44.2,43.6,11.7,0.4,2,2.7
+Earth and Planetary Sciences,Physical Sciences,1986,29656,28990,43.5,43.9,12.1,0.6,2,2.2
+Earth and Planetary Sciences,Physical Sciences,1987,30674,29783,42.2,44.6,12.8,0.4,2,2.9
+Earth and Planetary Sciences,Physical Sciences,1988,31062,30558,41.6,44.7,13.3,0.4,2,1.6
+Earth and Planetary Sciences,Physical Sciences,1989,32232,31897,40.6,45.0,14.0,0.4,2,1.0
+Earth and Planetary Sciences,Physical Sciences,1990,34396,33906,38.5,45.8,15.3,0.5,2,1.4
+Earth and Planetary Sciences,Physical Sciences,1991,34651,34282,38.6,45.4,15.5,0.4,2,1.1
+Earth and Planetary Sciences,Physical Sciences,1992,35537,34998,37.9,45.3,16.3,0.5,2,1.5
+Earth and Planetary Sciences,Physical Sciences,1993,36450,36006,35.6,46.3,17.6,0.5,2,1.2
+Earth and Planetary Sciences,Physical Sciences,1994,38005,37642,35.2,45.9,18.3,0.6,2,1.0
+Earth and Planetary Sciences,Physical Sciences,1995,38746,38421,33.1,46.6,19.6,0.8,2,0.8
+Earth and Planetary Sciences,Physical Sciences,1996,41651,41373,31.6,46.8,20.7,0.9,2,0.7
+Earth and Planetary Sciences,Physical Sciences,1997,41685,41232,30.5,45.9,22.6,1.0,2,1.1
+Earth and Planetary Sciences,Physical Sciences,1998,42568,42052,29.9,45.4,23.7,1.1,2,1.2
+Earth and Planetary Sciences,Physical Sciences,1999,43121,42584,29.6,44.4,24.9,1.0,2,1.2
+Earth and Planetary Sciences,Physical Sciences,2000,47790,47236,32.1,41.8,25.0,1.1,2,1.2
+Earth and Planetary Sciences,Physical Sciences,2001,50577,50029,33.2,40.2,25.5,1.1,2,1.1
+Earth and Planetary Sciences,Physical Sciences,2002,53026,52473,33.7,39.0,26.2,1.1,2,1.0
+Earth and Planetary Sciences,Physical Sciences,2003,56849,56328,33.1,38.5,27.1,1.2,2,0.9
+Earth and Planetary Sciences,Physical Sciences,2004,58942,58445,31.7,37.9,29.0,1.4,2,0.8
+Earth and Planetary Sciences,Physical Sciences,2005,62142,61693,31.1,37.9,29.6,1.4,2,0.7
+Earth and Planetary Sciences,Physical Sciences,2006,66576,65954,30.1,37.3,31.1,1.5,2,0.9
+Earth and Planetary Sciences,Physical Sciences,2007,69714,68948,31.4,35.5,31.5,1.6,2,1.1
+Earth and Planetary Sciences,Physical Sciences,2008,74301,73622,30.6,35.0,32.7,1.8,3,0.9
+Earth and Planetary Sciences,Physical Sciences,2009,76643,75990,30.6,34.3,33.5,1.7,3,0.9
+Earth and Planetary Sciences,Physical Sciences,2010,79764,79163,31.0,34.2,33.0,1.8,3,0.8
+Earth and Planetary Sciences,Physical Sciences,2011,83008,82444,30.5,33.3,34.4,1.8,3,0.7
+Earth and Planetary Sciences,Physical Sciences,2012,85916,85288,28.7,33.3,36.0,2.0,3,0.7
+Earth and Planetary Sciences,Physical Sciences,2013,91611,90822,28.7,33.0,36.2,2.1,3,0.9
+Earth and Planetary Sciences,Physical Sciences,2014,90879,90056,25.0,33.0,39.6,2.4,3,0.9
+Earth and Planetary Sciences,Physical Sciences,2015,91492,90577,23.7,32.9,40.6,2.8,3,1.0
+Earth and Planetary Sciences,Physical Sciences,2016,92940,91999,16.9,33.9,46.2,3.0,3,1.0
+Earth and Planetary Sciences,Physical Sciences,2017,85941,84992,16.7,33.4,46.5,3.5,3,1.1
+Earth and Planetary Sciences,Physical Sciences,2018,87421,86359,16.0,32.6,47.8,3.6,4,1.2
+Earth and Planetary Sciences,Physical Sciences,2019,90211,89013,15.8,31.3,49.1,3.8,4,1.3
+Earth and Planetary Sciences,Physical Sciences,2020,91079,90107,14.4,30.4,51.0,4.3,4,1.1
+Earth and Planetary Sciences,Physical Sciences,2021,91073,90275,12.2,30.1,52.8,4.9,4,0.9
+Earth and Planetary Sciences,Physical Sciences,2022,83338,82103,10.6,29.0,55.2,5.2,4,1.5
+Earth and Planetary Sciences,Physical Sciences,2023,80853,80177,10.5,28.3,55.9,5.3,4,0.8
+Earth and Planetary Sciences,Physical Sciences,2024,85082,84449,10.4,27.5,56.8,5.2,4,0.7
+Earth and Planetary Sciences,Physical Sciences,2025,94308,93617,12.7,25.9,55.6,5.8,4,0.7
+"Economics, Econometrics and Finance",Social Sciences,1950,3942,3483,84.1,15.6,0.3,0.0,1,11.6
+"Economics, Econometrics and Finance",Social Sciences,1951,4100,3716,82.9,16.5,0.6,0.1,1,9.4
+"Economics, Econometrics and Finance",Social Sciences,1952,4340,3845,80.9,18.3,0.8,0.0,1,11.4
+"Economics, Econometrics and Finance",Social Sciences,1953,4285,3765,80.7,18.1,1.2,0.1,1,12.1
+"Economics, Econometrics and Finance",Social Sciences,1954,4229,3779,80.7,18.3,1.0,0.1,1,10.6
+"Economics, Econometrics and Finance",Social Sciences,1955,4467,4024,80.3,18.8,0.9,0.0,1,9.9
+"Economics, Econometrics and Finance",Social Sciences,1956,4395,3955,81.2,17.5,1.3,0.0,1,10.0
+"Economics, Econometrics and Finance",Social Sciences,1957,4762,4338,79.3,19.5,1.1,0.1,1,8.9
+"Economics, Econometrics and Finance",Social Sciences,1958,5437,4960,81.0,17.9,1.1,0.0,1,8.8
+"Economics, Econometrics and Finance",Social Sciences,1959,5408,5022,81.1,17.7,1.1,0.1,1,7.1
+"Economics, Econometrics and Finance",Social Sciences,1960,6460,5981,80.8,18.1,0.9,0.1,1,7.4
+"Economics, Econometrics and Finance",Social Sciences,1961,5735,5363,79.3,19.5,1.1,0.1,1,6.5
+"Economics, Econometrics and Finance",Social Sciences,1962,6076,5635,80.3,18.4,1.3,0.1,1,7.3
+"Economics, Econometrics and Finance",Social Sciences,1963,6258,5700,81.3,17.6,1.1,0.0,1,8.9
+"Economics, Econometrics and Finance",Social Sciences,1964,6806,6290,80.3,18.6,1.0,0.1,1,7.6
+"Economics, Econometrics and Finance",Social Sciences,1965,6795,6335,78.6,20.1,1.2,0.1,1,6.8
+"Economics, Econometrics and Finance",Social Sciences,1966,7788,7199,80.9,17.9,1.1,0.1,1,7.6
+"Economics, Econometrics and Finance",Social Sciences,1967,8563,7941,81.0,17.9,1.0,0.0,1,7.3
+"Economics, Econometrics and Finance",Social Sciences,1968,9865,9158,81.9,16.9,1.2,0.0,1,7.2
+"Economics, Econometrics and Finance",Social Sciences,1969,10662,9942,81.1,18.1,0.8,0.0,1,6.8
+"Economics, Econometrics and Finance",Social Sciences,1970,12566,11819,81.2,17.8,1.0,0.0,1,5.9
+"Economics, Econometrics and Finance",Social Sciences,1971,11667,10908,80.5,18.5,1.0,0.0,1,6.5
+"Economics, Econometrics and Finance",Social Sciences,1972,11977,11186,79.8,19.0,1.1,0.0,1,6.6
+"Economics, Econometrics and Finance",Social Sciences,1973,11954,11222,79.6,19.0,1.4,0.0,1,6.1
+"Economics, Econometrics and Finance",Social Sciences,1974,12567,11789,79.1,19.8,1.0,0.0,1,6.2
+"Economics, Econometrics and Finance",Social Sciences,1975,13298,12448,78.3,20.2,1.4,0.0,1,6.4
+"Economics, Econometrics and Finance",Social Sciences,1976,13686,12783,77.7,20.7,1.5,0.0,1,6.6
+"Economics, Econometrics and Finance",Social Sciences,1977,15073,14064,76.8,21.7,1.4,0.0,1,6.7
+"Economics, Econometrics and Finance",Social Sciences,1978,16421,15252,76.6,21.9,1.5,0.0,1,7.1
+"Economics, Econometrics and Finance",Social Sciences,1979,17162,16050,75.9,22.5,1.5,0.1,1,6.5
+"Economics, Econometrics and Finance",Social Sciences,1980,19754,18677,75.5,22.8,1.6,0.1,1,5.5
+"Economics, Econometrics and Finance",Social Sciences,1981,18527,17500,75.6,22.8,1.5,0.1,1,5.5
+"Economics, Econometrics and Finance",Social Sciences,1982,19137,18034,74.9,23.3,1.7,0.1,1,5.8
+"Economics, Econometrics and Finance",Social Sciences,1983,20834,19593,74.5,24.0,1.5,0.1,1,6.0
+"Economics, Econometrics and Finance",Social Sciences,1984,20929,19835,74.4,23.6,1.9,0.1,1,5.2
+"Economics, Econometrics and Finance",Social Sciences,1985,22433,21374,73.2,24.6,2.1,0.2,1,4.7
+"Economics, Econometrics and Finance",Social Sciences,1986,23147,22202,73.1,24.8,2.0,0.1,1,4.1
+"Economics, Econometrics and Finance",Social Sciences,1987,24449,23590,72.8,25.0,2.1,0.1,1,3.5
+"Economics, Econometrics and Finance",Social Sciences,1988,25460,24584,72.4,25.3,2.2,0.1,1,3.4
+"Economics, Econometrics and Finance",Social Sciences,1989,26828,25887,72.3,25.3,2.3,0.1,1,3.5
+"Economics, Econometrics and Finance",Social Sciences,1990,30024,29026,70.7,26.6,2.6,0.1,1,3.3
+"Economics, Econometrics and Finance",Social Sciences,1991,29485,28429,70.9,26.7,2.4,0.1,1,3.6
+"Economics, Econometrics and Finance",Social Sciences,1992,31430,30346,70.4,26.9,2.6,0.1,1,3.4
+"Economics, Econometrics and Finance",Social Sciences,1993,34098,32972,70.0,27.3,2.6,0.1,1,3.3
+"Economics, Econometrics and Finance",Social Sciences,1994,37863,36437,70.5,26.8,2.7,0.1,1,3.8
+"Economics, Econometrics and Finance",Social Sciences,1995,39672,38255,69.8,27.2,3.0,0.1,1,3.6
+"Economics, Econometrics and Finance",Social Sciences,1996,44185,42896,69.9,27.1,2.9,0.1,1,2.9
+"Economics, Econometrics and Finance",Social Sciences,1997,47811,46252,70.8,26.2,3.0,0.1,1,3.3
+"Economics, Econometrics and Finance",Social Sciences,1998,52868,50955,71.1,25.7,3.1,0.1,1,3.6
+"Economics, Econometrics and Finance",Social Sciences,1999,55387,53625,70.2,26.4,3.3,0.1,1,3.2
+"Economics, Econometrics and Finance",Social Sciences,2000,64117,62405,70.1,26.4,3.4,0.1,1,2.7
+"Economics, Econometrics and Finance",Social Sciences,2001,67695,66049,71.0,25.6,3.3,0.1,1,2.4
+"Economics, Econometrics and Finance",Social Sciences,2002,73619,71863,70.2,26.2,3.5,0.1,1,2.4
+"Economics, Econometrics and Finance",Social Sciences,2003,80346,78553,68.9,27.4,3.5,0.1,1,2.2
+"Economics, Econometrics and Finance",Social Sciences,2004,84944,83130,69.3,26.8,3.8,0.1,1,2.1
+"Economics, Econometrics and Finance",Social Sciences,2005,92965,90717,69.3,26.8,3.8,0.1,1,2.4
+"Economics, Econometrics and Finance",Social Sciences,2006,99976,97426,68.0,28.0,4.0,0.1,1,2.6
+"Economics, Econometrics and Finance",Social Sciences,2007,106698,104120,66.9,28.8,4.1,0.1,1,2.4
+"Economics, Econometrics and Finance",Social Sciences,2008,117159,114452,66.6,29.1,4.1,0.1,1,2.3
+"Economics, Econometrics and Finance",Social Sciences,2009,129157,126747,66.1,29.4,4.3,0.1,1,1.9
+"Economics, Econometrics and Finance",Social Sciences,2010,134379,132054,64.9,30.5,4.5,0.1,1,1.7
+"Economics, Econometrics and Finance",Social Sciences,2011,144572,142469,63.5,31.6,4.7,0.2,1,1.5
+"Economics, Econometrics and Finance",Social Sciences,2012,149212,147478,62.0,32.6,5.2,0.2,1,1.2
+"Economics, Econometrics and Finance",Social Sciences,2013,152097,150304,60.0,34.0,5.8,0.2,1,1.2
+"Economics, Econometrics and Finance",Social Sciences,2014,160194,158484,58.3,35.2,6.2,0.2,1,1.1
+"Economics, Econometrics and Finance",Social Sciences,2015,162068,160253,56.9,36.3,6.6,0.2,1,1.1
+"Economics, Econometrics and Finance",Social Sciences,2016,152554,150725,53.1,38.9,7.8,0.2,1,1.2
+"Economics, Econometrics and Finance",Social Sciences,2017,139505,137305,49.1,41.6,9.0,0.3,2,1.6
+"Economics, Econometrics and Finance",Social Sciences,2018,136188,134153,47.0,42.5,10.1,0.3,2,1.5
+"Economics, Econometrics and Finance",Social Sciences,2019,142460,140397,45.4,43.2,11.1,0.3,2,1.4
+"Economics, Econometrics and Finance",Social Sciences,2020,156935,154500,43.7,43.8,12.2,0.3,2,1.6
+"Economics, Econometrics and Finance",Social Sciences,2021,143283,140469,38.4,46.2,15.0,0.4,2,2.0
+"Economics, Econometrics and Finance",Social Sciences,2022,129291,127217,33.9,48.3,17.3,0.5,2,1.6
+"Economics, Econometrics and Finance",Social Sciences,2023,141194,138819,34.4,47.7,17.5,0.4,2,1.7
+"Economics, Econometrics and Finance",Social Sciences,2024,153786,151484,34.3,46.7,18.6,0.4,2,1.5
+"Economics, Econometrics and Finance",Social Sciences,2025,177313,174858,36.3,45.7,17.6,0.5,2,1.4
+Energy,Physical Sciences,1950,713,661,68.4,29.2,2.4,0.0,1,7.3
+Energy,Physical Sciences,1951,695,624,68.1,27.6,4.3,0.0,1,10.2
+Energy,Physical Sciences,1952,764,674,68.8,27.0,4.0,0.1,1,11.8
+Energy,Physical Sciences,1953,833,757,65.1,30.5,4.4,0.0,1,9.1
+Energy,Physical Sciences,1954,989,897,65.8,31.0,3.2,0.0,1,9.3
+Energy,Physical Sciences,1955,961,850,65.4,29.5,4.9,0.1,1,11.6
+Energy,Physical Sciences,1956,1181,1047,67.4,27.8,4.8,0.0,1,11.3
+Energy,Physical Sciences,1957,1369,1212,65.7,29.2,5.0,0.1,1,11.5
+Energy,Physical Sciences,1958,1555,1431,63.9,31.5,4.3,0.3,1,8.0
+Energy,Physical Sciences,1959,1913,1752,61.6,33.1,5.3,0.0,1,8.4
+Energy,Physical Sciences,1960,1823,1718,62.9,32.9,4.0,0.1,1,5.8
+Energy,Physical Sciences,1961,2054,1948,55.7,37.4,6.8,0.2,1,5.2
+Energy,Physical Sciences,1962,2267,2129,58.4,35.2,6.2,0.2,1,6.1
+Energy,Physical Sciences,1963,2301,2163,60.1,33.6,6.2,0.1,1,6.0
+Energy,Physical Sciences,1964,2347,2268,56.9,36.7,6.0,0.3,1,3.4
+Energy,Physical Sciences,1965,2766,2706,56.7,36.8,6.4,0.1,1,2.2
+Energy,Physical Sciences,1966,2819,2764,54.4,38.6,6.9,0.1,1,2.0
+Energy,Physical Sciences,1967,3340,3255,54.1,39.0,6.8,0.1,1,2.5
+Energy,Physical Sciences,1968,3850,3760,53.5,37.7,8.8,0.1,1,2.3
+Energy,Physical Sciences,1969,3602,3518,49.4,42.5,8.0,0.1,2,2.3
+Energy,Physical Sciences,1970,3914,3843,51.7,40.2,7.9,0.3,1,1.8
+Energy,Physical Sciences,1971,3785,3712,51.6,40.2,8.1,0.2,1,1.9
+Energy,Physical Sciences,1972,3627,3550,51.9,39.4,8.5,0.2,1,2.1
+Energy,Physical Sciences,1973,3888,3779,55.6,36.1,8.0,0.3,1,2.8
+Energy,Physical Sciences,1974,4536,4362,57.3,34.1,8.2,0.4,1,3.8
+Energy,Physical Sciences,1975,4931,4766,50.9,38.6,10.2,0.3,1,3.3
+Energy,Physical Sciences,1976,4332,4163,52.2,37.4,10.2,0.1,1,3.9
+Energy,Physical Sciences,1977,5148,4994,52.3,36.5,11.0,0.3,1,3.0
+Energy,Physical Sciences,1978,5233,5072,54.6,35.6,9.4,0.3,1,3.1
+Energy,Physical Sciences,1979,6226,6040,53.5,36.4,10.0,0.1,1,3.0
+Energy,Physical Sciences,1980,6778,6596,52.7,36.7,10.3,0.2,1,2.7
+Energy,Physical Sciences,1981,6855,6717,50.0,38.5,11.1,0.3,2,2.0
+Energy,Physical Sciences,1982,7196,7041,47.6,39.7,12.5,0.2,2,2.2
+Energy,Physical Sciences,1983,6798,6659,44.3,41.6,14.0,0.2,2,2.0
+Energy,Physical Sciences,1984,6703,6578,40.2,44.3,15.3,0.2,2,1.9
+Energy,Physical Sciences,1985,6367,6223,38.9,45.6,15.2,0.3,2,2.3
+Energy,Physical Sciences,1986,6064,5906,39.0,44.6,16.2,0.2,2,2.6
+Energy,Physical Sciences,1987,6086,5944,37.8,45.1,16.8,0.2,2,2.3
+Energy,Physical Sciences,1988,6112,6029,38.0,45.4,16.4,0.2,2,1.4
+Energy,Physical Sciences,1989,6244,6143,39.1,45.1,15.6,0.2,2,1.6
+Energy,Physical Sciences,1990,6752,6644,39.3,44.0,16.4,0.3,2,1.6
+Energy,Physical Sciences,1991,6838,6742,41.2,41.9,16.8,0.1,2,1.4
+Energy,Physical Sciences,1992,6988,6893,39.5,42.6,17.7,0.2,2,1.4
+Energy,Physical Sciences,1993,7315,7198,38.2,43.9,17.7,0.1,2,1.6
+Energy,Physical Sciences,1994,7937,7850,38.6,42.6,18.5,0.3,2,1.1
+Energy,Physical Sciences,1995,7952,7844,37.5,43.5,18.6,0.4,2,1.4
+Energy,Physical Sciences,1996,8422,8284,38.1,42.8,18.9,0.2,2,1.6
+Energy,Physical Sciences,1997,9055,8819,39.1,41.0,19.8,0.2,2,2.6
+Energy,Physical Sciences,1998,9333,9120,39.3,39.6,20.7,0.4,2,2.3
+Energy,Physical Sciences,1999,9855,9725,40.5,38.6,20.7,0.2,2,1.3
+Energy,Physical Sciences,2000,12443,12296,47.0,33.7,18.8,0.4,2,1.2
+Energy,Physical Sciences,2001,13898,13748,49.0,32.0,18.6,0.4,2,1.1
+Energy,Physical Sciences,2002,15595,15248,48.0,32.6,19.0,0.3,2,2.2
+Energy,Physical Sciences,2003,17962,17414,48.5,30.9,20.3,0.4,2,3.1
+Energy,Physical Sciences,2004,19336,19152,48.4,29.7,21.4,0.4,2,1.0
+Energy,Physical Sciences,2005,22102,21891,45.4,31.3,22.9,0.4,2,1.0
+Energy,Physical Sciences,2006,24859,24554,45.7,30.7,23.1,0.4,2,1.2
+Energy,Physical Sciences,2007,28308,27978,46.4,29.0,24.2,0.5,2,1.2
+Energy,Physical Sciences,2008,32559,32221,46.1,28.8,24.7,0.4,2,1.0
+Energy,Physical Sciences,2009,36977,36653,43.4,29.5,26.6,0.4,2,0.9
+Energy,Physical Sciences,2010,41499,41168,41.7,29.7,28.0,0.6,2,0.8
+Energy,Physical Sciences,2011,49113,48742,39.2,30.0,30.3,0.6,2,0.8
+Energy,Physical Sciences,2012,52552,52158,34.9,30.7,33.6,0.7,2,0.7
+Energy,Physical Sciences,2013,57745,57256,31.0,31.9,36.3,0.8,3,0.8
+Energy,Physical Sciences,2014,60059,59596,26.3,32.3,40.5,0.8,3,0.8
+Energy,Physical Sciences,2015,60694,59434,23.0,33.1,43.0,0.9,3,2.1
+Energy,Physical Sciences,2016,61328,60637,18.2,33.1,47.5,1.2,3,1.1
+Energy,Physical Sciences,2017,60718,60023,16.6,33.0,48.9,1.5,4,1.1
+Energy,Physical Sciences,2018,64379,63767,14.4,31.7,52.0,2.0,4,1.0
+Energy,Physical Sciences,2019,69403,68567,13.5,30.0,54.1,2.4,4,1.2
+Energy,Physical Sciences,2020,72729,71986,12.4,29.3,55.6,2.7,4,1.0
+Energy,Physical Sciences,2021,73353,72588,10.4,28.1,58.2,3.3,4,1.0
+Energy,Physical Sciences,2022,75209,74310,8.5,25.6,62.1,3.8,5,1.2
+Energy,Physical Sciences,2023,78179,77420,8.9,25.5,61.3,4.3,5,1.0
+Energy,Physical Sciences,2024,88743,87995,9.0,24.2,62.0,4.8,5,0.8
+Energy,Physical Sciences,2025,97200,96519,10.2,23.4,61.1,5.3,5,0.7
+Engineering,Physical Sciences,1950,10812,9911,70.4,27.8,1.7,0.1,1,8.3
+Engineering,Physical Sciences,1951,10656,9839,67.6,29.9,2.2,0.3,1,7.7
+Engineering,Physical Sciences,1952,11543,10755,67.5,30.3,2.1,0.1,1,6.8
+Engineering,Physical Sciences,1953,12588,11642,66.0,31.3,2.6,0.1,1,7.5
+Engineering,Physical Sciences,1954,13040,12163,65.3,32.2,2.4,0.1,1,6.7
+Engineering,Physical Sciences,1955,13653,12756,66.5,31.0,2.3,0.2,1,6.6
+Engineering,Physical Sciences,1956,14837,13748,66.1,30.7,3.0,0.2,1,7.3
+Engineering,Physical Sciences,1957,16236,15056,66.9,30.2,2.7,0.2,1,7.3
+Engineering,Physical Sciences,1958,17515,16201,65.7,31.5,2.6,0.2,1,7.5
+Engineering,Physical Sciences,1959,19203,17913,65.2,31.8,2.9,0.1,1,6.7
+Engineering,Physical Sciences,1960,21899,20578,65.9,30.6,3.3,0.1,1,6.0
+Engineering,Physical Sciences,1961,22443,21237,64.1,32.4,3.3,0.2,1,5.4
+Engineering,Physical Sciences,1962,23242,21977,63.2,33.1,3.4,0.2,1,5.4
+Engineering,Physical Sciences,1963,26201,24717,60.8,34.8,4.3,0.1,1,5.7
+Engineering,Physical Sciences,1964,27042,25795,58.9,36.4,4.4,0.3,1,4.6
+Engineering,Physical Sciences,1965,32427,31033,59.6,35.7,4.5,0.2,1,4.3
+Engineering,Physical Sciences,1966,36539,35208,59.5,35.6,4.7,0.2,1,3.6
+Engineering,Physical Sciences,1967,39541,38138,57.6,37.1,5.2,0.1,1,3.5
+Engineering,Physical Sciences,1968,41669,40103,56.7,38.1,5.0,0.1,1,3.8
+Engineering,Physical Sciences,1969,43148,41424,56.5,38.0,5.4,0.2,1,4.0
+Engineering,Physical Sciences,1970,48825,47159,54.8,39.4,5.5,0.2,1,3.4
+Engineering,Physical Sciences,1971,47224,45661,53.4,40.3,6.1,0.2,1,3.3
+Engineering,Physical Sciences,1972,51207,49529,52.9,40.5,6.4,0.2,1,3.3
+Engineering,Physical Sciences,1973,50191,48418,51.1,41.8,7.0,0.2,1,3.5
+Engineering,Physical Sciences,1974,51840,50243,49.3,42.5,8.0,0.2,2,3.1
+Engineering,Physical Sciences,1975,56660,54789,47.6,44.1,8.2,0.1,2,3.3
+Engineering,Physical Sciences,1976,56858,55464,46.6,44.7,8.6,0.1,2,2.5
+Engineering,Physical Sciences,1977,58952,57583,46.3,44.4,9.2,0.1,2,2.3
+Engineering,Physical Sciences,1978,60559,59001,45.9,44.5,9.5,0.1,2,2.6
+Engineering,Physical Sciences,1979,63195,61564,44.7,44.6,10.5,0.2,2,2.6
+Engineering,Physical Sciences,1980,67796,66248,45.2,44.1,10.5,0.1,2,2.3
+Engineering,Physical Sciences,1981,68047,66557,43.0,44.8,12.0,0.2,2,2.2
+Engineering,Physical Sciences,1982,69560,67870,43.1,44.8,11.9,0.2,2,2.4
+Engineering,Physical Sciences,1983,73809,72069,42.0,45.0,12.8,0.2,2,2.4
+Engineering,Physical Sciences,1984,76269,74429,41.2,45.8,12.8,0.2,2,2.4
+Engineering,Physical Sciences,1985,82015,79860,39.7,46.4,13.7,0.2,2,2.6
+Engineering,Physical Sciences,1986,84592,82197,39.2,46.6,14.0,0.2,2,2.8
+Engineering,Physical Sciences,1987,87993,85675,38.4,46.5,14.9,0.2,2,2.6
+Engineering,Physical Sciences,1988,91497,89410,38.2,46.7,14.9,0.2,2,2.3
+Engineering,Physical Sciences,1989,101109,98216,37.5,46.7,15.5,0.3,2,2.9
+Engineering,Physical Sciences,1990,108434,105196,37.2,46.5,16.1,0.3,2,3.0
+Engineering,Physical Sciences,1991,112160,109219,35.7,46.9,17.1,0.2,2,2.6
+Engineering,Physical Sciences,1992,115609,113086,35.2,47.3,17.2,0.3,2,2.2
+Engineering,Physical Sciences,1993,124160,121301,34.9,46.6,18.2,0.3,2,2.3
+Engineering,Physical Sciences,1994,126989,124466,34.2,46.6,18.9,0.4,2,2.0
+Engineering,Physical Sciences,1995,132174,129947,33.2,46.7,19.8,0.3,2,1.7
+Engineering,Physical Sciences,1996,143339,140156,33.0,46.4,20.2,0.4,2,2.2
+Engineering,Physical Sciences,1997,149200,145857,33.6,45.4,20.6,0.4,2,2.2
+Engineering,Physical Sciences,1998,159729,155880,33.9,45.2,20.5,0.4,2,2.4
+Engineering,Physical Sciences,1999,172239,168799,36.1,42.9,20.6,0.4,2,2.0
+Engineering,Physical Sciences,2000,204294,200818,40.4,39.7,19.5,0.4,2,1.7
+Engineering,Physical Sciences,2001,216184,212337,42.5,37.7,19.5,0.4,2,1.8
+Engineering,Physical Sciences,2002,239197,234889,43.5,36.7,19.4,0.4,2,1.8
+Engineering,Physical Sciences,2003,267650,262609,44.1,35.3,20.1,0.5,2,1.9
+Engineering,Physical Sciences,2004,291872,288792,44.4,34.8,20.3,0.5,2,1.1
+Engineering,Physical Sciences,2005,318096,315099,45.2,33.7,20.6,0.5,2,0.9
+Engineering,Physical Sciences,2006,351678,347779,44.5,33.9,21.1,0.5,2,1.1
+Engineering,Physical Sciences,2007,374147,370687,46.5,32.0,21.1,0.5,2,0.9
+Engineering,Physical Sciences,2008,395096,391822,46.4,31.7,21.4,0.5,2,0.8
+Engineering,Physical Sciences,2009,421589,418417,45.6,31.6,22.3,0.5,2,0.8
+Engineering,Physical Sciences,2010,445377,442669,44.2,32.1,23.2,0.5,2,0.6
+Engineering,Physical Sciences,2011,485235,482201,40.9,33.6,24.9,0.6,2,0.6
+Engineering,Physical Sciences,2012,487455,484736,37.1,35.5,26.8,0.6,2,0.6
+Engineering,Physical Sciences,2013,513027,510199,34.5,36.5,28.3,0.7,2,0.6
+Engineering,Physical Sciences,2014,514188,511195,30.2,38.1,30.9,0.8,3,0.6
+Engineering,Physical Sciences,2015,489015,485256,28.0,38.5,32.7,0.9,3,0.8
+Engineering,Physical Sciences,2016,496808,491834,21.1,39.7,38.2,1.0,3,1.0
+Engineering,Physical Sciences,2017,470593,465257,20.1,40.0,38.8,1.2,3,1.1
+Engineering,Physical Sciences,2018,489208,484222,17.7,39.4,41.5,1.4,3,1.0
+Engineering,Physical Sciences,2019,522641,515919,17.3,38.3,42.9,1.5,3,1.3
+Engineering,Physical Sciences,2020,536946,530814,15.6,37.4,45.3,1.7,3,1.1
+Engineering,Physical Sciences,2021,522508,514980,12.7,36.6,48.7,1.9,4,1.4
+Engineering,Physical Sciences,2022,514796,506840,10.2,34.3,53.1,2.4,4,1.5
+Engineering,Physical Sciences,2023,539341,533052,11.2,33.4,52.9,2.6,4,1.2
+Engineering,Physical Sciences,2024,602156,595824,11.8,31.2,54.1,2.9,4,1.1
+Engineering,Physical Sciences,2025,675079,667642,12.9,29.8,54.0,3.2,4,1.1
+Environmental Science,Physical Sciences,1950,4716,4414,74.6,23.0,2.3,0.1,1,6.4
+Environmental Science,Physical Sciences,1951,4346,4029,73.0,23.8,3.0,0.2,1,7.3
+Environmental Science,Physical Sciences,1952,4506,4170,72.6,25.3,2.0,0.2,1,7.5
+Environmental Science,Physical Sciences,1953,4958,4586,71.4,25.7,2.7,0.2,1,7.5
+Environmental Science,Physical Sciences,1954,5081,4682,69.9,27.0,2.8,0.3,1,7.9
+Environmental Science,Physical Sciences,1955,5415,5025,69.1,27.8,3.1,0.1,1,7.2
+Environmental Science,Physical Sciences,1956,5438,5002,67.5,29.0,3.3,0.1,1,8.0
+Environmental Science,Physical Sciences,1957,5960,5558,66.7,29.4,3.8,0.1,1,6.7
+Environmental Science,Physical Sciences,1958,6013,5590,66.7,29.1,4.0,0.2,1,7.0
+Environmental Science,Physical Sciences,1959,6621,6168,66.7,29.2,4.0,0.2,1,6.8
+Environmental Science,Physical Sciences,1960,8327,7826,65.1,30.4,4.3,0.2,1,6.0
+Environmental Science,Physical Sciences,1961,7752,7244,64.2,31.0,4.6,0.1,1,6.6
+Environmental Science,Physical Sciences,1962,7559,7094,63.0,32.7,4.2,0.1,1,6.2
+Environmental Science,Physical Sciences,1963,8192,7713,61.7,32.5,5.7,0.1,1,5.8
+Environmental Science,Physical Sciences,1964,8784,8313,60.9,33.2,5.8,0.1,1,5.4
+Environmental Science,Physical Sciences,1965,9472,8949,60.8,33.8,5.2,0.2,1,5.5
+Environmental Science,Physical Sciences,1966,10292,9636,60.6,34.0,5.4,0.1,1,6.4
+Environmental Science,Physical Sciences,1967,11263,10620,59.2,34.8,5.8,0.2,1,5.7
+Environmental Science,Physical Sciences,1968,11871,11284,59.0,35.3,5.6,0.0,1,4.9
+Environmental Science,Physical Sciences,1969,12611,11993,59.3,35.0,5.7,0.1,1,4.9
+Environmental Science,Physical Sciences,1970,16275,15611,59.2,34.6,6.0,0.1,1,4.1
+Environmental Science,Physical Sciences,1971,14780,14155,58.0,35.8,5.9,0.2,1,4.2
+Environmental Science,Physical Sciences,1972,16133,15505,57.0,36.3,6.6,0.2,1,3.9
+Environmental Science,Physical Sciences,1973,16632,16086,55.0,37.8,7.0,0.2,1,3.3
+Environmental Science,Physical Sciences,1974,17220,16565,53.3,39.0,7.6,0.1,1,3.8
+Environmental Science,Physical Sciences,1975,18591,18115,49.2,41.3,9.4,0.1,2,2.6
+Environmental Science,Physical Sciences,1976,18956,18376,48.3,42.6,9.0,0.1,2,3.1
+Environmental Science,Physical Sciences,1977,19953,19302,46.8,43.1,10.0,0.1,2,3.3
+Environmental Science,Physical Sciences,1978,21273,20710,46.0,43.5,10.3,0.1,2,2.6
+Environmental Science,Physical Sciences,1979,22989,22278,45.4,43.7,10.8,0.1,2,3.1
+Environmental Science,Physical Sciences,1980,25622,24960,45.6,43.5,10.7,0.1,2,2.6
+Environmental Science,Physical Sciences,1981,24029,23296,44.0,44.5,11.4,0.1,2,3.1
+Environmental Science,Physical Sciences,1982,25026,24270,43.2,45.3,11.5,0.1,2,3.0
+Environmental Science,Physical Sciences,1983,25797,24953,43.0,44.5,12.3,0.1,2,3.3
+Environmental Science,Physical Sciences,1984,27373,26566,41.8,45.8,12.2,0.2,2,2.9
+Environmental Science,Physical Sciences,1985,27449,26658,40.1,46.2,13.6,0.1,2,2.9
+Environmental Science,Physical Sciences,1986,28803,28093,40.6,45.5,13.7,0.2,2,2.5
+Environmental Science,Physical Sciences,1987,29812,28993,39.6,45.9,14.4,0.2,2,2.7
+Environmental Science,Physical Sciences,1988,30590,29781,39.2,46.0,14.6,0.1,2,2.6
+Environmental Science,Physical Sciences,1989,32929,32133,38.8,45.5,15.5,0.2,2,2.4
+Environmental Science,Physical Sciences,1990,38369,37572,40.0,44.5,15.2,0.2,2,2.1
+Environmental Science,Physical Sciences,1991,37262,36372,39.6,44.4,15.8,0.2,2,2.4
+Environmental Science,Physical Sciences,1992,40692,39707,40.3,43.4,16.0,0.2,2,2.4
+Environmental Science,Physical Sciences,1993,42875,41893,38.9,44.0,16.9,0.2,2,2.3
+Environmental Science,Physical Sciences,1994,46158,45163,37.6,44.2,18.0,0.3,2,2.2
+Environmental Science,Physical Sciences,1995,48894,47961,36.3,44.0,19.3,0.3,2,1.9
+Environmental Science,Physical Sciences,1996,53048,52008,36.3,43.6,19.7,0.4,2,2.0
+Environmental Science,Physical Sciences,1997,56508,55221,36.3,43.0,20.3,0.4,2,2.3
+Environmental Science,Physical Sciences,1998,61441,60179,36.1,42.1,21.4,0.5,2,2.1
+Environmental Science,Physical Sciences,1999,64928,63592,37.2,41.0,21.3,0.5,2,2.1
+Environmental Science,Physical Sciences,2000,78048,76790,38.3,39.6,21.7,0.5,2,1.6
+Environmental Science,Physical Sciences,2001,79664,78668,38.7,38.0,22.7,0.5,2,1.3
+Environmental Science,Physical Sciences,2002,88904,87517,38.3,37.1,24.0,0.6,2,1.6
+Environmental Science,Physical Sciences,2003,97336,95690,38.4,36.3,24.6,0.6,2,1.7
+Environmental Science,Physical Sciences,2004,102817,101728,38.0,35.7,25.5,0.8,2,1.1
+Environmental Science,Physical Sciences,2005,114526,113443,36.8,36.2,26.2,0.8,2,0.9
+Environmental Science,Physical Sciences,2006,123483,122279,36.9,35.2,27.0,0.9,2,1.0
+Environmental Science,Physical Sciences,2007,131253,130037,38.1,33.1,27.9,0.9,2,0.9
+Environmental Science,Physical Sciences,2008,139615,138436,38.5,32.5,28.1,0.9,2,0.8
+Environmental Science,Physical Sciences,2009,152067,150841,37.0,32.5,29.6,0.9,2,0.8
+Environmental Science,Physical Sciences,2010,163974,162801,36.8,32.1,30.0,1.1,2,0.7
+Environmental Science,Physical Sciences,2011,174610,173468,36.8,31.3,30.7,1.2,2,0.7
+Environmental Science,Physical Sciences,2012,183625,182316,33.9,32.5,32.3,1.3,2,0.7
+Environmental Science,Physical Sciences,2013,194295,192494,31.7,32.8,34.1,1.4,3,0.9
+Environmental Science,Physical Sciences,2014,196799,195332,29.0,33.1,36.3,1.6,3,0.7
+Environmental Science,Physical Sciences,2015,197644,196120,26.9,33.5,37.8,1.8,3,0.8
+Environmental Science,Physical Sciences,2016,202587,200811,22.4,34.0,41.6,2.0,3,0.9
+Environmental Science,Physical Sciences,2017,193815,191924,20.8,34.6,42.4,2.2,3,1.0
+Environmental Science,Physical Sciences,2018,199265,197294,19.5,33.7,44.5,2.4,3,1.0
+Environmental Science,Physical Sciences,2019,208280,206382,18.5,32.9,46.0,2.7,3,0.9
+Environmental Science,Physical Sciences,2020,220548,218426,16.5,32.3,48.2,3.0,4,1.0
+Environmental Science,Physical Sciences,2021,218848,216477,14.1,31.5,50.7,3.7,4,1.1
+Environmental Science,Physical Sciences,2022,214463,211626,12.2,29.9,53.8,4.1,4,1.3
+Environmental Science,Physical Sciences,2023,222356,220320,12.6,29.9,53.2,4.3,4,0.9
+Environmental Science,Physical Sciences,2024,248653,246464,13.5,28.8,53.1,4.5,4,0.9
+Environmental Science,Physical Sciences,2025,282738,280570,14.1,28.4,52.7,4.9,4,0.8
+Health Professions,Health Sciences,1950,3874,2616,82.6,15.9,1.5,0.0,1,32.5
+Health Professions,Health Sciences,1951,4519,3238,82.6,15.3,2.1,0.0,1,28.3
+Health Professions,Health Sciences,1952,4423,3061,81.6,16.9,1.5,0.0,1,30.8
+Health Professions,Health Sciences,1953,4296,3112,81.5,16.7,1.7,0.1,1,27.6
+Health Professions,Health Sciences,1954,4247,3247,78.6,19.0,2.4,0.0,1,23.5
+Health Professions,Health Sciences,1955,4183,3162,80.6,17.3,2.0,0.1,1,24.4
+Health Professions,Health Sciences,1956,4064,3134,78.2,18.9,2.8,0.1,1,22.9
+Health Professions,Health Sciences,1957,4195,3294,77.1,19.8,3.0,0.1,1,21.5
+Health Professions,Health Sciences,1958,4333,3388,76.5,20.2,3.3,0.0,1,21.8
+Health Professions,Health Sciences,1959,4258,3321,76.9,20.6,2.5,0.0,1,22.0
+Health Professions,Health Sciences,1960,4410,3370,75.8,21.1,3.1,0.0,1,23.6
+Health Professions,Health Sciences,1961,4599,3632,74.9,21.7,3.1,0.2,1,21.0
+Health Professions,Health Sciences,1962,4865,3917,74.8,21.2,3.9,0.1,1,19.5
+Health Professions,Health Sciences,1963,5556,4458,72.3,22.0,5.3,0.5,1,19.8
+Health Professions,Health Sciences,1964,6344,5264,72.8,22.5,4.5,0.3,1,17.0
+Health Professions,Health Sciences,1965,7087,5901,75.0,20.3,4.6,0.1,1,16.7
+Health Professions,Health Sciences,1966,7546,6163,76.2,18.7,4.8,0.2,1,18.3
+Health Professions,Health Sciences,1967,7512,6044,73.5,21.3,5.1,0.1,1,19.5
+Health Professions,Health Sciences,1968,8353,6906,72.0,22.3,5.4,0.2,1,17.3
+Health Professions,Health Sciences,1969,8466,7086,72.1,21.4,6.3,0.3,1,16.3
+Health Professions,Health Sciences,1970,8967,7477,72.1,21.8,5.9,0.2,1,16.6
+Health Professions,Health Sciences,1971,8628,7289,69.4,24.0,6.5,0.2,1,15.5
+Health Professions,Health Sciences,1972,8667,7276,70.0,23.7,6.1,0.2,1,16.0
+Health Professions,Health Sciences,1973,8484,7182,69.0,23.7,7.1,0.1,1,15.3
+Health Professions,Health Sciences,1974,8801,7420,69.3,23.5,6.9,0.3,1,15.7
+Health Professions,Health Sciences,1975,9732,8251,67.5,24.7,7.4,0.4,1,15.2
+Health Professions,Health Sciences,1976,9822,8428,66.7,24.9,8.2,0.2,1,14.2
+Health Professions,Health Sciences,1977,9615,8280,64.9,26.7,8.2,0.2,1,13.9
+Health Professions,Health Sciences,1978,10678,9164,65.3,25.9,8.6,0.2,1,14.2
+Health Professions,Health Sciences,1979,11043,9478,65.9,25.3,8.7,0.1,1,14.2
+Health Professions,Health Sciences,1980,10959,9462,62.6,27.5,9.7,0.2,1,13.7
+Health Professions,Health Sciences,1981,10885,9494,63.1,27.4,9.3,0.2,1,12.8
+Health Professions,Health Sciences,1982,11187,9783,61.5,27.4,10.8,0.2,1,12.6
+Health Professions,Health Sciences,1983,11228,9881,61.0,28.1,10.7,0.2,1,12.0
+Health Professions,Health Sciences,1984,11563,10234,60.2,27.9,11.7,0.2,1,11.5
+Health Professions,Health Sciences,1985,11801,10513,58.1,29.2,12.5,0.2,1,10.9
+Health Professions,Health Sciences,1986,11979,10686,58.2,29.0,12.6,0.2,1,10.8
+Health Professions,Health Sciences,1987,12637,11015,57.3,29.1,13.3,0.2,1,12.8
+Health Professions,Health Sciences,1988,13800,11388,57.4,28.6,13.8,0.2,1,17.5
+Health Professions,Health Sciences,1989,14053,12127,57.0,28.4,14.4,0.2,1,13.7
+Health Professions,Health Sciences,1990,14237,12447,56.0,28.4,15.4,0.2,1,12.6
+Health Professions,Health Sciences,1991,14429,12729,55.4,29.2,15.2,0.2,1,11.8
+Health Professions,Health Sciences,1992,14376,12582,55.6,28.5,15.6,0.3,1,12.5
+Health Professions,Health Sciences,1993,15557,13752,55.3,28.7,15.7,0.3,1,11.6
+Health Professions,Health Sciences,1994,16618,14780,55.1,28.9,15.7,0.3,1,11.1
+Health Professions,Health Sciences,1995,17913,16059,53.3,29.3,17.0,0.4,1,10.4
+Health Professions,Health Sciences,1996,18916,17050,53.1,28.6,17.8,0.5,1,9.9
+Health Professions,Health Sciences,1997,20381,18476,52.5,29.4,17.5,0.6,1,9.3
+Health Professions,Health Sciences,1998,21071,19035,52.7,28.9,17.9,0.5,1,9.7
+Health Professions,Health Sciences,1999,22386,20181,52.4,29.0,18.0,0.5,1,9.8
+Health Professions,Health Sciences,2000,24924,22680,51.8,29.0,18.7,0.6,1,9.0
+Health Professions,Health Sciences,2001,27222,25136,53.6,28.3,17.5,0.6,1,7.7
+Health Professions,Health Sciences,2002,29701,27595,52.1,28.6,18.6,0.7,1,7.1
+Health Professions,Health Sciences,2003,31984,29805,51.7,28.8,18.8,0.7,1,6.8
+Health Professions,Health Sciences,2004,34813,32400,50.3,28.1,20.8,0.8,1,6.9
+Health Professions,Health Sciences,2005,38197,35171,50.5,27.9,20.9,0.8,1,7.9
+Health Professions,Health Sciences,2006,41576,38732,49.5,27.9,21.8,0.8,2,6.8
+Health Professions,Health Sciences,2007,43455,40536,49.9,27.3,21.9,0.9,2,6.7
+Health Professions,Health Sciences,2008,47416,44424,49.1,27.8,22.1,1.0,2,6.3
+Health Professions,Health Sciences,2009,49453,46541,48.2,27.6,23.2,1.0,2,5.9
+Health Professions,Health Sciences,2010,53454,50202,47.3,28.1,23.6,1.1,2,6.1
+Health Professions,Health Sciences,2011,55459,52662,46.7,27.6,24.6,1.1,2,5.0
+Health Professions,Health Sciences,2012,59227,56736,44.9,28.5,25.5,1.2,2,4.2
+Health Professions,Health Sciences,2013,62143,58970,42.7,28.5,27.5,1.3,2,5.1
+Health Professions,Health Sciences,2014,65295,62427,39.5,29.6,29.4,1.6,2,4.4
+Health Professions,Health Sciences,2015,65989,63229,38.8,29.9,29.6,1.6,2,4.2
+Health Professions,Health Sciences,2016,67664,64823,34.9,31.1,32.0,2.0,2,4.2
+Health Professions,Health Sciences,2017,67585,64968,33.5,31.7,32.6,2.2,2,3.9
+Health Professions,Health Sciences,2018,66016,63388,30.1,32.4,35.2,2.3,3,4.0
+Health Professions,Health Sciences,2019,71882,68232,27.6,34.3,35.5,2.6,3,5.1
+Health Professions,Health Sciences,2020,75810,73181,26.1,33.8,37.1,3.0,3,3.5
+Health Professions,Health Sciences,2021,72567,70175,21.5,34.8,40.2,3.5,3,3.3
+Health Professions,Health Sciences,2022,69266,66891,17.9,36.4,41.6,4.1,3,3.4
+Health Professions,Health Sciences,2023,73323,71091,18.7,36.4,40.8,4.1,3,3.0
+Health Professions,Health Sciences,2024,83039,80874,18.8,34.9,41.6,4.6,3,2.6
+Health Professions,Health Sciences,2025,93376,91275,19.7,33.0,42.7,4.7,3,2.3
+Immunology and Microbiology,Life Sciences,1950,5604,5435,61.6,33.4,4.8,0.1,1,3.0
+Immunology and Microbiology,Life Sciences,1951,5619,5405,59.6,33.9,6.4,0.0,1,3.8
+Immunology and Microbiology,Life Sciences,1952,5720,5565,59.3,34.4,6.2,0.0,1,2.7
+Immunology and Microbiology,Life Sciences,1953,6293,6126,56.2,37.0,6.8,0.0,1,2.7
+Immunology and Microbiology,Life Sciences,1954,6223,6057,54.1,38.0,7.8,0.1,1,2.7
+Immunology and Microbiology,Life Sciences,1955,6318,6187,52.7,39.0,8.1,0.1,1,2.1
+Immunology and Microbiology,Life Sciences,1956,6389,6283,53.9,38.5,7.5,0.1,1,1.7
+Immunology and Microbiology,Life Sciences,1957,6966,6852,52.9,38.2,8.8,0.0,1,1.6
+Immunology and Microbiology,Life Sciences,1958,7378,7265,52.3,38.4,9.3,0.0,1,1.5
+Immunology and Microbiology,Life Sciences,1959,7806,7663,52.1,39.1,8.7,0.1,1,1.8
+Immunology and Microbiology,Life Sciences,1960,8517,8392,49.7,40.9,9.3,0.1,2,1.5
+Immunology and Microbiology,Life Sciences,1961,8446,8316,49.0,42.0,8.9,0.1,2,1.5
+Immunology and Microbiology,Life Sciences,1962,8576,8406,47.8,42.3,9.8,0.1,2,2.0
+Immunology and Microbiology,Life Sciences,1963,9643,9413,45.9,43.7,10.3,0.1,2,2.4
+Immunology and Microbiology,Life Sciences,1964,10154,10028,43.2,44.8,11.8,0.1,2,1.2
+Immunology and Microbiology,Life Sciences,1965,10782,10598,42.3,45.1,12.4,0.2,2,1.7
+Immunology and Microbiology,Life Sciences,1966,11683,11470,41.7,45.8,12.3,0.1,2,1.8
+Immunology and Microbiology,Life Sciences,1967,12143,11947,39.3,47.6,12.9,0.2,2,1.6
+Immunology and Microbiology,Life Sciences,1968,12868,12667,38.2,47.9,13.8,0.1,2,1.6
+Immunology and Microbiology,Life Sciences,1969,13705,13543,37.3,47.8,14.8,0.1,2,1.2
+Immunology and Microbiology,Life Sciences,1970,15271,15026,36.1,48.1,15.7,0.1,2,1.6
+Immunology and Microbiology,Life Sciences,1971,14746,14493,33.6,49.4,16.9,0.1,2,1.7
+Immunology and Microbiology,Life Sciences,1972,14525,14329,31.2,50.9,17.8,0.1,2,1.3
+Immunology and Microbiology,Life Sciences,1973,15272,15055,29.5,50.7,19.7,0.1,2,1.4
+Immunology and Microbiology,Life Sciences,1974,15254,15078,27.5,51.2,21.2,0.1,2,1.2
+Immunology and Microbiology,Life Sciences,1975,16010,15805,27.0,50.5,22.3,0.2,2,1.3
+Immunology and Microbiology,Life Sciences,1976,16669,16449,25.8,50.0,24.0,0.2,2,1.3
+Immunology and Microbiology,Life Sciences,1977,17515,17336,23.4,50.4,25.9,0.2,2,1.0
+Immunology and Microbiology,Life Sciences,1978,18104,17893,22.8,50.5,26.6,0.2,2,1.2
+Immunology and Microbiology,Life Sciences,1979,18313,18060,22.6,49.0,28.2,0.2,3,1.4
+Immunology and Microbiology,Life Sciences,1980,21646,21422,23.0,48.5,28.2,0.3,3,1.0
+Immunology and Microbiology,Life Sciences,1981,20379,20121,20.7,48.1,30.9,0.2,3,1.3
+Immunology and Microbiology,Life Sciences,1982,20738,20472,20.7,47.3,31.7,0.3,3,1.3
+Immunology and Microbiology,Life Sciences,1983,21566,21220,19.4,45.7,34.6,0.4,3,1.6
+Immunology and Microbiology,Life Sciences,1984,21767,21422,19.0,44.0,36.6,0.4,3,1.6
+Immunology and Microbiology,Life Sciences,1985,23194,22736,17.9,42.5,39.1,0.5,3,2.0
+Immunology and Microbiology,Life Sciences,1986,23822,23267,17.5,41.6,40.3,0.6,3,2.3
+Immunology and Microbiology,Life Sciences,1987,24853,24397,16.8,40.5,42.2,0.6,3,1.8
+Immunology and Microbiology,Life Sciences,1988,25902,25464,16.5,39.2,43.7,0.6,3,1.7
+Immunology and Microbiology,Life Sciences,1989,26862,26275,16.3,38.3,44.8,0.7,3,2.2
+Immunology and Microbiology,Life Sciences,1990,28839,28098,16.3,38.0,44.9,0.9,3,2.6
+Immunology and Microbiology,Life Sciences,1991,27351,26583,15.7,36.1,47.4,0.8,3,2.8
+Immunology and Microbiology,Life Sciences,1992,27633,26953,14.7,35.7,48.6,1.0,3,2.5
+Immunology and Microbiology,Life Sciences,1993,27801,27137,14.4,34.3,50.2,1.1,4,2.4
+Immunology and Microbiology,Life Sciences,1994,27895,27213,13.9,33.7,51.0,1.4,4,2.4
+Immunology and Microbiology,Life Sciences,1995,29058,28360,13.6,32.4,52.6,1.4,4,2.4
+Immunology and Microbiology,Life Sciences,1996,29195,28446,13.8,32.1,51.9,2.2,4,2.6
+Immunology and Microbiology,Life Sciences,1997,29716,28883,15.0,30.7,51.9,2.5,4,2.8
+Immunology and Microbiology,Life Sciences,1998,29282,28715,14.2,31.0,52.2,2.6,4,1.9
+Immunology and Microbiology,Life Sciences,1999,29637,29092,14.9,30.3,52.0,2.8,4,1.8
+Immunology and Microbiology,Life Sciences,2000,32685,32126,16.0,29.9,51.1,3.0,4,1.7
+Immunology and Microbiology,Life Sciences,2001,31834,31338,17.7,28.9,50.2,3.1,4,1.6
+Immunology and Microbiology,Life Sciences,2002,33219,32573,19.3,27.0,50.3,3.5,4,1.9
+Immunology and Microbiology,Life Sciences,2003,35116,34398,19.2,26.4,50.8,3.6,4,2.0
+Immunology and Microbiology,Life Sciences,2004,37406,36847,18.6,24.8,52.3,4.3,4,1.5
+Immunology and Microbiology,Life Sciences,2005,39572,38892,19.9,24.7,51.0,4.3,4,1.7
+Immunology and Microbiology,Life Sciences,2006,42226,41561,20.2,24.2,50.9,4.7,4,1.6
+Immunology and Microbiology,Life Sciences,2007,43770,43114,21.9,23.9,49.2,5.0,4,1.5
+Immunology and Microbiology,Life Sciences,2008,47132,46291,22.7,22.8,49.4,5.1,4,1.8
+Immunology and Microbiology,Life Sciences,2009,50737,49866,20.4,23.7,50.4,5.4,4,1.7
+Immunology and Microbiology,Life Sciences,2010,52380,51502,20.1,23.1,51.3,5.4,4,1.7
+Immunology and Microbiology,Life Sciences,2011,54063,53328,21.2,21.9,50.6,6.4,4,1.4
+Immunology and Microbiology,Life Sciences,2012,56385,55697,20.2,22.3,51.1,6.4,4,1.2
+Immunology and Microbiology,Life Sciences,2013,58289,57591,19.0,21.7,52.3,7.1,4,1.2
+Immunology and Microbiology,Life Sciences,2014,58268,57576,17.1,22.0,53.2,7.8,4,1.2
+Immunology and Microbiology,Life Sciences,2015,56950,56345,14.9,21.8,54.8,8.5,5,1.1
+Immunology and Microbiology,Life Sciences,2016,58456,57760,12.6,22.7,55.5,9.2,5,1.2
+Immunology and Microbiology,Life Sciences,2017,56106,55492,12.4,21.4,56.0,10.2,5,1.1
+Immunology and Microbiology,Life Sciences,2018,54595,54077,11.6,21.3,56.7,10.4,5,0.9
+Immunology and Microbiology,Life Sciences,2019,56047,54990,11.0,20.8,56.7,11.4,5,1.9
+Immunology and Microbiology,Life Sciences,2020,56729,56024,9.8,20.0,58.2,12.0,5,1.2
+Immunology and Microbiology,Life Sciences,2021,55012,54362,8.0,19.0,59.5,13.5,5,1.2
+Immunology and Microbiology,Life Sciences,2022,53335,52579,7.0,18.9,59.7,14.4,6,1.4
+Immunology and Microbiology,Life Sciences,2023,53568,52845,7.7,18.6,59.0,14.8,6,1.3
+Immunology and Microbiology,Life Sciences,2024,60292,59508,12.3,17.0,56.0,14.6,5,1.3
+Immunology and Microbiology,Life Sciences,2025,62884,62269,8.2,17.7,58.3,15.8,6,1.0
+Materials Science,Physical Sciences,1950,4871,4603,53.2,44.0,2.8,0.0,1,5.5
+Materials Science,Physical Sciences,1951,5249,4938,50.0,46.6,3.4,0.0,1,5.9
+Materials Science,Physical Sciences,1952,5627,5333,50.4,45.7,3.8,0.0,1,5.2
+Materials Science,Physical Sciences,1953,6139,5777,49.5,46.9,3.5,0.1,2,5.9
+Materials Science,Physical Sciences,1954,6911,6387,49.7,46.0,4.4,0.0,2,7.6
+Materials Science,Physical Sciences,1955,6970,6375,48.0,48.1,3.9,0.0,2,8.5
+Materials Science,Physical Sciences,1956,7608,7008,49.7,45.8,4.4,0.1,2,7.9
+Materials Science,Physical Sciences,1957,7895,7209,48.8,46.4,4.7,0.1,2,8.7
+Materials Science,Physical Sciences,1958,9183,8446,48.0,47.3,4.7,0.0,2,8.0
+Materials Science,Physical Sciences,1959,10213,9510,46.4,48.0,5.6,0.1,2,6.9
+Materials Science,Physical Sciences,1960,11323,10509,46.8,47.4,5.5,0.3,2,7.2
+Materials Science,Physical Sciences,1961,11644,10898,45.5,48.4,5.8,0.3,2,6.4
+Materials Science,Physical Sciences,1962,13088,12167,43.2,49.3,7.3,0.2,2,7.0
+Materials Science,Physical Sciences,1963,13616,12718,40.9,51.2,7.7,0.2,2,6.6
+Materials Science,Physical Sciences,1964,14797,14048,37.9,53.2,8.4,0.5,2,5.1
+Materials Science,Physical Sciences,1965,16558,15889,38.3,52.5,8.6,0.6,2,4.0
+Materials Science,Physical Sciences,1966,17635,17016,36.8,53.1,9.8,0.4,2,3.5
+Materials Science,Physical Sciences,1967,18970,18397,35.9,53.9,9.8,0.4,2,3.0
+Materials Science,Physical Sciences,1968,19811,19229,34.8,54.4,10.5,0.3,2,2.9
+Materials Science,Physical Sciences,1969,20704,20206,33.8,55.2,10.6,0.3,2,2.4
+Materials Science,Physical Sciences,1970,21618,21179,32.8,55.6,11.4,0.2,2,2.0
+Materials Science,Physical Sciences,1971,22632,21975,31.1,56.6,12.1,0.2,2,2.9
+Materials Science,Physical Sciences,1972,23637,22958,29.9,57.0,13.0,0.2,2,2.9
+Materials Science,Physical Sciences,1973,23869,23225,28.4,56.8,14.6,0.2,2,2.7
+Materials Science,Physical Sciences,1974,24302,23603,27.7,56.1,16.0,0.2,2,2.9
+Materials Science,Physical Sciences,1975,24494,23802,25.9,57.0,16.9,0.2,2,2.8
+Materials Science,Physical Sciences,1976,25018,24498,25.6,56.7,17.5,0.2,2,2.1
+Materials Science,Physical Sciences,1977,24766,24285,25.0,56.3,18.3,0.5,2,1.9
+Materials Science,Physical Sciences,1978,26041,25572,25.4,55.1,19.0,0.5,2,1.8
+Materials Science,Physical Sciences,1979,26127,25641,24.5,55.3,19.7,0.5,2,1.9
+Materials Science,Physical Sciences,1980,29221,28756,24.6,54.1,21.3,0.1,2,1.6
+Materials Science,Physical Sciences,1981,30417,29991,23.1,54.4,22.4,0.1,2,1.4
+Materials Science,Physical Sciences,1982,30076,29587,23.8,53.0,23.1,0.1,2,1.6
+Materials Science,Physical Sciences,1983,32015,31526,22.4,52.8,24.8,0.1,2,1.5
+Materials Science,Physical Sciences,1984,32394,31880,22.1,52.6,25.2,0.1,2,1.6
+Materials Science,Physical Sciences,1985,34997,34473,21.1,52.3,26.5,0.1,3,1.5
+Materials Science,Physical Sciences,1986,36758,36129,20.2,52.3,27.3,0.1,3,1.7
+Materials Science,Physical Sciences,1987,37983,37329,20.3,50.0,29.5,0.1,3,1.7
+Materials Science,Physical Sciences,1988,39666,38899,20.2,50.2,29.4,0.2,3,1.9
+Materials Science,Physical Sciences,1989,42090,41273,20.0,49.6,30.1,0.3,3,1.9
+Materials Science,Physical Sciences,1990,44011,43275,19.5,49.6,30.7,0.2,3,1.7
+Materials Science,Physical Sciences,1991,48857,47808,18.4,49.4,31.9,0.3,3,2.1
+Materials Science,Physical Sciences,1992,49276,48478,18.1,48.3,33.4,0.2,3,1.6
+Materials Science,Physical Sciences,1993,53684,52790,16.9,47.9,34.8,0.3,3,1.7
+Materials Science,Physical Sciences,1994,54100,53208,17.1,46.9,35.7,0.3,3,1.6
+Materials Science,Physical Sciences,1995,56776,56112,17.0,45.4,37.3,0.4,3,1.2
+Materials Science,Physical Sciences,1996,59341,58552,16.1,45.1,38.4,0.4,3,1.3
+Materials Science,Physical Sciences,1997,61811,60971,16.4,44.0,39.2,0.5,3,1.4
+Materials Science,Physical Sciences,1998,63974,63043,16.3,43.2,40.0,0.5,3,1.5
+Materials Science,Physical Sciences,1999,69750,68805,18.3,41.0,40.1,0.5,3,1.4
+Materials Science,Physical Sciences,2000,75179,74281,21.6,39.0,38.9,0.5,3,1.2
+Materials Science,Physical Sciences,2001,81549,80676,22.8,36.5,40.0,0.7,3,1.1
+Materials Science,Physical Sciences,2002,87146,85739,23.3,35.3,40.7,0.7,3,1.6
+Materials Science,Physical Sciences,2003,94214,92713,23.7,33.8,41.7,0.7,3,1.6
+Materials Science,Physical Sciences,2004,101260,100294,23.0,33.1,43.2,0.8,3,1.0
+Materials Science,Physical Sciences,2005,108849,108083,22.5,32.5,44.1,0.9,3,0.7
+Materials Science,Physical Sciences,2006,118437,117569,21.9,32.1,45.0,1.0,3,0.7
+Materials Science,Physical Sciences,2007,126979,126106,22.2,30.6,46.2,1.0,3,0.7
+Materials Science,Physical Sciences,2008,129314,128422,22.5,29.6,46.8,1.1,3,0.7
+Materials Science,Physical Sciences,2009,138659,137724,21.4,29.6,47.7,1.3,3,0.7
+Materials Science,Physical Sciences,2010,144943,144055,20.8,28.8,49.1,1.4,4,0.6
+Materials Science,Physical Sciences,2011,159361,158394,19.1,29.1,50.3,1.4,4,0.6
+Materials Science,Physical Sciences,2012,160206,159434,17.2,29.0,52.1,1.7,4,0.5
+Materials Science,Physical Sciences,2013,169802,168889,15.9,29.2,53.1,1.8,4,0.5
+Materials Science,Physical Sciences,2014,171320,170564,13.8,28.8,55.4,2.0,4,0.4
+Materials Science,Physical Sciences,2015,170617,169813,11.9,28.0,57.8,2.3,4,0.5
+Materials Science,Physical Sciences,2016,174315,173386,8.8,27.9,60.7,2.5,4,0.5
+Materials Science,Physical Sciences,2017,166491,165504,8.5,27.3,61.3,2.9,4,0.6
+Materials Science,Physical Sciences,2018,169725,168732,8.0,26.4,62.4,3.3,5,0.6
+Materials Science,Physical Sciences,2019,176644,175326,7.1,25.4,63.8,3.7,5,0.7
+Materials Science,Physical Sciences,2020,179247,177719,6.6,24.3,64.9,4.3,5,0.9
+Materials Science,Physical Sciences,2021,175514,173981,5.6,23.5,66.2,4.7,5,0.9
+Materials Science,Physical Sciences,2022,175087,173354,4.7,21.8,68.1,5.4,5,1.0
+Materials Science,Physical Sciences,2023,177895,176580,4.8,21.1,68.2,5.9,5,0.7
+Materials Science,Physical Sciences,2024,193974,192682,4.7,20.1,68.7,6.5,5,0.7
+Materials Science,Physical Sciences,2025,207021,205757,5.7,19.2,67.9,7.2,5,0.6
+Mathematics,Physical Sciences,1950,4371,4255,89.4,9.9,0.6,0.1,1,2.7
+Mathematics,Physical Sciences,1951,4896,4790,88.3,10.9,0.6,0.1,1,2.2
+Mathematics,Physical Sciences,1952,5017,4890,89.5,9.9,0.6,0.1,1,2.5
+Mathematics,Physical Sciences,1953,5031,4927,87.5,11.7,0.6,0.1,1,2.1
+Mathematics,Physical Sciences,1954,5471,5355,87.1,11.9,0.9,0.1,1,2.1
+Mathematics,Physical Sciences,1955,5824,5752,87.3,11.7,0.9,0.1,1,1.2
+Mathematics,Physical Sciences,1956,5955,5875,86.7,12.4,0.7,0.1,1,1.3
+Mathematics,Physical Sciences,1957,6462,6369,87.5,11.6,0.8,0.1,1,1.4
+Mathematics,Physical Sciences,1958,7153,7012,85.0,14.3,0.6,0.1,1,2.0
+Mathematics,Physical Sciences,1959,7451,7350,85.0,14.3,0.6,0.1,1,1.4
+Mathematics,Physical Sciences,1960,8309,8194,84.0,15.3,0.7,0.1,1,1.4
+Mathematics,Physical Sciences,1961,8735,8604,83.8,15.4,0.7,0.1,1,1.5
+Mathematics,Physical Sciences,1962,9492,9379,83.4,15.6,0.8,0.1,1,1.2
+Mathematics,Physical Sciences,1963,10522,10365,82.3,16.8,0.8,0.1,1,1.5
+Mathematics,Physical Sciences,1964,11012,10889,81.4,17.6,0.9,0.1,1,1.1
+Mathematics,Physical Sciences,1965,12405,12258,80.1,19.1,0.8,0.1,1,1.2
+Mathematics,Physical Sciences,1966,13585,13419,79.5,19.7,0.7,0.1,1,1.2
+Mathematics,Physical Sciences,1967,15040,14879,79.3,19.7,0.9,0.1,1,1.1
+Mathematics,Physical Sciences,1968,16043,15892,78.8,20.3,0.8,0.1,1,0.9
+Mathematics,Physical Sciences,1969,17642,17508,79.0,20.2,0.8,0.0,1,0.8
+Mathematics,Physical Sciences,1970,18334,18187,77.7,21.4,0.9,0.1,1,0.8
+Mathematics,Physical Sciences,1971,19187,19043,77.4,21.8,0.8,0.0,1,0.8
+Mathematics,Physical Sciences,1972,21149,21007,75.5,23.6,0.9,0.0,1,0.7
+Mathematics,Physical Sciences,1973,21571,21436,74.9,24.0,1.0,0.0,1,0.6
+Mathematics,Physical Sciences,1974,22332,22207,74.9,24.2,0.8,0.0,1,0.6
+Mathematics,Physical Sciences,1975,22714,22596,73.6,25.3,1.1,0.0,1,0.5
+Mathematics,Physical Sciences,1976,23172,23046,72.7,26.1,1.1,0.0,1,0.5
+Mathematics,Physical Sciences,1977,23440,23310,72.4,26.6,1.0,0.0,1,0.6
+Mathematics,Physical Sciences,1978,23951,23824,71.3,27.6,1.1,0.0,1,0.5
+Mathematics,Physical Sciences,1979,24213,24066,71.2,27.6,1.2,0.0,1,0.6
+Mathematics,Physical Sciences,1980,25732,25569,70.3,28.4,1.3,0.0,1,0.6
+Mathematics,Physical Sciences,1981,25042,24873,70.1,28.6,1.3,0.0,1,0.7
+Mathematics,Physical Sciences,1982,25347,25199,69.7,28.8,1.4,0.0,1,0.6
+Mathematics,Physical Sciences,1983,26329,26174,68.2,30.3,1.5,0.0,1,0.6
+Mathematics,Physical Sciences,1984,27795,27594,67.9,30.6,1.5,0.0,1,0.7
+Mathematics,Physical Sciences,1985,28467,28250,66.5,31.7,1.7,0.0,1,0.8
+Mathematics,Physical Sciences,1986,28194,28043,65.7,32.5,1.7,0.0,1,0.5
+Mathematics,Physical Sciences,1987,29562,29345,65.4,32.8,1.8,0.0,1,0.7
+Mathematics,Physical Sciences,1988,30735,30531,64.0,34.0,2.0,0.0,1,0.7
+Mathematics,Physical Sciences,1989,31186,30993,63.1,34.7,2.2,0.0,1,0.6
+Mathematics,Physical Sciences,1990,32230,32018,62.0,35.8,2.1,0.0,1,0.7
+Mathematics,Physical Sciences,1991,32397,32226,60.7,36.9,2.4,0.0,1,0.5
+Mathematics,Physical Sciences,1992,33027,32877,59.9,37.6,2.5,0.0,1,0.5
+Mathematics,Physical Sciences,1993,33731,33549,57.5,39.8,2.7,0.1,1,0.5
+Mathematics,Physical Sciences,1994,34723,34562,56.6,40.6,2.7,0.0,1,0.5
+Mathematics,Physical Sciences,1995,36514,36370,55.7,41.2,3.0,0.1,1,0.4
+Mathematics,Physical Sciences,1996,38383,38216,54.6,42.3,3.1,0.0,1,0.4
+Mathematics,Physical Sciences,1997,39322,39108,53.9,42.5,3.6,0.0,1,0.5
+Mathematics,Physical Sciences,1998,39771,39543,52.8,43.7,3.4,0.0,1,0.6
+Mathematics,Physical Sciences,1999,42067,41795,53.2,43.1,3.6,0.0,1,0.6
+Mathematics,Physical Sciences,2000,45240,44967,54.0,42.1,3.8,0.1,1,0.6
+Mathematics,Physical Sciences,2001,45869,45574,53.2,42.6,4.2,0.1,1,0.6
+Mathematics,Physical Sciences,2002,47571,47277,52.5,43.2,4.3,0.1,1,0.6
+Mathematics,Physical Sciences,2003,51131,50835,51.0,44.5,4.4,0.1,1,0.6
+Mathematics,Physical Sciences,2004,51044,50802,50.8,44.2,4.9,0.1,1,0.5
+Mathematics,Physical Sciences,2005,54231,54040,49.2,45.6,5.1,0.1,2,0.4
+Mathematics,Physical Sciences,2006,58419,58173,48.2,46.4,5.4,0.1,2,0.4
+Mathematics,Physical Sciences,2007,62179,61968,48.1,45.9,5.9,0.1,2,0.3
+Mathematics,Physical Sciences,2008,65173,65008,46.9,46.6,6.4,0.1,2,0.3
+Mathematics,Physical Sciences,2009,66946,66794,46.0,47.4,6.6,0.1,2,0.2
+Mathematics,Physical Sciences,2010,69153,69013,44.6,48.2,7.1,0.1,2,0.2
+Mathematics,Physical Sciences,2011,74044,73896,43.3,49.0,7.6,0.1,2,0.2
+Mathematics,Physical Sciences,2012,73808,73686,39.6,51.8,8.4,0.1,2,0.2
+Mathematics,Physical Sciences,2013,77827,77629,38.8,52.3,8.8,0.1,2,0.3
+Mathematics,Physical Sciences,2014,79005,78750,37.3,53.1,9.5,0.1,2,0.3
+Mathematics,Physical Sciences,2015,77249,76883,36.2,53.7,10.0,0.1,2,0.5
+Mathematics,Physical Sciences,2016,79184,78785,33.9,55.3,10.7,0.1,2,0.5
+Mathematics,Physical Sciences,2017,78099,77680,33.3,55.2,11.3,0.2,2,0.5
+Mathematics,Physical Sciences,2018,80008,79420,31.4,56.2,12.2,0.2,2,0.7
+Mathematics,Physical Sciences,2019,82541,81811,30.6,56.3,12.9,0.2,2,0.9
+Mathematics,Physical Sciences,2020,97443,96397,30.2,52.8,16.2,0.8,2,1.1
+Mathematics,Physical Sciences,2021,95362,94724,27.3,53.0,18.6,1.1,2,0.7
+Mathematics,Physical Sciences,2022,87379,86579,25.8,54.3,18.9,0.9,2,0.9
+Mathematics,Physical Sciences,2023,82698,82116,25.6,54.9,18.9,0.7,2,0.7
+Mathematics,Physical Sciences,2024,84955,84339,25.2,55.1,19.2,0.5,2,0.7
+Mathematics,Physical Sciences,2025,92963,92276,26.8,53.4,19.3,0.5,2,0.7
+Medicine,Health Sciences,1950,68330,63720,63.4,31.9,4.6,0.0,1,6.7
+Medicine,Health Sciences,1951,77278,72184,63.4,31.6,5.0,0.0,1,6.6
+Medicine,Health Sciences,1952,81058,75337,62.6,32.1,5.3,0.0,1,7.1
+Medicine,Health Sciences,1953,82163,77049,61.3,33.1,5.6,0.1,1,6.2
+Medicine,Health Sciences,1954,82469,78161,60.6,33.6,5.8,0.1,1,5.2
+Medicine,Health Sciences,1955,85317,80930,59.3,34.4,6.2,0.1,1,5.1
+Medicine,Health Sciences,1956,84601,80726,57.4,35.4,7.1,0.1,1,4.6
+Medicine,Health Sciences,1957,88458,84062,56.1,36.4,7.4,0.1,1,5.0
+Medicine,Health Sciences,1958,88052,83679,55.8,36.3,7.8,0.1,1,5.0
+Medicine,Health Sciences,1959,91880,87631,55.0,36.4,8.5,0.1,1,4.6
+Medicine,Health Sciences,1960,95223,91109,53.3,37.4,9.1,0.2,1,4.3
+Medicine,Health Sciences,1961,98882,95043,52.3,37.9,9.7,0.1,1,3.9
+Medicine,Health Sciences,1962,101713,97793,50.8,38.7,10.3,0.1,1,3.9
+Medicine,Health Sciences,1963,112383,105675,49.3,39.5,11.0,0.1,2,6.0
+Medicine,Health Sciences,1964,118339,113977,48.3,39.9,11.7,0.1,2,3.7
+Medicine,Health Sciences,1965,123008,118466,48.7,38.9,12.3,0.2,2,3.7
+Medicine,Health Sciences,1966,127155,120925,47.6,38.9,13.3,0.2,2,4.9
+Medicine,Health Sciences,1967,132308,127270,45.8,39.9,14.1,0.2,2,3.8
+Medicine,Health Sciences,1968,138761,133849,44.7,40.1,15.0,0.2,2,3.5
+Medicine,Health Sciences,1969,141977,137088,44.2,39.7,15.8,0.3,2,3.4
+Medicine,Health Sciences,1970,144546,139491,43.1,40.0,16.6,0.2,2,3.5
+Medicine,Health Sciences,1971,144614,139689,41.9,40.5,17.4,0.2,2,3.4
+Medicine,Health Sciences,1972,145395,140585,41.2,40.7,17.9,0.2,2,3.3
+Medicine,Health Sciences,1973,147922,142675,39.6,40.8,19.4,0.3,2,3.5
+Medicine,Health Sciences,1974,149142,144327,38.1,40.5,21.1,0.3,2,3.2
+Medicine,Health Sciences,1975,155532,150798,35.6,41.2,22.7,0.4,2,3.0
+Medicine,Health Sciences,1976,161895,157384,34.6,40.9,24.1,0.5,2,2.8
+Medicine,Health Sciences,1977,169892,165057,33.2,40.6,25.7,0.5,2,2.8
+Medicine,Health Sciences,1978,178379,173122,31.9,40.2,27.2,0.7,2,2.9
+Medicine,Health Sciences,1979,183342,177782,32.2,39.5,27.7,0.6,2,3.0
+Medicine,Health Sciences,1980,192626,187383,30.8,39.0,29.4,0.7,2,2.7
+Medicine,Health Sciences,1981,200297,194696,29.4,38.2,31.4,0.9,3,2.8
+Medicine,Health Sciences,1982,210144,204577,28.5,37.3,33.0,1.2,3,2.6
+Medicine,Health Sciences,1983,214736,209002,28.1,36.7,34.3,1.0,3,2.7
+Medicine,Health Sciences,1984,218106,212669,25.7,36.9,36.5,0.9,3,2.5
+Medicine,Health Sciences,1985,227045,221085,24.9,36.5,37.7,1.0,3,2.6
+Medicine,Health Sciences,1986,237663,230463,24.6,35.7,38.6,1.0,3,3.0
+Medicine,Health Sciences,1987,252189,244332,24.1,34.9,40.0,1.0,3,3.1
+Medicine,Health Sciences,1988,263245,253992,24.0,33.8,40.9,1.3,3,3.5
+Medicine,Health Sciences,1989,274104,265398,23.5,33.1,42.1,1.3,3,3.2
+Medicine,Health Sciences,1990,283686,275455,23.6,32.8,42.3,1.2,3,2.9
+Medicine,Health Sciences,1991,281790,272777,23.3,32.2,43.2,1.3,3,3.2
+Medicine,Health Sciences,1992,290533,281118,22.4,31.4,44.7,1.5,3,3.2
+Medicine,Health Sciences,1993,298280,288978,22.2,30.9,45.3,1.6,3,3.1
+Medicine,Health Sciences,1994,310260,300546,22.2,30.7,45.5,1.6,3,3.1
+Medicine,Health Sciences,1995,327783,317546,22.1,29.8,46.4,1.7,3,3.1
+Medicine,Health Sciences,1996,338082,327984,21.7,29.3,46.7,2.3,3,3.0
+Medicine,Health Sciences,1997,352534,341504,22.3,29.2,46.2,2.3,3,3.1
+Medicine,Health Sciences,1998,366406,354769,22.7,28.8,46.0,2.5,3,3.2
+Medicine,Health Sciences,1999,380931,368756,23.5,28.7,45.3,2.5,3,3.2
+Medicine,Health Sciences,2000,418141,404773,25.4,28.0,44.1,2.5,3,3.2
+Medicine,Health Sciences,2001,437679,424828,26.7,27.3,43.4,2.5,3,2.9
+Medicine,Health Sciences,2002,464838,451688,27.2,27.0,43.1,2.7,3,2.8
+Medicine,Health Sciences,2003,506103,491759,27.3,26.4,43.3,2.9,3,2.8
+Medicine,Health Sciences,2004,554512,539736,27.4,25.2,44.2,3.2,3,2.7
+Medicine,Health Sciences,2005,601362,582764,28.2,24.8,43.6,3.3,3,3.1
+Medicine,Health Sciences,2006,649330,632702,29.3,24.3,43.0,3.4,3,2.6
+Medicine,Health Sciences,2007,680283,661143,30.1,24.0,42.3,3.6,3,2.8
+Medicine,Health Sciences,2008,735080,717556,29.7,24.0,42.6,3.8,3,2.4
+Medicine,Health Sciences,2009,765482,746890,29.4,24.5,42.1,4.0,3,2.4
+Medicine,Health Sciences,2010,809144,791414,29.3,23.9,42.4,4.3,3,2.2
+Medicine,Health Sciences,2011,843599,827987,28.9,23.4,42.9,4.7,3,1.9
+Medicine,Health Sciences,2012,868742,853307,27.9,23.4,43.8,5.0,3,1.8
+Medicine,Health Sciences,2013,898539,883145,26.0,23.5,45.1,5.4,4,1.7
+Medicine,Health Sciences,2014,915344,900337,23.1,24.0,47.1,5.9,4,1.6
+Medicine,Health Sciences,2015,909601,894651,21.2,24.8,47.7,6.3,4,1.6
+Medicine,Health Sciences,2016,934662,920009,18.0,25.5,49.7,6.8,4,1.6
+Medicine,Health Sciences,2017,931433,915949,18.3,25.0,49.2,7.5,4,1.7
+Medicine,Health Sciences,2018,912429,896881,16.9,25.3,49.9,7.9,4,1.7
+Medicine,Health Sciences,2019,965188,927513,16.1,25.4,50.2,8.3,4,3.9
+Medicine,Health Sciences,2020,1063402,1041900,15.0,24.8,50.8,9.4,4,2.0
+Medicine,Health Sciences,2021,1049600,1031293,12.1,24.0,53.1,10.8,5,1.7
+Medicine,Health Sciences,2022,976736,960051,10.0,23.3,55.0,11.7,5,1.7
+Medicine,Health Sciences,2023,989621,974906,10.7,23.6,54.1,11.6,5,1.5
+Medicine,Health Sciences,2024,1079217,1064855,10.8,23.3,54.0,11.9,5,1.3
+Medicine,Health Sciences,2025,1220614,1206448,11.7,23.3,53.2,11.8,5,1.2
+Neuroscience,Life Sciences,1950,2631,2505,65.2,32.0,2.8,0.0,1,4.8
+Neuroscience,Life Sciences,1951,3162,3027,64.7,32.2,3.2,0.0,1,4.3
+Neuroscience,Life Sciences,1952,3468,3285,64.3,32.3,3.4,0.0,1,5.3
+Neuroscience,Life Sciences,1953,3748,3576,62.9,33.9,3.2,0.1,1,4.6
+Neuroscience,Life Sciences,1954,3827,3706,61.2,34.6,4.2,0.0,1,3.2
+Neuroscience,Life Sciences,1955,3985,3857,60.0,35.9,4.0,0.0,1,3.2
+Neuroscience,Life Sciences,1956,4146,4014,58.6,37.3,4.1,0.1,1,3.2
+Neuroscience,Life Sciences,1957,4548,4453,59.4,36.2,4.4,0.0,1,2.1
+Neuroscience,Life Sciences,1958,4589,4452,59.4,35.6,4.9,0.1,1,3.0
+Neuroscience,Life Sciences,1959,5051,4935,56.4,38.5,5.0,0.1,1,2.3
+Neuroscience,Life Sciences,1960,5468,5350,54.8,38.9,6.1,0.2,1,2.2
+Neuroscience,Life Sciences,1961,6047,5922,54.5,39.0,6.5,0.1,1,2.1
+Neuroscience,Life Sciences,1962,6381,6236,52.1,42.2,5.7,0.0,1,2.3
+Neuroscience,Life Sciences,1963,7304,7022,49.0,43.9,7.1,0.0,2,3.9
+Neuroscience,Life Sciences,1964,8172,7933,48.9,44.2,6.9,0.0,2,2.9
+Neuroscience,Life Sciences,1965,8684,8457,48.7,44.2,7.0,0.0,2,2.6
+Neuroscience,Life Sciences,1966,9821,9490,46.4,46.3,7.3,0.0,2,3.4
+Neuroscience,Life Sciences,1967,10610,10466,44.8,47.6,7.5,0.2,2,1.4
+Neuroscience,Life Sciences,1968,11201,11043,43.2,48.7,8.0,0.1,2,1.4
+Neuroscience,Life Sciences,1969,11892,11728,43.1,48.6,8.2,0.0,2,1.4
+Neuroscience,Life Sciences,1970,12528,12374,41.6,49.5,8.9,0.1,2,1.2
+Neuroscience,Life Sciences,1971,12793,12630,41.3,49.0,9.6,0.1,2,1.3
+Neuroscience,Life Sciences,1972,13018,12843,39.5,50.4,10.1,0.0,2,1.3
+Neuroscience,Life Sciences,1973,13760,13592,37.0,51.8,11.2,0.0,2,1.2
+Neuroscience,Life Sciences,1974,14288,14143,35.2,52.5,12.3,0.1,2,1.0
+Neuroscience,Life Sciences,1975,14850,14629,33.7,52.8,13.5,0.1,2,1.5
+Neuroscience,Life Sciences,1976,15261,15113,32.7,52.9,14.3,0.1,2,1.0
+Neuroscience,Life Sciences,1977,16127,15993,31.4,53.1,15.5,0.1,2,0.8
+Neuroscience,Life Sciences,1978,17290,17081,30.3,52.8,16.8,0.1,2,1.2
+Neuroscience,Life Sciences,1979,17596,17422,29.3,52.7,17.9,0.1,2,1.0
+Neuroscience,Life Sciences,1980,18966,18745,28.1,51.6,20.2,0.1,2,1.2
+Neuroscience,Life Sciences,1981,19321,19063,26.3,52.5,21.1,0.2,2,1.3
+Neuroscience,Life Sciences,1982,20163,19977,25.9,51.4,22.5,0.2,2,0.9
+Neuroscience,Life Sciences,1983,20718,20470,24.3,52.0,23.6,0.2,2,1.2
+Neuroscience,Life Sciences,1984,21068,20885,23.5,51.1,25.2,0.1,2,0.9
+Neuroscience,Life Sciences,1985,21826,21621,23.3,50.6,25.9,0.2,2,0.9
+Neuroscience,Life Sciences,1986,22606,22330,23.0,49.6,27.2,0.2,2,1.2
+Neuroscience,Life Sciences,1987,23240,22965,21.4,49.2,29.2,0.2,3,1.2
+Neuroscience,Life Sciences,1988,24283,23993,20.5,49.0,30.3,0.3,3,1.2
+Neuroscience,Life Sciences,1989,25324,25043,20.2,48.4,31.2,0.2,3,1.1
+Neuroscience,Life Sciences,1990,26970,26561,20.9,46.8,32.0,0.3,3,1.5
+Neuroscience,Life Sciences,1991,26192,25916,19.4,46.5,33.7,0.3,3,1.1
+Neuroscience,Life Sciences,1992,27920,27571,18.8,45.0,35.7,0.5,3,1.2
+Neuroscience,Life Sciences,1993,27416,27125,17.9,45.1,36.5,0.5,3,1.1
+Neuroscience,Life Sciences,1994,28773,28454,17.4,44.7,37.3,0.5,3,1.1
+Neuroscience,Life Sciences,1995,30356,30015,17.7,42.8,38.7,0.8,3,1.1
+Neuroscience,Life Sciences,1996,31159,30735,17.7,42.6,38.6,1.1,3,1.4
+Neuroscience,Life Sciences,1997,32845,32383,17.9,41.3,39.5,1.3,3,1.4
+Neuroscience,Life Sciences,1998,32948,32524,18.0,40.6,40.0,1.4,3,1.3
+Neuroscience,Life Sciences,1999,33927,33434,18.1,39.7,40.6,1.6,3,1.5
+Neuroscience,Life Sciences,2000,34917,34282,19.6,37.8,41.0,1.6,3,1.8
+Neuroscience,Life Sciences,2001,35399,34767,20.0,37.7,40.5,1.8,3,1.8
+Neuroscience,Life Sciences,2002,37875,37256,19.7,37.5,40.9,1.9,3,1.6
+Neuroscience,Life Sciences,2003,39960,39308,19.2,36.4,42.5,1.9,3,1.6
+Neuroscience,Life Sciences,2004,42059,41418,19.5,35.3,42.9,2.2,3,1.5
+Neuroscience,Life Sciences,2005,43537,42895,19.9,34.6,43.1,2.4,3,1.5
+Neuroscience,Life Sciences,2006,47207,46543,20.2,33.9,43.0,2.9,3,1.4
+Neuroscience,Life Sciences,2007,46644,46048,21.0,33.5,42.6,2.9,3,1.3
+Neuroscience,Life Sciences,2008,51572,50897,22.3,32.6,42.1,3.0,3,1.3
+Neuroscience,Life Sciences,2009,52416,51519,23.3,30.8,42.6,3.3,3,1.7
+Neuroscience,Life Sciences,2010,56659,55941,22.6,31.9,41.9,3.6,3,1.3
+Neuroscience,Life Sciences,2011,57893,57246,21.5,31.1,43.5,3.9,3,1.1
+Neuroscience,Life Sciences,2012,58988,58283,20.4,31.2,44.4,4.1,3,1.2
+Neuroscience,Life Sciences,2013,62211,61466,18.8,31.5,45.2,4.5,3,1.2
+Neuroscience,Life Sciences,2014,62126,61371,18.1,30.4,46.8,4.8,4,1.2
+Neuroscience,Life Sciences,2015,62650,61955,17.7,29.9,46.8,5.6,4,1.1
+Neuroscience,Life Sciences,2016,61881,61216,16.2,29.9,48.1,5.8,4,1.1
+Neuroscience,Life Sciences,2017,61345,60729,16.7,28.5,48.5,6.3,4,1.0
+Neuroscience,Life Sciences,2018,60400,59800,15.7,28.4,49.0,6.9,4,1.0
+Neuroscience,Life Sciences,2019,61348,59982,15.0,28.2,49.4,7.5,4,2.2
+Neuroscience,Life Sciences,2020,60593,59797,14.1,27.4,50.6,7.9,4,1.3
+Neuroscience,Life Sciences,2021,60373,59810,11.8,27.1,52.5,8.6,4,0.9
+Neuroscience,Life Sciences,2022,56485,55859,10.4,26.1,53.8,9.8,5,1.1
+Neuroscience,Life Sciences,2023,56483,55886,11.5,26.3,52.6,9.6,4,1.1
+Neuroscience,Life Sciences,2024,58934,58386,11.6,25.4,52.4,10.6,5,0.9
+Neuroscience,Life Sciences,2025,68871,68305,13.2,24.9,51.2,10.7,5,0.8
+Nursing,Health Sciences,1950,3094,2632,57.3,35.6,7.1,0.0,1,14.9
+Nursing,Health Sciences,1951,3360,2816,55.1,38.7,6.2,0.0,1,16.2
+Nursing,Health Sciences,1952,3224,2698,57.2,36.2,6.6,0.0,1,16.3
+Nursing,Health Sciences,1953,3564,3030,55.5,37.0,7.4,0.1,1,15.0
+Nursing,Health Sciences,1954,3124,2667,55.4,36.9,7.5,0.1,1,14.6
+Nursing,Health Sciences,1955,3161,2707,53.9,38.0,8.0,0.1,1,14.4
+Nursing,Health Sciences,1956,3332,2821,52.8,38.2,9.0,0.0,1,15.3
+Nursing,Health Sciences,1957,3163,2769,53.9,37.4,8.6,0.1,1,12.5
+Nursing,Health Sciences,1958,3411,3021,52.9,38.5,8.5,0.1,1,11.4
+Nursing,Health Sciences,1959,3625,3241,52.7,37.5,9.5,0.2,1,10.6
+Nursing,Health Sciences,1960,3914,3508,53.6,36.3,9.9,0.1,1,10.4
+Nursing,Health Sciences,1961,3808,3462,53.0,36.3,10.5,0.1,1,9.1
+Nursing,Health Sciences,1962,3434,3131,48.7,39.3,11.9,0.2,2,8.8
+Nursing,Health Sciences,1963,3737,3406,48.3,40.1,11.5,0.1,2,8.9
+Nursing,Health Sciences,1964,3736,3440,49.9,38.6,11.3,0.1,2,7.9
+Nursing,Health Sciences,1965,4208,3796,50.6,37.2,12.1,0.0,1,9.8
+Nursing,Health Sciences,1966,4880,4310,55.0,34.9,9.9,0.2,1,11.7
+Nursing,Health Sciences,1967,4844,4326,51.1,36.8,11.8,0.2,1,10.7
+Nursing,Health Sciences,1968,5390,4766,53.3,34.5,12.2,0.1,1,11.6
+Nursing,Health Sciences,1969,5644,5026,52.6,35.6,11.5,0.2,1,10.9
+Nursing,Health Sciences,1970,5607,5047,51.5,36.3,12.0,0.1,1,10.0
+Nursing,Health Sciences,1971,5492,4929,52.6,35.4,11.9,0.1,1,10.3
+Nursing,Health Sciences,1972,5745,5141,51.1,36.0,12.9,0.1,1,10.5
+Nursing,Health Sciences,1973,5790,5191,50.6,35.4,13.9,0.1,1,10.3
+Nursing,Health Sciences,1974,5974,5327,51.0,33.8,15.0,0.2,1,10.8
+Nursing,Health Sciences,1975,6217,5616,49.9,35.1,14.7,0.3,2,9.7
+Nursing,Health Sciences,1976,6410,5843,49.5,35.4,14.8,0.3,2,8.8
+Nursing,Health Sciences,1977,6741,6167,47.1,36.7,16.0,0.2,2,8.5
+Nursing,Health Sciences,1978,7031,6375,47.2,34.7,17.8,0.3,2,9.3
+Nursing,Health Sciences,1979,7482,6753,46.2,35.4,17.9,0.4,2,9.7
+Nursing,Health Sciences,1980,8217,7598,43.6,36.2,19.9,0.3,2,7.5
+Nursing,Health Sciences,1981,8382,7743,42.3,37.0,20.5,0.2,2,7.6
+Nursing,Health Sciences,1982,8379,7731,43.1,35.8,20.8,0.2,2,7.7
+Nursing,Health Sciences,1983,8912,8269,41.1,35.1,23.4,0.4,2,7.2
+Nursing,Health Sciences,1984,9223,8488,39.7,35.2,24.6,0.4,2,8.0
+Nursing,Health Sciences,1985,9407,8764,40.4,34.7,24.3,0.5,2,6.8
+Nursing,Health Sciences,1986,10117,9491,40.2,34.7,24.8,0.4,2,6.2
+Nursing,Health Sciences,1987,10813,9814,40.7,33.9,25.3,0.2,2,9.2
+Nursing,Health Sciences,1988,11712,10253,40.5,33.7,25.4,0.4,2,12.5
+Nursing,Health Sciences,1989,12187,10836,42.1,32.8,24.8,0.3,2,11.1
+Nursing,Health Sciences,1990,12149,11164,39.1,33.1,27.4,0.4,2,8.1
+Nursing,Health Sciences,1991,11544,10546,38.6,33.4,27.7,0.4,2,8.6
+Nursing,Health Sciences,1992,11589,10732,37.5,33.6,28.4,0.4,2,7.4
+Nursing,Health Sciences,1993,12119,11039,38.0,32.5,29.0,0.5,2,8.9
+Nursing,Health Sciences,1994,12460,11429,37.9,32.3,29.3,0.4,2,8.3
+Nursing,Health Sciences,1995,12398,11549,37.4,32.0,29.9,0.7,2,6.8
+Nursing,Health Sciences,1996,13269,12338,36.7,32.4,30.2,0.8,2,7.0
+Nursing,Health Sciences,1997,14383,13437,37.0,32.0,30.1,0.9,2,6.6
+Nursing,Health Sciences,1998,14379,13487,36.9,31.8,30.3,1.0,2,6.2
+Nursing,Health Sciences,1999,15114,14077,38.3,30.0,30.6,1.1,2,6.9
+Nursing,Health Sciences,2000,16463,15492,38.2,31.6,29.3,1.0,2,5.9
+Nursing,Health Sciences,2001,18035,17096,40.1,30.9,27.8,1.1,2,5.2
+Nursing,Health Sciences,2002,19243,18299,41.8,29.4,27.6,1.1,2,4.9
+Nursing,Health Sciences,2003,20588,19580,39.9,29.8,29.1,1.2,2,4.9
+Nursing,Health Sciences,2004,22252,21253,40.6,28.5,29.8,1.1,2,4.5
+Nursing,Health Sciences,2005,23323,22348,40.6,28.2,29.7,1.4,2,4.2
+Nursing,Health Sciences,2006,25225,24268,41.1,28.0,29.3,1.5,2,3.8
+Nursing,Health Sciences,2007,26168,25143,41.9,27.3,29.2,1.6,2,3.9
+Nursing,Health Sciences,2008,28338,27382,41.4,28.3,28.6,1.7,2,3.4
+Nursing,Health Sciences,2009,30738,29364,40.6,28.3,29.4,1.7,2,4.5
+Nursing,Health Sciences,2010,31165,30163,39.3,28.3,30.6,1.7,2,3.2
+Nursing,Health Sciences,2011,32893,31978,38.5,27.8,31.7,2.0,2,2.8
+Nursing,Health Sciences,2012,34649,33491,37.8,28.6,31.7,2.0,2,3.3
+Nursing,Health Sciences,2013,35546,34581,35.7,28.9,33.2,2.2,2,2.7
+Nursing,Health Sciences,2014,36046,34916,33.3,29.7,34.6,2.4,3,3.1
+Nursing,Health Sciences,2015,36571,35771,31.8,29.9,35.8,2.5,3,2.2
+Nursing,Health Sciences,2016,37171,36308,28.1,31.0,38.2,2.8,3,2.3
+Nursing,Health Sciences,2017,36804,36013,26.9,31.4,38.7,3.0,3,2.1
+Nursing,Health Sciences,2018,36118,35365,24.6,32.3,40.0,3.1,3,2.1
+Nursing,Health Sciences,2019,38704,37407,23.2,32.3,40.9,3.5,3,3.4
+Nursing,Health Sciences,2020,39366,38511,20.5,32.3,43.1,4.1,3,2.2
+Nursing,Health Sciences,2021,37474,36592,16.7,31.6,47.0,4.6,4,2.4
+Nursing,Health Sciences,2022,34191,33354,13.5,31.4,49.6,5.5,4,2.4
+Nursing,Health Sciences,2023,35591,34937,14.2,31.7,48.6,5.5,4,1.8
+Nursing,Health Sciences,2024,39113,38421,13.5,31.2,49.9,5.4,4,1.8
+Nursing,Health Sciences,2025,44261,43630,15.0,30.3,49.5,5.2,4,1.4
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1950,1325,1280,45.4,47.8,6.7,0.1,2,3.4
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1951,1419,1347,45.4,47.4,7.3,0.0,2,5.1
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1952,1588,1510,46.6,45.8,7.6,0.1,2,4.9
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1953,1630,1564,45.7,45.9,8.4,0.0,2,4.0
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1954,1697,1641,44.9,46.8,8.3,0.0,2,3.3
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1955,1867,1820,44.2,46.3,9.5,0.1,2,2.5
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1956,1786,1736,45.2,45.4,9.3,0.1,2,2.8
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1957,1875,1815,45.5,44.8,9.7,0.0,2,3.2
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1958,1866,1795,43.9,45.7,10.3,0.1,2,3.8
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1959,2090,2043,40.3,48.5,11.1,0.1,2,2.2
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1960,2380,2313,40.3,48.6,10.9,0.1,2,2.8
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1961,2278,2235,42.0,46.5,11.4,0.1,2,1.9
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1962,2474,2406,37.7,49.7,12.5,0.0,2,2.7
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1963,2815,2704,38.2,49.2,12.6,0.0,2,3.9
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1964,3038,2946,36.9,51.1,12.0,0.0,2,3.0
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1965,3324,3229,37.0,49.3,13.5,0.2,2,2.9
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1966,3270,3160,35.3,50.0,14.6,0.1,2,3.4
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1967,3400,3271,33.5,52.0,14.1,0.5,2,3.8
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1968,3832,3683,31.9,52.3,15.7,0.1,2,3.9
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1969,3845,3678,32.1,52.8,15.1,0.1,2,4.3
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1970,4337,4177,31.9,52.4,15.6,0.1,2,3.7
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1971,4512,4379,29.0,52.4,18.5,0.0,2,2.9
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1972,4658,4505,27.5,53.2,19.2,0.1,2,3.3
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1973,4765,4653,26.2,51.8,21.9,0.1,2,2.4
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1974,5024,4899,24.5,52.5,22.9,0.1,2,2.5
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1975,5028,4912,23.5,52.6,23.9,0.1,2,2.3
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1976,5261,5167,22.6,51.8,25.5,0.0,2,1.8
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1977,5376,5290,19.8,52.3,27.7,0.1,3,1.6
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1978,5901,5791,19.5,52.0,28.4,0.2,3,1.9
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1979,6168,6008,20.6,50.1,29.2,0.1,3,2.6
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1980,6253,6123,18.2,49.5,32.1,0.2,3,2.1
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1981,6506,6440,17.7,48.7,33.3,0.2,3,1.0
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1982,6775,6673,17.7,46.7,35.2,0.3,3,1.5
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1983,6955,6851,17.2,47.0,35.5,0.4,3,1.5
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1984,7288,7185,16.4,45.8,37.6,0.2,3,1.4
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1985,7353,7201,16.7,44.1,38.9,0.3,3,2.1
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1986,7597,7471,16.1,44.1,39.4,0.4,3,1.7
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1987,7662,7547,15.5,42.8,41.3,0.4,3,1.5
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1988,7722,7611,14.1,41.4,44.1,0.4,3,1.4
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1989,8175,8033,15.1,40.3,44.2,0.4,3,1.7
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1990,8876,8683,15.1,40.5,43.9,0.4,3,2.2
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1991,8264,8076,14.6,39.3,45.7,0.3,3,2.3
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1992,8499,8319,15.0,37.9,46.6,0.6,3,2.1
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1993,8322,8179,13.9,38.3,47.2,0.6,3,1.7
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1994,8565,8388,14.4,36.6,48.3,0.7,3,2.1
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1995,8907,8756,14.5,37.4,47.3,0.8,3,1.7
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1996,9013,8856,15.3,35.4,48.3,1.0,3,1.7
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1997,9177,9018,13.8,36.1,49.0,1.2,4,1.7
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1998,9510,9331,14.7,34.3,49.6,1.4,4,1.9
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,1999,9839,9636,15.6,34.4,48.9,1.1,3.5,2.1
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2000,10366,10140,19.7,32.9,46.1,1.3,3,2.2
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2001,10927,10674,21.2,30.8,46.4,1.5,3,2.3
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2002,11790,11549,21.8,30.5,46.2,1.5,3,2.0
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2003,12743,12490,21.0,29.1,47.8,2.1,3,2.0
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2004,13539,13278,21.3,28.8,47.8,2.1,3,1.9
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2005,14928,14655,23.0,27.2,47.5,2.4,3,1.8
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2006,15773,15564,22.4,27.6,47.5,2.6,4,1.3
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2007,17170,16928,25.2,25.9,46.4,2.5,3,1.4
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2008,18519,18238,24.4,25.6,47.3,2.7,4,1.5
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2009,20050,19719,24.2,26.1,46.9,2.8,3,1.7
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2010,22073,21844,23.7,25.6,47.9,2.8,4,1.0
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2011,23377,23186,23.7,25.5,47.8,3.0,4,0.8
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2012,25213,25002,22.6,25.5,48.7,3.2,4,0.8
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2013,26631,26367,21.9,25.4,49.3,3.4,4,1.0
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2014,26436,26138,18.1,26.4,51.7,3.8,4,1.1
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2015,25748,25451,15.6,27.0,53.2,4.2,4,1.2
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2016,25608,25381,12.3,26.8,56.2,4.7,4,0.9
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2017,26017,25761,13.7,27.1,54.1,5.1,4,1.0
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2018,25643,25394,11.7,27.4,55.7,5.2,4,1.0
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2019,27284,26595,10.7,27.3,56.6,5.4,4,2.5
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2020,29967,29529,9.7,26.1,58.5,5.6,4,1.5
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2021,30199,29755,8.1,25.4,59.6,6.9,5,1.5
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2022,30106,29624,7.0,24.6,61.0,7.4,5,1.6
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2023,30950,30550,7.7,23.9,60.8,7.6,5,1.3
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2024,34796,34369,9.1,23.3,60.1,7.5,5,1.2
+"Pharmacology, Toxicology and Pharmaceutics",Life Sciences,2025,40379,40013,9.6,23.6,59.3,7.5,5,0.9
+Physics and Astronomy,Physical Sciences,1950,6287,5958,64.2,31.9,3.9,0.0,1,5.2
+Physics and Astronomy,Physical Sciences,1951,6793,6447,63.7,32.7,3.6,0.0,1,5.1
+Physics and Astronomy,Physical Sciences,1952,6906,6524,63.5,32.5,3.9,0.0,1,5.5
+Physics and Astronomy,Physical Sciences,1953,7319,7001,60.8,35.0,4.2,0.0,1,4.3
+Physics and Astronomy,Physical Sciences,1954,7712,7374,60.0,34.7,5.2,0.0,1,4.4
+Physics and Astronomy,Physical Sciences,1955,8394,8053,59.1,36.0,4.8,0.0,1,4.1
+Physics and Astronomy,Physical Sciences,1956,8939,8591,57.4,36.0,6.3,0.2,1,3.9
+Physics and Astronomy,Physical Sciences,1957,9965,9489,58.4,35.7,5.7,0.1,1,4.8
+Physics and Astronomy,Physical Sciences,1958,11018,10625,57.1,36.3,6.4,0.2,1,3.6
+Physics and Astronomy,Physical Sciences,1959,11754,11241,56.1,36.8,7.0,0.2,1,4.4
+Physics and Astronomy,Physical Sciences,1960,13474,12968,55.2,37.4,7.2,0.2,1,3.8
+Physics and Astronomy,Physical Sciences,1961,14225,13792,53.0,38.8,7.9,0.3,1,3.0
+Physics and Astronomy,Physical Sciences,1962,16285,15726,53.1,38.2,8.6,0.2,1,3.4
+Physics and Astronomy,Physical Sciences,1963,18159,17583,51.4,39.8,8.5,0.3,1,3.2
+Physics and Astronomy,Physical Sciences,1964,20055,19516,50.9,40.2,8.6,0.3,1,2.7
+Physics and Astronomy,Physical Sciences,1965,23190,22671,49.6,41.1,9.0,0.3,2,2.2
+Physics and Astronomy,Physical Sciences,1966,25063,24414,47.2,43.1,9.4,0.3,2,2.6
+Physics and Astronomy,Physical Sciences,1967,28459,27792,46.2,43.7,9.8,0.3,2,2.3
+Physics and Astronomy,Physical Sciences,1968,31633,30939,44.8,44.5,10.3,0.4,2,2.2
+Physics and Astronomy,Physical Sciences,1969,33636,33008,44.2,44.4,11.0,0.4,2,1.9
+Physics and Astronomy,Physical Sciences,1970,34230,33671,43.9,44.2,11.3,0.5,2,1.6
+Physics and Astronomy,Physical Sciences,1971,36195,35444,42.2,45.9,11.3,0.6,2,2.1
+Physics and Astronomy,Physical Sciences,1972,36823,36110,41.5,46.0,11.9,0.7,2,1.9
+Physics and Astronomy,Physical Sciences,1973,36916,36229,39.8,46.7,12.6,0.9,2,1.9
+Physics and Astronomy,Physical Sciences,1974,37232,36612,39.2,46.5,13.5,0.8,2,1.7
+Physics and Astronomy,Physical Sciences,1975,38784,38153,38.5,46.9,13.7,1.0,2,1.6
+Physics and Astronomy,Physical Sciences,1976,37477,36928,37.6,46.9,14.3,1.2,2,1.5
+Physics and Astronomy,Physical Sciences,1977,39070,38627,36.8,47.3,14.6,1.3,2,1.1
+Physics and Astronomy,Physical Sciences,1978,39384,38980,35.9,47.5,15.1,1.5,2,1.0
+Physics and Astronomy,Physical Sciences,1979,40861,40305,36.1,47.1,15.4,1.4,2,1.4
+Physics and Astronomy,Physical Sciences,1980,41677,41283,36.1,47.1,15.4,1.4,2,0.9
+Physics and Astronomy,Physical Sciences,1981,43521,43097,35.2,46.6,16.6,1.5,2,1.0
+Physics and Astronomy,Physical Sciences,1982,43419,42943,35.9,46.2,16.4,1.6,2,1.1
+Physics and Astronomy,Physical Sciences,1983,45962,45516,35.1,46.4,16.9,1.6,2,1.0
+Physics and Astronomy,Physical Sciences,1984,47354,46993,34.3,46.5,17.4,1.8,2,0.8
+Physics and Astronomy,Physical Sciences,1985,49837,49395,33.5,46.0,18.6,1.8,2,0.9
+Physics and Astronomy,Physical Sciences,1986,51067,50608,32.6,46.1,19.4,1.9,2,0.9
+Physics and Astronomy,Physical Sciences,1987,54910,54478,31.2,44.6,22.1,2.0,2,0.8
+Physics and Astronomy,Physical Sciences,1988,58664,58229,29.8,44.4,23.8,2.0,2,0.7
+Physics and Astronomy,Physical Sciences,1989,61032,60536,29.0,44.7,24.1,2.1,2,0.8
+Physics and Astronomy,Physical Sciences,1990,63121,62515,28.3,44.8,24.5,2.4,2,1.0
+Physics and Astronomy,Physical Sciences,1991,64932,64387,28.1,44.8,24.8,2.2,2,0.8
+Physics and Astronomy,Physical Sciences,1992,66143,65749,27.3,44.7,25.5,2.5,2,0.6
+Physics and Astronomy,Physical Sciences,1993,71484,71102,26.2,45.4,25.9,2.5,2,0.5
+Physics and Astronomy,Physical Sciences,1994,74512,74088,25.4,44.0,28.0,2.6,2,0.6
+Physics and Astronomy,Physical Sciences,1995,75358,74901,24.9,44.2,27.8,3.1,2,0.6
+Physics and Astronomy,Physical Sciences,1996,76898,76464,23.9,43.8,29.3,3.0,3,0.6
+Physics and Astronomy,Physical Sciences,1997,79234,78687,23.7,42.8,30.4,3.0,3,0.7
+Physics and Astronomy,Physical Sciences,1998,81861,81233,24.3,42.6,29.8,3.3,3,0.8
+Physics and Astronomy,Physical Sciences,1999,83924,83229,25.2,40.7,30.5,3.6,3,0.8
+Physics and Astronomy,Physical Sciences,2000,88835,88028,26.8,39.9,30.1,3.2,3,0.9
+Physics and Astronomy,Physical Sciences,2001,90033,89220,26.4,39.2,30.9,3.6,3,0.9
+Physics and Astronomy,Physical Sciences,2002,92846,92063,25.7,39.0,31.7,3.6,3,0.8
+Physics and Astronomy,Physical Sciences,2003,98370,97448,26.3,38.4,31.5,3.8,3,0.9
+Physics and Astronomy,Physical Sciences,2004,102418,101618,25.5,37.9,32.6,3.9,3,0.8
+Physics and Astronomy,Physical Sciences,2005,107759,106968,25.9,37.5,32.3,4.3,3,0.7
+Physics and Astronomy,Physical Sciences,2006,112820,111851,24.9,36.9,33.8,4.4,3,0.9
+Physics and Astronomy,Physical Sciences,2007,113390,112241,25.3,36.6,33.7,4.4,3,1.0
+Physics and Astronomy,Physical Sciences,2008,115880,114649,25.2,36.9,33.9,4.0,3,1.1
+Physics and Astronomy,Physical Sciences,2009,119953,118751,25.1,36.6,33.9,4.4,3,1.0
+Physics and Astronomy,Physical Sciences,2010,120278,119089,23.9,36.3,35.0,4.8,3,1.0
+Physics and Astronomy,Physical Sciences,2011,125474,124406,23.3,36.4,35.6,4.7,3,0.9
+Physics and Astronomy,Physical Sciences,2012,126866,125879,22.1,36.5,36.4,5.0,3,0.8
+Physics and Astronomy,Physical Sciences,2013,131753,130684,21.2,36.1,37.5,5.3,3,0.8
+Physics and Astronomy,Physical Sciences,2014,129792,128861,20.6,36.2,38.0,5.2,3,0.7
+Physics and Astronomy,Physical Sciences,2015,130700,129626,20.5,35.6,38.3,5.6,3,0.8
+Physics and Astronomy,Physical Sciences,2016,132388,131321,18.4,35.2,40.3,6.2,3,0.8
+Physics and Astronomy,Physical Sciences,2017,125554,124733,18.0,35.2,40.4,6.5,3,0.7
+Physics and Astronomy,Physical Sciences,2018,127183,126349,17.3,34.8,41.1,6.9,3,0.7
+Physics and Astronomy,Physical Sciences,2019,129684,128535,16.8,34.6,41.6,7.0,3,0.9
+Physics and Astronomy,Physical Sciences,2020,130072,129301,15.5,35.0,42.3,7.3,3,0.6
+Physics and Astronomy,Physical Sciences,2021,126733,125846,13.9,34.3,44.2,7.7,4,0.7
+Physics and Astronomy,Physical Sciences,2022,123732,122596,12.4,33.9,45.6,8.1,4,0.9
+Physics and Astronomy,Physical Sciences,2023,125875,125098,12.4,33.0,45.9,8.7,4,0.6
+Physics and Astronomy,Physical Sciences,2024,135817,134958,12.1,31.9,46.8,9.2,4,0.6
+Physics and Astronomy,Physical Sciences,2025,153362,152369,16.4,29.9,44.4,9.2,4,0.6
+Psychology,Social Sciences,1950,3846,3316,82.6,16.1,1.3,0.0,1,13.8
+Psychology,Social Sciences,1951,4289,3718,81.7,16.7,1.6,0.0,1,13.3
+Psychology,Social Sciences,1952,4287,3845,79.9,17.9,2.2,0.0,1,10.3
+Psychology,Social Sciences,1953,4495,4152,78.7,19.5,1.8,0.0,1,7.6
+Psychology,Social Sciences,1954,4766,4430,78.2,19.5,2.2,0.1,1,7.0
+Psychology,Social Sciences,1955,4707,4341,76.0,21.5,2.4,0.1,1,7.8
+Psychology,Social Sciences,1956,5125,4764,77.0,20.9,2.0,0.1,1,7.0
+Psychology,Social Sciences,1957,5227,4893,76.0,21.6,2.3,0.1,1,6.4
+Psychology,Social Sciences,1958,5496,5219,74.4,22.8,2.8,0.0,1,5.0
+Psychology,Social Sciences,1959,5941,5616,75.2,22.3,2.5,0.1,1,5.5
+Psychology,Social Sciences,1960,6301,6000,74.4,23.0,2.5,0.1,1,4.8
+Psychology,Social Sciences,1961,6791,6492,72.9,24.0,3.0,0.2,1,4.4
+Psychology,Social Sciences,1962,7060,6662,71.8,24.6,3.5,0.1,1,5.6
+Psychology,Social Sciences,1963,8092,7534,71.2,25.2,3.6,0.0,1,6.9
+Psychology,Social Sciences,1964,8829,8372,71.5,25.4,3.0,0.1,1,5.2
+Psychology,Social Sciences,1965,9585,9018,71.0,25.8,3.1,0.0,1,5.9
+Psychology,Social Sciences,1966,10232,9525,70.5,26.2,3.2,0.1,1,6.9
+Psychology,Social Sciences,1967,11035,10478,69.8,26.9,3.2,0.1,1,5.0
+Psychology,Social Sciences,1968,12227,11720,70.6,26.1,3.2,0.1,1,4.1
+Psychology,Social Sciences,1969,13196,12617,69.5,27.1,3.3,0.1,1,4.4
+Psychology,Social Sciences,1970,14268,13678,69.1,27.3,3.5,0.1,1,4.1
+Psychology,Social Sciences,1971,14596,13922,68.3,28.0,3.6,0.1,1,4.6
+Psychology,Social Sciences,1972,14623,13928,67.4,29.3,3.3,0.1,1,4.8
+Psychology,Social Sciences,1973,15171,14526,66.0,30.2,3.6,0.1,1,4.3
+Psychology,Social Sciences,1974,15101,14435,66.1,30.1,3.7,0.0,1,4.4
+Psychology,Social Sciences,1975,15553,14926,65.5,30.1,4.3,0.1,1,4.0
+Psychology,Social Sciences,1976,16302,15690,63.6,31.4,4.8,0.2,1,3.8
+Psychology,Social Sciences,1977,16842,16259,63.5,31.4,5.0,0.0,1,3.5
+Psychology,Social Sciences,1978,17886,17213,62.4,32.2,5.3,0.1,1,3.8
+Psychology,Social Sciences,1979,18504,17847,62.8,31.6,5.5,0.0,1,3.6
+Psychology,Social Sciences,1980,18874,18273,61.4,32.7,5.8,0.1,1,3.2
+Psychology,Social Sciences,1981,19298,18642,61.1,32.7,6.0,0.2,1,3.4
+Psychology,Social Sciences,1982,19894,19286,59.9,33.2,6.8,0.1,1,3.1
+Psychology,Social Sciences,1983,20391,19743,59.2,33.7,7.0,0.0,1,3.2
+Psychology,Social Sciences,1984,20958,20359,59.3,33.5,7.2,0.1,1,2.9
+Psychology,Social Sciences,1985,21499,20861,58.9,33.7,7.3,0.1,1,3.0
+Psychology,Social Sciences,1986,22805,22066,57.1,34.6,8.2,0.1,1,3.2
+Psychology,Social Sciences,1987,22982,22221,57.6,33.8,8.5,0.1,1,3.3
+Psychology,Social Sciences,1988,24463,23582,56.9,34.1,9.0,0.1,1,3.6
+Psychology,Social Sciences,1989,24879,24108,56.3,34.3,9.3,0.1,1,3.1
+Psychology,Social Sciences,1990,26467,25744,55.9,34.3,9.7,0.1,1,2.7
+Psychology,Social Sciences,1991,26891,26189,56.3,33.9,9.7,0.1,1,2.6
+Psychology,Social Sciences,1992,27921,27235,55.5,33.6,10.8,0.1,1,2.5
+Psychology,Social Sciences,1993,28223,27500,55.3,34.0,10.6,0.1,1,2.6
+Psychology,Social Sciences,1994,30171,29556,54.5,34.2,11.1,0.2,1,2.0
+Psychology,Social Sciences,1995,31259,30604,54.4,33.9,11.6,0.2,1,2.1
+Psychology,Social Sciences,1996,34517,33870,54.5,33.3,12.0,0.2,1,1.9
+Psychology,Social Sciences,1997,35936,35248,53.8,33.8,12.2,0.2,1,1.9
+Psychology,Social Sciences,1998,37968,37243,53.7,33.7,12.4,0.2,1,1.9
+Psychology,Social Sciences,1999,39611,38739,53.1,33.7,13.0,0.3,1,2.2
+Psychology,Social Sciences,2000,44624,43600,54.3,33.0,12.4,0.2,1,2.3
+Psychology,Social Sciences,2001,48342,47343,54.8,32.2,12.7,0.3,1,2.1
+Psychology,Social Sciences,2002,52919,51999,54.3,32.5,12.9,0.3,1,1.7
+Psychology,Social Sciences,2003,57573,56599,54.1,32.5,13.1,0.3,1,1.7
+Psychology,Social Sciences,2004,63162,62147,53.3,32.6,13.7,0.4,1,1.6
+Psychology,Social Sciences,2005,69073,67900,53.1,32.8,13.6,0.4,1,1.7
+Psychology,Social Sciences,2006,76342,75117,51.5,33.4,14.8,0.4,1,1.6
+Psychology,Social Sciences,2007,82698,81313,51.8,32.9,14.8,0.4,1,1.7
+Psychology,Social Sciences,2008,91011,89702,51.2,33.2,15.2,0.5,1,1.4
+Psychology,Social Sciences,2009,98952,97670,51.2,33.1,15.2,0.5,1,1.3
+Psychology,Social Sciences,2010,106955,105703,50.3,33.4,15.8,0.6,1,1.2
+Psychology,Social Sciences,2011,114970,113839,49.2,33.8,16.5,0.5,2,1.0
+Psychology,Social Sciences,2012,123097,121970,48.3,34.4,16.8,0.6,2,0.9
+Psychology,Social Sciences,2013,131465,130344,46.7,35.0,17.7,0.6,2,0.9
+Psychology,Social Sciences,2014,139906,138657,45.8,35.5,18.1,0.7,2,0.9
+Psychology,Social Sciences,2015,148677,147379,44.6,36.3,18.4,0.7,2,0.9
+Psychology,Social Sciences,2016,149371,147920,42.1,37.4,19.7,0.8,2,1.0
+Psychology,Social Sciences,2017,148757,147427,40.5,38.3,20.4,0.8,2,0.9
+Psychology,Social Sciences,2018,149352,148036,38.2,39.5,21.4,1.0,2,0.9
+Psychology,Social Sciences,2019,160033,157466,37.2,39.7,22.1,1.0,2,1.6
+Psychology,Social Sciences,2020,175756,173171,34.0,39.9,24.7,1.5,2,1.5
+Psychology,Social Sciences,2021,173607,171884,29.1,40.4,28.5,2.0,2,1.0
+Psychology,Social Sciences,2022,160948,159177,26.6,41.1,30.2,2.2,3,1.1
+Psychology,Social Sciences,2023,169699,168098,27.5,41.3,29.2,2.0,2,0.9
+Psychology,Social Sciences,2024,187141,185454,26.3,42.2,29.4,2.1,3,0.9
+Psychology,Social Sciences,2025,223235,221422,27.1,41.8,29.1,2.0,2,0.8
+Social Sciences,Social Sciences,1950,21640,18086,86.7,12.1,1.1,0.1,1,16.4
+Social Sciences,Social Sciences,1951,21806,18142,85.2,13.5,1.2,0.1,1,16.8
+Social Sciences,Social Sciences,1952,22626,19212,85.5,13.3,1.1,0.1,1,15.1
+Social Sciences,Social Sciences,1953,23598,19871,84.1,14.6,1.2,0.1,1,15.8
+Social Sciences,Social Sciences,1954,24217,20545,84.7,14.0,1.2,0.1,1,15.2
+Social Sciences,Social Sciences,1955,24352,20480,84.7,13.8,1.4,0.1,1,15.9
+Social Sciences,Social Sciences,1956,24557,20782,85.0,13.0,1.8,0.2,1,15.4
+Social Sciences,Social Sciences,1957,26252,21740,84.4,14.0,1.5,0.1,1,17.2
+Social Sciences,Social Sciences,1958,27199,23230,84.2,14.3,1.4,0.2,1,14.6
+Social Sciences,Social Sciences,1959,28416,24785,84.5,14.0,1.3,0.2,1,12.8
+Social Sciences,Social Sciences,1960,32188,28108,85.0,13.2,1.7,0.1,1,12.7
+Social Sciences,Social Sciences,1961,31949,27660,84.1,14.3,1.5,0.2,1,13.4
+Social Sciences,Social Sciences,1962,33294,28981,84.4,14.0,1.4,0.2,1,13.0
+Social Sciences,Social Sciences,1963,36566,31272,83.8,14.4,1.7,0.1,1,14.5
+Social Sciences,Social Sciences,1964,37807,32968,83.8,14.5,1.6,0.1,1,12.8
+Social Sciences,Social Sciences,1965,41337,36395,83.3,15.0,1.6,0.1,1,12.0
+Social Sciences,Social Sciences,1966,44599,39163,82.9,15.3,1.7,0.1,1,12.2
+Social Sciences,Social Sciences,1967,48558,42778,83.1,15.2,1.6,0.1,1,11.9
+Social Sciences,Social Sciences,1968,56446,49767,83.2,15.2,1.4,0.1,1,11.8
+Social Sciences,Social Sciences,1969,61150,55615,83.1,15.3,1.5,0.1,1,9.1
+Social Sciences,Social Sciences,1970,70560,65094,83.1,15.0,1.8,0.1,1,7.7
+Social Sciences,Social Sciences,1971,69020,63461,82.5,15.9,1.5,0.1,1,8.1
+Social Sciences,Social Sciences,1972,72238,66486,82.8,15.8,1.3,0.1,1,8.0
+Social Sciences,Social Sciences,1973,72926,67139,82.1,16.2,1.6,0.1,1,7.9
+Social Sciences,Social Sciences,1974,73128,67036,81.6,16.7,1.7,0.1,1,8.3
+Social Sciences,Social Sciences,1975,76812,70841,80.7,17.4,1.8,0.1,1,7.8
+Social Sciences,Social Sciences,1976,79698,73743,80.0,18.0,1.9,0.1,1,7.5
+Social Sciences,Social Sciences,1977,84304,77550,78.7,19.2,2.1,0.1,1,8.0
+Social Sciences,Social Sciences,1978,89252,82585,78.4,19.4,2.2,0.1,1,7.5
+Social Sciences,Social Sciences,1979,92066,85683,78.0,19.7,2.2,0.1,1,6.9
+Social Sciences,Social Sciences,1980,98362,92148,77.8,19.8,2.3,0.1,1,6.3
+Social Sciences,Social Sciences,1981,99451,93286,77.7,19.8,2.4,0.1,1,6.2
+Social Sciences,Social Sciences,1982,101011,95066,78.2,19.3,2.4,0.1,1,5.9
+Social Sciences,Social Sciences,1983,104075,98001,78.3,19.2,2.4,0.1,1,5.8
+Social Sciences,Social Sciences,1984,106549,100237,77.5,19.9,2.5,0.1,1,5.9
+Social Sciences,Social Sciences,1985,111300,104961,77.7,19.7,2.5,0.1,1,5.7
+Social Sciences,Social Sciences,1986,115856,109398,77.9,19.5,2.5,0.1,1,5.6
+Social Sciences,Social Sciences,1987,120686,114087,78.4,18.9,2.5,0.1,1,5.5
+Social Sciences,Social Sciences,1988,125210,118927,77.7,19.4,2.7,0.1,1,5.0
+Social Sciences,Social Sciences,1989,135252,129179,77.6,19.5,2.8,0.1,1,4.5
+Social Sciences,Social Sciences,1990,144839,138645,76.8,20.1,3.0,0.1,1,4.3
+Social Sciences,Social Sciences,1991,151073,145024,77.1,19.7,3.0,0.1,1,4.0
+Social Sciences,Social Sciences,1992,160837,154330,77.5,19.6,2.9,0.1,1,4.0
+Social Sciences,Social Sciences,1993,170196,163837,76.9,20.0,3.0,0.1,1,3.7
+Social Sciences,Social Sciences,1994,190083,183544,77.0,19.9,3.0,0.1,1,3.4
+Social Sciences,Social Sciences,1995,201401,194851,76.7,20.0,3.2,0.1,1,3.3
+Social Sciences,Social Sciences,1996,226500,219895,77.0,19.7,3.2,0.1,1,2.9
+Social Sciences,Social Sciences,1997,248419,241316,77.6,19.1,3.2,0.1,1,2.9
+Social Sciences,Social Sciences,1998,261071,253738,77.1,19.5,3.2,0.1,1,2.8
+Social Sciences,Social Sciences,1999,285199,276625,77.5,19.2,3.2,0.1,1,3.0
+Social Sciences,Social Sciences,2000,335730,327008,77.6,19.1,3.2,0.1,1,2.6
+Social Sciences,Social Sciences,2001,365719,356585,78.3,18.4,3.2,0.1,1,2.5
+Social Sciences,Social Sciences,2002,398369,389169,78.0,18.6,3.2,0.1,1,2.3
+Social Sciences,Social Sciences,2003,434671,425502,78.0,18.6,3.3,0.1,1,2.1
+Social Sciences,Social Sciences,2004,471575,462342,77.6,18.7,3.6,0.1,1,2.0
+Social Sciences,Social Sciences,2005,518173,508539,77.2,19.0,3.7,0.1,1,1.9
+Social Sciences,Social Sciences,2006,564292,553558,76.5,19.4,4.0,0.1,1,1.9
+Social Sciences,Social Sciences,2007,609854,598469,76.0,19.7,4.2,0.2,1,1.9
+Social Sciences,Social Sciences,2008,664934,653631,75.6,20.0,4.2,0.2,1,1.7
+Social Sciences,Social Sciences,2009,727173,716295,75.0,20.5,4.3,0.2,1,1.5
+Social Sciences,Social Sciences,2010,786630,775984,74.3,21.0,4.5,0.2,1,1.4
+Social Sciences,Social Sciences,2011,851608,839608,73.5,21.5,4.8,0.2,1,1.4
+Social Sciences,Social Sciences,2012,891971,880935,72.1,22.7,5.1,0.2,1,1.2
+Social Sciences,Social Sciences,2013,934222,922769,70.4,24.0,5.4,0.2,1,1.2
+Social Sciences,Social Sciences,2014,995687,982745,69.6,24.6,5.6,0.2,1,1.3
+Social Sciences,Social Sciences,2015,1037783,1022920,68.0,25.8,6.0,0.2,1,1.4
+Social Sciences,Social Sciences,2016,988532,969337,65.2,27.7,6.9,0.3,1,1.9
+Social Sciences,Social Sciences,2017,918837,903069,62.4,29.7,7.5,0.3,1,1.7
+Social Sciences,Social Sciences,2018,919325,902903,60.1,31.4,8.2,0.3,1,1.8
+Social Sciences,Social Sciences,2019,965482,948547,58.3,32.6,8.8,0.3,1,1.8
+Social Sciences,Social Sciences,2020,1039208,1021803,55.6,34.0,10.0,0.4,1,1.7
+Social Sciences,Social Sciences,2021,976243,958284,50.1,37.2,12.2,0.5,1,1.8
+Social Sciences,Social Sciences,2022,869381,851227,45.7,39.5,14.2,0.6,2,2.1
+Social Sciences,Social Sciences,2023,966118,949596,44.6,40.0,14.9,0.6,2,1.7
+Social Sciences,Social Sciences,2024,1076963,1059721,42.4,40.6,16.4,0.6,2,1.6
+Social Sciences,Social Sciences,2025,1313885,1287671,42.8,40.0,16.6,0.6,2,2.0
+Veterinary,Health Sciences,1950,596,572,70.8,24.8,4.4,0.0,1,4.0
+Veterinary,Health Sciences,1951,486,457,62.4,31.3,6.3,0.0,1,6.0
+Veterinary,Health Sciences,1952,417,383,62.9,32.9,4.2,0.0,1,8.2
+Veterinary,Health Sciences,1953,387,356,57.3,38.2,4.2,0.3,1,8.0
+Veterinary,Health Sciences,1954,410,381,55.9,38.3,5.8,0.0,1,7.1
+Veterinary,Health Sciences,1955,395,386,59.8,33.4,6.7,0.0,1,2.3
+Veterinary,Health Sciences,1956,445,423,54.1,38.1,7.8,0.0,1,4.9
+Veterinary,Health Sciences,1957,461,439,51.9,41.9,5.9,0.2,1,4.8
+Veterinary,Health Sciences,1958,516,493,54.8,36.5,8.1,0.6,1,4.5
+Veterinary,Health Sciences,1959,470,446,59.2,31.2,9.6,0.0,1,5.1
+Veterinary,Health Sciences,1960,754,711,58.5,35.4,6.0,0.0,1,5.7
+Veterinary,Health Sciences,1961,609,582,61.0,32.3,6.7,0.0,1,4.4
+Veterinary,Health Sciences,1962,566,537,60.9,32.6,6.5,0.0,1,5.1
+Veterinary,Health Sciences,1963,670,626,57.7,35.9,6.4,0.0,1,6.6
+Veterinary,Health Sciences,1964,678,656,50.5,40.5,8.8,0.2,1,3.2
+Veterinary,Health Sciences,1965,885,848,53.4,39.2,7.4,0.0,1,4.2
+Veterinary,Health Sciences,1966,958,918,53.6,36.6,9.7,0.1,1,4.2
+Veterinary,Health Sciences,1967,997,966,50.8,41.3,7.9,0.0,1,3.1
+Veterinary,Health Sciences,1968,1030,1000,55.0,36.9,8.1,0.0,1,2.9
+Veterinary,Health Sciences,1969,1184,1148,54.3,38.8,7.0,0.0,1,3.0
+Veterinary,Health Sciences,1970,1530,1497,47.0,41.8,11.2,0.0,2,2.2
+Veterinary,Health Sciences,1971,1328,1295,44.1,42.8,13.1,0.1,2,2.5
+Veterinary,Health Sciences,1972,1454,1416,43.2,43.4,13.4,0.0,2,2.6
+Veterinary,Health Sciences,1973,1354,1311,50.0,38.1,11.7,0.2,1,3.2
+Veterinary,Health Sciences,1974,1342,1305,47.0,41.2,11.6,0.1,2,2.8
+Veterinary,Health Sciences,1975,1421,1365,45.4,41.5,13.0,0.1,2,3.9
+Veterinary,Health Sciences,1976,1423,1380,45.9,40.9,13.1,0.1,2,3.0
+Veterinary,Health Sciences,1977,1511,1463,41.0,44.4,14.6,0.0,2,3.2
+Veterinary,Health Sciences,1978,1666,1583,40.2,43.3,16.4,0.0,2,5.0
+Veterinary,Health Sciences,1979,1658,1565,42.3,41.5,16.0,0.1,2,5.6
+Veterinary,Health Sciences,1980,2075,1988,40.7,43.2,15.9,0.2,2,4.2
+Veterinary,Health Sciences,1981,1824,1687,39.2,43.2,17.4,0.1,2,7.5
+Veterinary,Health Sciences,1982,1737,1632,37.8,42.3,19.5,0.4,2,6.0
+Veterinary,Health Sciences,1983,1922,1827,38.7,42.3,18.9,0.1,2,4.9
+Veterinary,Health Sciences,1984,2159,2053,38.3,42.0,19.5,0.2,2,4.9
+Veterinary,Health Sciences,1985,2156,2044,35.5,43.8,20.6,0.1,2,5.2
+Veterinary,Health Sciences,1986,2298,2218,35.6,42.8,21.5,0.1,2,3.5
+Veterinary,Health Sciences,1987,2259,2164,34.6,41.9,23.4,0.1,2,4.2
+Veterinary,Health Sciences,1988,2301,2213,33.0,38.9,28.0,0.1,2,3.8
+Veterinary,Health Sciences,1989,2686,2568,33.9,40.6,25.2,0.3,2,4.4
+Veterinary,Health Sciences,1990,3253,3154,32.9,41.2,25.6,0.3,2,3.0
+Veterinary,Health Sciences,1991,2759,2639,31.3,38.8,29.6,0.4,2,4.3
+Veterinary,Health Sciences,1992,2903,2788,33.3,37.8,28.6,0.4,2,4.0
+Veterinary,Health Sciences,1993,3070,2909,31.3,38.4,29.9,0.4,2,5.2
+Veterinary,Health Sciences,1994,3214,3062,31.1,37.1,31.3,0.5,2,4.7
+Veterinary,Health Sciences,1995,3184,3069,28.1,38.3,32.6,1.0,3,3.6
+Veterinary,Health Sciences,1996,3296,3181,28.2,37.7,33.2,0.9,3,3.5
+Veterinary,Health Sciences,1997,3307,3171,28.4,36.5,34.5,0.6,3,4.1
+Veterinary,Health Sciences,1998,3412,3255,27.5,36.4,35.3,0.8,3,4.6
+Veterinary,Health Sciences,1999,3575,3438,25.8,35.9,37.6,0.8,3,3.8
+Veterinary,Health Sciences,2000,3940,3769,24.9,36.6,37.7,0.7,3,4.3
+Veterinary,Health Sciences,2001,4036,3860,28.0,33.0,38.0,1.0,3,4.4
+Veterinary,Health Sciences,2002,4293,4137,28.7,32.8,37.6,0.9,3,3.6
+Veterinary,Health Sciences,2003,4571,4439,29.5,30.6,39.1,0.8,3,2.9
+Veterinary,Health Sciences,2004,5276,5115,26.5,31.1,41.4,1.0,3,3.1
+Veterinary,Health Sciences,2005,5585,5408,29.0,30.3,39.4,1.3,3,3.2
+Veterinary,Health Sciences,2006,6149,5967,28.5,30.4,40.1,1.1,3,3.0
+Veterinary,Health Sciences,2007,6530,6346,29.2,29.2,40.5,1.1,3,2.8
+Veterinary,Health Sciences,2008,7278,7115,30.4,27.1,41.4,1.1,3,2.2
+Veterinary,Health Sciences,2009,8328,8146,29.0,29.2,40.4,1.4,3,2.2
+Veterinary,Health Sciences,2010,8935,8667,28.5,27.3,42.7,1.4,3,3.0
+Veterinary,Health Sciences,2011,8175,7936,27.9,27.8,42.9,1.4,3,2.9
+Veterinary,Health Sciences,2012,8370,8132,27.7,27.0,43.8,1.5,3,2.8
+Veterinary,Health Sciences,2013,8324,8087,25.4,27.0,46.0,1.6,3,2.8
+Veterinary,Health Sciences,2014,8707,8483,26.0,26.5,45.9,1.5,3,2.6
+Veterinary,Health Sciences,2015,8691,8448,26.0,27.4,44.6,2.0,3,2.8
+Veterinary,Health Sciences,2016,8801,8498,23.4,27.0,47.7,1.9,3,3.4
+Veterinary,Health Sciences,2017,9311,9027,24.3,25.5,48.2,2.1,4,3.1
+Veterinary,Health Sciences,2018,9294,9028,21.9,26.1,49.8,2.1,4,2.9
+Veterinary,Health Sciences,2019,8747,8505,20.5,26.1,50.9,2.5,4,2.8
+Veterinary,Health Sciences,2020,8469,8260,18.8,24.6,53.6,3.0,4,2.5
+Veterinary,Health Sciences,2021,8187,7944,13.6,25.9,57.0,3.5,4,3.0
+Veterinary,Health Sciences,2022,7677,7490,10.9,26.6,58.9,3.7,4,2.4
+Veterinary,Health Sciences,2023,7996,7790,11.4,27.4,57.5,3.7,4,2.6
+Veterinary,Health Sciences,2024,9015,8754,11.4,26.4,58.3,3.9,4,2.9
+Veterinary,Health Sciences,2025,9820,9601,10.9,26.2,58.3,4.6,4,2.2
