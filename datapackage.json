@@ -214,176 +214,130 @@
     {
       "name": "single-author",
       "title": "Single-author articles are a minority in 25 of 26 fields in 2025; the humanities are the exception",
-      "resourceName": "single-author-share",
-      "specType": "plot",
+      "specType": "vega-lite",
       "spec": {
+        "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+        "width": "container",
         "height": 380,
-        "marginLeft": 44,
-        "x": {
-          "tickFormat": "d",
-          "label": null
-        },
-        "y": {
-          "grid": true,
-          "domain": [
-            0,
-            100
-          ],
-          "label": "Single-author articles, % of those with recorded authors"
-        },
-        "marks": [
-          {
-            "type": "line",
-            "x": "year",
-            "y": "all_fields",
-            "stroke": "#111827",
-            "strokeWidth": 2.5
-          },
-          {
-            "type": "line",
-            "x": "year",
-            "y": "physics",
-            "stroke": "#1d4ed8",
-            "strokeWidth": 1.5
-          },
-          {
-            "type": "line",
-            "x": "year",
-            "y": "medicine",
-            "stroke": "#b91c1c",
-            "strokeWidth": 1.5
-          },
-          {
-            "type": "line",
-            "x": "year",
-            "y": "mathematics",
-            "stroke": "#7c3aed",
-            "strokeWidth": 1.5
-          },
-          {
-            "type": "line",
-            "x": "year",
-            "y": "economics",
-            "stroke": "#047857",
-            "strokeWidth": 1.5
-          },
-          {
-            "type": "line",
-            "x": "year",
-            "y": "arts_humanities",
-            "stroke": "#b45309",
-            "strokeWidth": 1.5
-          },
-          {
-            "type": "text",
-            "staticData": [
-              {
-                "year": 1985,
-                "v": 43.1,
-                "t": "All fields (25% in 2025)"
-              }
-            ],
-            "x": "year",
-            "y": "v",
-            "text": "t",
-            "dx": 0,
-            "dy": -8,
-            "textAnchor": "middle",
-            "fontSize": 11,
-            "fill": "#111827"
-          },
-          {
-            "type": "text",
-            "staticData": [
-              {
-                "year": 1985,
-                "v": 33.5,
-                "t": "Physics (16% in 2025)"
-              }
-            ],
-            "x": "year",
-            "y": "v",
-            "text": "t",
-            "dx": 0,
-            "dy": -8,
-            "textAnchor": "middle",
-            "fontSize": 11,
-            "fill": "#1d4ed8"
-          },
-          {
-            "type": "text",
-            "staticData": [
-              {
-                "year": 1985,
-                "v": 24.9,
-                "t": "Medicine (12% in 2025)"
-              }
-            ],
-            "x": "year",
-            "y": "v",
-            "text": "t",
-            "dx": 0,
-            "dy": -8,
-            "textAnchor": "middle",
-            "fontSize": 11,
-            "fill": "#b91c1c"
-          },
-          {
-            "type": "text",
-            "staticData": [
-              {
-                "year": 1985,
-                "v": 66.5,
-                "t": "Maths (27% in 2025)"
-              }
-            ],
-            "x": "year",
-            "y": "v",
-            "text": "t",
-            "dx": 0,
-            "dy": -8,
-            "textAnchor": "middle",
-            "fontSize": 11,
-            "fill": "#7c3aed"
-          },
-          {
-            "type": "text",
-            "staticData": [
-              {
-                "year": 1985,
-                "v": 73.2,
-                "t": "Economics (36% in 2025)"
-              }
-            ],
-            "x": "year",
-            "y": "v",
-            "text": "t",
-            "dx": 0,
-            "dy": -8,
-            "textAnchor": "middle",
-            "fontSize": 11,
-            "fill": "#047857"
-          },
-          {
-            "type": "text",
-            "staticData": [
-              {
-                "year": 1985,
-                "v": 83.4,
-                "t": "Humanities (71% in 2025)"
-              }
-            ],
-            "x": "year",
-            "y": "v",
-            "text": "t",
-            "dx": 0,
-            "dy": -8,
-            "textAnchor": "middle",
-            "fontSize": 11,
-            "fill": "#b45309"
+        "data": {
+          "url": "data/single-author-share.csv",
+          "format": {
+            "type": "csv"
           }
-        ]
-      }
+        },
+        "transform": [
+          {
+            "fold": [
+              "arts_humanities",
+              "economics",
+              "mathematics",
+              "all_fields",
+              "physics",
+              "medicine"
+            ],
+            "as": [
+              "key",
+              "val"
+            ]
+          },
+          {
+            "calculate": "toNumber(datum.val)",
+            "as": "share"
+          },
+          {
+            "calculate": "toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "datum.key=='arts_humanities' ? 'Humanities (71% in 2025)' : datum.key=='economics' ? 'Economics (36%)' : datum.key=='mathematics' ? 'Maths (27%)' : datum.key=='all_fields' ? 'All fields (25%)' : datum.key=='physics' ? 'Physics (16%)' : datum.key=='medicine' ? 'Medicine (12%)' : datum.key",
+            "as": "field"
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "strokeWidth": 1.8
+        },
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "title": null,
+            "axis": {
+              "format": "d"
+            },
+            "scale": {
+              "domain": [
+                1950,
+                2025
+              ],
+              "nice": false
+            }
+          },
+          "y": {
+            "field": "share",
+            "type": "quantitative",
+            "title": "Single-author articles, % of those with recorded authors",
+            "scale": {
+              "domain": [
+                0,
+                100
+              ]
+            }
+          },
+          "color": {
+            "field": "field",
+            "type": "nominal",
+            "title": null,
+            "legend": {
+              "orient": "top",
+              "columns": 3
+            },
+            "scale": {
+              "domain": [
+                "Humanities (71% in 2025)",
+                "Economics (36%)",
+                "Maths (27%)",
+                "All fields (25%)",
+                "Physics (16%)",
+                "Medicine (12%)"
+              ],
+              "range": [
+                "#b45309",
+                "#047857",
+                "#7c3aed",
+                "#111827",
+                "#1d4ed8",
+                "#b91c1c"
+              ]
+            }
+          },
+          "strokeWidth": {
+            "condition": {
+              "test": "datum.key=='all_fields'",
+              "value": 3
+            },
+            "value": 1.6
+          },
+          "tooltip": [
+            {
+              "field": "field",
+              "title": "Field"
+            },
+            {
+              "field": "yr",
+              "title": "Year"
+            },
+            {
+              "field": "share",
+              "title": "Single-author %",
+              "format": ".0f"
+            }
+          ]
+        }
+      },
+      "resources": [
+        "single-author-share"
+      ]
     }
   ]
 }
