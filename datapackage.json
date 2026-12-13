@@ -219,7 +219,6 @@
       "spec": {
         "height": 380,
         "marginLeft": 44,
-        "marginRight": 110,
         "x": {
           "tickFormat": "d",
           "label": null
@@ -279,17 +278,17 @@
             "type": "text",
             "staticData": [
               {
-                "year": 2025,
-                "v": 25.3,
-                "t": "All fields 25%"
+                "year": 1985,
+                "v": 43.1,
+                "t": "All fields (25% in 2025)"
               }
             ],
             "x": "year",
             "y": "v",
             "text": "t",
-            "dx": 6,
-            "dy": 6,
-            "textAnchor": "start",
+            "dx": 0,
+            "dy": -8,
+            "textAnchor": "middle",
             "fontSize": 11,
             "fill": "#111827"
           },
@@ -297,17 +296,17 @@
             "type": "text",
             "staticData": [
               {
-                "year": 2025,
-                "v": 16.4,
-                "t": "Physics 16%"
+                "year": 1985,
+                "v": 33.5,
+                "t": "Physics (16% in 2025)"
               }
             ],
             "x": "year",
             "y": "v",
             "text": "t",
-            "dx": 6,
-            "dy": 0,
-            "textAnchor": "start",
+            "dx": 0,
+            "dy": -8,
+            "textAnchor": "middle",
             "fontSize": 11,
             "fill": "#1d4ed8"
           },
@@ -315,17 +314,17 @@
             "type": "text",
             "staticData": [
               {
-                "year": 2025,
-                "v": 11.7,
-                "t": "Medicine 12%"
+                "year": 1985,
+                "v": 24.9,
+                "t": "Medicine (12% in 2025)"
               }
             ],
             "x": "year",
             "y": "v",
             "text": "t",
-            "dx": 6,
-            "dy": 4,
-            "textAnchor": "start",
+            "dx": 0,
+            "dy": -8,
+            "textAnchor": "middle",
             "fontSize": 11,
             "fill": "#b91c1c"
           },
@@ -333,17 +332,17 @@
             "type": "text",
             "staticData": [
               {
-                "year": 2025,
-                "v": 26.8,
-                "t": "Maths 27%"
+                "year": 1985,
+                "v": 66.5,
+                "t": "Maths (27% in 2025)"
               }
             ],
             "x": "year",
             "y": "v",
             "text": "t",
-            "dx": 6,
-            "dy": -6,
-            "textAnchor": "start",
+            "dx": 0,
+            "dy": -8,
+            "textAnchor": "middle",
             "fontSize": 11,
             "fill": "#7c3aed"
           },
@@ -351,17 +350,17 @@
             "type": "text",
             "staticData": [
               {
-                "year": 2025,
-                "v": 36.3,
-                "t": "Economics 36%"
+                "year": 1985,
+                "v": 73.2,
+                "t": "Economics (36% in 2025)"
               }
             ],
             "x": "year",
             "y": "v",
             "text": "t",
-            "dx": 6,
-            "dy": 0,
-            "textAnchor": "start",
+            "dx": 0,
+            "dy": -8,
+            "textAnchor": "middle",
             "fontSize": 11,
             "fill": "#047857"
           },
@@ -369,17 +368,17 @@
             "type": "text",
             "staticData": [
               {
-                "year": 2025,
-                "v": 70.8,
-                "t": "Humanities 71%"
+                "year": 1985,
+                "v": 83.4,
+                "t": "Humanities (71% in 2025)"
               }
             ],
             "x": "year",
             "y": "v",
             "text": "t",
-            "dx": 6,
-            "dy": 0,
-            "textAnchor": "start",
+            "dx": 0,
+            "dy": -8,
+            "textAnchor": "middle",
             "fontSize": 11,
             "fill": "#b45309"
           }
