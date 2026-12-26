@@ -1,10 +1,10 @@
-Single-author papers have gone from the norm to a small minority in almost every field of research. In 1950 most articles in core journals had a single author: 64% in physics, 57% in medicine and 87% in mathematics. By 2025 those shares were 9%, 6% and 21%. The humanities are the exception: just over half of articles (53%) still have one author, down from 80%. This dataset counts articles by number of authors for every year from 1950 to 2025, overall and for 26 fields, from [OpenAlex](https://openalex.org/), the open catalogue of scholarly works.
+Single-author papers have gone from the norm to a minority in almost every field of research. In 1950 most articles in core journals had a single author: 64% in physics, 57% in medicine and 87% in mathematics. By 2025 those shares were 9%, 6% and 21%. The humanities are the exception: just over half of articles (53%) still have one author, down from 80%. This dataset counts articles by number of authors for every year from 1950 to 2025, overall and for 26 fields, from [OpenAlex](https://openalex.org/), the open catalogue of scholarly works.
 
 ## What stands out
 
 - **Single authors are a minority in 25 of 26 fields.** In core journals their share fell from 63% of all articles in 1950 to 9% in 2025.
-- **Physics and medicine moved first**; mathematics, economics and computer science came later. In 2000 just over half of economics articles (52%) still had one author; in 2025 it was 22%.
-- **The humanities started late.** About three-quarters of their articles had a single author until about 2010; by 2025 it was 53%.
+- **Chemistry, physics and medicine moved early**; mathematics, economics and computer science came later. By 1980 single authors wrote 12% of chemistry articles, 32% in physics and 27% in medicine, against 67% in mathematics. In 2000 just over half of economics articles (52%) still had one author; in 2025 it was 22%.
+- **The humanities started late.** The single-author share was still 73% in 2010, little changed from 78% in 1970; by 2025 it was 53%.
 - **Big teams are now common.** One medical article in six (17%) has more than ten authors, and one in five in immunology and in biochemistry and genetics.
 
 These figures are for core journals. The full catalogue gives higher shares for single authors, because it files newsletters, trade papers and repository items as articles: see the caveats.
@@ -23,7 +23,7 @@ These figures are for core journals. The full catalogue gives higher shares for 
 
 - **The full catalogue overstates single authorship.** OpenAlex files newsletters, trade papers, repository items and many small journals' back files as articles. In economics it puts single authors at 70% in 2000, against 52% in core journals and 56% in [Jones (2021)](https://doi.org/10.1257/jep.35.2.191); in medicine it shows a rise between 1990 and 2010 that core journals do not. Core journals are those on the CWTS Core sources list, as marked by OpenAlex; the list favours international, mostly English-language journals, which matters most for the humanities.
 - **Treat 2025 in the full catalogue as provisional.** Its single-author share jumps in 2025 (physics from 12% to 16%) with no such jump in core journals. Use 2024 as its latest year.
-- **Compare within a field.** The mix of fields in OpenAlex changes over time: in the full catalogue the all-fields share of single authors rises from 42% in 1990 to 48% in 2010 because mostly single-author fields such as the humanities make up a larger share of articles in those years, while within most fields the share falls. OpenAlex's coverage and its classification of topics also change.
+- **Compare within a field.** The mix of fields in OpenAlex changes over time: in the full catalogue the all-fields share of single authors rises from 42% in 1990 to 48% in 2010, partly because mostly single-author fields such as the humanities make up a larger share of articles in those years and partly because of the non-journal items described above. In core journals it falls, from 28% to 18%. OpenAlex's coverage and its classification of topics also change.
 - **Author counts are recorded authorships**, from OpenAlex's metadata, and can include organisations as authors; they do not count everyone who did the research. Partly missing bylines can make an article look single-authored. About 2% of recent articles (11% of those from 1950) have no author recorded and are left out of the shares.
 - Counts for 2025 may still grow a little as OpenAlex indexes late records.
 

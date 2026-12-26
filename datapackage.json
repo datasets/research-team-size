@@ -1,7 +1,7 @@
 {
   "name": "research-team-size",
   "title": "Research Team Size: Journal Articles by Number of Authors, by Field, 1950-2025",
-  "description": "Single-author papers have gone from the norm to a small minority in almost every field. In core journals in 1950, 64% of physics articles had one author, 57% in medicine and 87% in mathematics; by 2025 the shares were 9%, 6% and 21%. The humanities are the exception, at 53%. Counts of articles by number of authors for 26 fields and every year from 1950 to 2025, from OpenAlex, the open catalogue of scholarly works.",
+  "description": "Single-author papers have gone from the norm to a minority in almost every field. In core journals in 1950, 64% of physics articles had one author, 57% in medicine and 87% in mathematics; by 2025 the shares were 9%, 6% and 21%. The humanities are the exception, at 53%. Counts of articles by number of authors for 26 fields and every year from 1950 to 2025, from OpenAlex, the open catalogue of scholarly works.",
   "status": "structured",
   "version": "2026.12.1",
   "keywords": [
@@ -302,7 +302,7 @@
   "views": [
     {
       "name": "single-author",
-      "title": "Lone authors are now rare in every field but the humanities",
+      "title": "Single authors are now a minority in every field but the humanities",
       "specType": "vega-lite",
       "spec": {
         "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
