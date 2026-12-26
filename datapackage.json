@@ -379,7 +379,7 @@
             "title": null,
             "legend": {
               "orient": "top",
-              "columns": 3
+              "columns": 2
             },
             "scale": {
               "domain": [
