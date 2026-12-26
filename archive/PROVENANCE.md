@@ -6,6 +6,7 @@ Retrieved 2026-12-13 by `scripts/fetch.py` from the OpenAlex API (`https://api.o
 |---|---|---|
 | `raw/fields.json` | `/fields?per_page=50` | OpenAlex's 26 fields: id, name, domain. |
 | `raw/counts.json` (normalised extract: response metadata dropped, counts restructured) | `/works?filter=type:article,publication_year:1950-2025,authors_count:<n>[,primary_topic.field.id:<id>]&group_by=publication_year` for n = 0 to 10 and >10, for all works and each field | Key `<field id or all>|<n>`: total count and counts by publication year. |
+| `raw/counts-core.json` | The same query with `primary_location.source.is_core:true`, for authors >0, 1 and >10 | Retrieved 2026-12-26 by `scripts/fetch_core.py`; 81 requests. |
 
 ## What the build does
 

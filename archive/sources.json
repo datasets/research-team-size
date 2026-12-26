@@ -11,6 +11,12 @@
       "name": "raw/fields.json",
       "bytes": 3143,
       "sha256": "8a6a0fa8ebbc5ff8b951150928ef4b31e2f678ca3b4eafd17c8faebc201f6a21"
+    },
+    {
+      "name": "raw/counts-core.json",
+      "bytes": 84378,
+      "sha256": "b371a5fa578d37dd6e13ed610a17c6022c59038298e5bed8d2a6bd52febacbf8",
+      "retrieved": "2026-12-26"
     }
   ]
 }

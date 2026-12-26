@@ -65,6 +65,19 @@ write("team-size.csv", list(summary[0]), summary)
 chart = [dict(year=y, **{short: solo[(fid, y)] for fid, short in CHART}) for y in range(FIRST, LAST + 1)]
 write("single-author-share.csv", ["year"] + [s for _, s in CHART], chart)
 
+# Core journals only (OpenAlex is_core; see scripts/fetch_core.py): the full catalogue also holds newsletters, repository
+# items and trade papers filed as articles, which inflate single-author shares.
+core = json.loads((RAW / "counts-core.json").read_text())
+crow, csolo = [], {}
+for fid in order:
+    for y in range(FIRST, LAST + 1):
+        known, one, big = (core[f"{fid}|{b}"]["groups"].get(str(y), 0) for b in (">0", "1", ">10"))
+        assert known >= one + big and known <= sum(counts[f"{fid}|{b}"]["groups"].get(str(y), 0) for b in BUCKETS[1:]) * 1.05, (fid, y)
+        crow.append(dict(field=names[fid][0], year=y, articles_with_authors=known, one_author_pct=pct(one, known), eleven_plus_pct=pct(big, known)))
+        csolo[(fid, y)] = pct(one, known)
+write("core-journals.csv", list(crow[0]), crow)
+write("single-author-share-core.csv", ["year"] + [s for _, s in CHART], [dict(year=y, **{short: csolo[(fid, y)] for fid, short in CHART}) for y in range(FIRST, LAST + 1)])
+
 # Checks: every bucket's yearly groups add up to the bucket total, fields add up to roughly "all"
 # (works without a primary topic are in "all" only), shares add up to 100.
 for key, v in counts.items():

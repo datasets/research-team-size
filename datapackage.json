@@ -1,9 +1,9 @@
 {
   "name": "research-team-size",
   "title": "Research Team Size: Journal Articles by Number of Authors, by Field, 1950-2025",
-  "description": "Single-author papers have gone from the norm to a minority in almost every field. In 1950 most journal articles with recorded authors had one author: 64% in physics, 63% in medicine, 89% in mathematics. By 2025 the shares were 16%, 12% and 27%, and about 12% of medicine articles had more than ten authors. The humanities remain mostly single-authored, at 71%. Counts of journal articles by number of authors for 26 fields and every year from 1950 to 2025, from OpenAlex, the open catalogue of scholarly works.",
+  "description": "Single-author papers have gone from the norm to a small minority in almost every field. In core journals in 1950, 64% of physics articles had one author, 57% in medicine and 87% in mathematics; by 2025 the shares were 9%, 6% and 21%. The humanities are the exception, at 53%. Counts of articles by number of authors for 26 fields and every year from 1950 to 2025, from OpenAlex, the open catalogue of scholarly works.",
   "status": "structured",
-  "version": "2026.12.0",
+  "version": "2026.12.1",
   "keywords": [
     "research team size",
     "co-authorship",
@@ -25,7 +25,7 @@
   ],
   "sources": [
     {
-      "title": "OpenAlex works API (OurResearch), journal articles grouped by publication year and number of authors, retrieved 13 December 2026",
+      "title": "OpenAlex works API (OurResearch), journal articles grouped by publication year and number of authors, retrieved 13 December 2026 (core journals 26 December)",
       "path": "https://api.openalex.org/works"
     },
     {
@@ -39,9 +39,98 @@
   },
   "resources": [
     {
+      "path": "data/single-author-share-core.csv",
+      "name": "single-author-share-core",
+      "title": "Share of articles in core journals with a single author, selected fields, 1950-2025",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Publication year."
+          },
+          {
+            "name": "all_fields",
+            "type": "number",
+            "description": "Share of All fields articles in core journals with exactly one author, percent."
+          },
+          {
+            "name": "physics",
+            "type": "number",
+            "description": "Share of Physics and Astronomy articles in core journals with exactly one author, percent."
+          },
+          {
+            "name": "medicine",
+            "type": "number",
+            "description": "Share of Medicine articles in core journals with exactly one author, percent."
+          },
+          {
+            "name": "mathematics",
+            "type": "number",
+            "description": "Share of Mathematics articles in core journals with exactly one author, percent."
+          },
+          {
+            "name": "economics",
+            "type": "number",
+            "description": "Share of Economics, Econometrics and Finance articles in core journals with exactly one author, percent."
+          },
+          {
+            "name": "arts_humanities",
+            "type": "number",
+            "description": "Share of Arts and Humanities articles in core journals with exactly one author, percent."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/core-journals.csv",
+      "name": "core-journals",
+      "title": "Articles in core journals: single-author and large-team shares, by field and year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "field",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "field",
+            "type": "string",
+            "description": "OpenAlex field of the article's primary topic (26 fields), or \"All fields\" for every article, including those without a primary topic."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Publication year."
+          },
+          {
+            "name": "articles_with_authors",
+            "type": "integer",
+            "description": "Articles in core journals (OpenAlex is_core: the CWTS Core sources list) with at least one author recorded; the shares are of these."
+          },
+          {
+            "name": "one_author_pct",
+            "type": "number",
+            "description": "Share of articles with exactly one author among articles with at least one recorded author, percent."
+          },
+          {
+            "name": "eleven_plus_pct",
+            "type": "number",
+            "description": "Share with eleven or more authors among articles with at least one recorded author, percent."
+          }
+        ]
+      }
+    },
+    {
       "path": "data/team-size.csv",
       "name": "team-size",
-      "title": "Share of articles by number of authors, by field and year",
+      "title": "Share of articles by number of authors, by field and year, full catalogue",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "schema": {
@@ -111,7 +200,7 @@
     {
       "path": "data/single-author-share.csv",
       "name": "single-author-share",
-      "title": "Share of articles with a single author, selected fields, 1950-2025",
+      "title": "Share of articles with a single author, selected fields, full catalogue, 1950-2025 (2025 provisional)",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "schema": {
@@ -213,14 +302,14 @@
   "views": [
     {
       "name": "single-author",
-      "title": "Single-author articles are a minority in 25 of 26 fields in 2025; the humanities are the exception",
+      "title": "Lone authors are now rare in every field but the humanities",
       "specType": "vega-lite",
       "spec": {
         "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
         "width": "container",
         "height": 380,
         "data": {
-          "url": "data/single-author-share.csv",
+          "url": "data/single-author-share-core.csv",
           "format": {
             "type": "csv"
           }
@@ -249,7 +338,7 @@
             "as": "yr"
           },
           {
-            "calculate": "datum.key=='arts_humanities' ? 'Humanities (71% in 2025)' : datum.key=='economics' ? 'Economics (36%)' : datum.key=='mathematics' ? 'Maths (27%)' : datum.key=='all_fields' ? 'All fields (25%)' : datum.key=='physics' ? 'Physics (16%)' : datum.key=='medicine' ? 'Medicine (12%)' : datum.key",
+            "calculate": "datum.key=='arts_humanities' ? 'Humanities (53% in 2025)' : datum.key=='economics' ? 'Economics (22%)' : datum.key=='mathematics' ? 'Maths (21%)' : datum.key=='all_fields' ? 'All fields (9%)' : datum.key=='physics' ? 'Physics (9%)' : datum.key=='medicine' ? 'Medicine (6%)' : datum.key",
             "as": "field"
           }
         ],
@@ -276,7 +365,7 @@
           "y": {
             "field": "share",
             "type": "quantitative",
-            "title": "Single-author articles, % of those with recorded authors",
+            "title": "Articles with one author, %",
             "scale": {
               "domain": [
                 0,
@@ -294,12 +383,12 @@
             },
             "scale": {
               "domain": [
-                "Humanities (71% in 2025)",
-                "Economics (36%)",
-                "Maths (27%)",
-                "All fields (25%)",
-                "Physics (16%)",
-                "Medicine (12%)"
+                "Humanities (53% in 2025)",
+                "Economics (22%)",
+                "Maths (21%)",
+                "All fields (9%)",
+                "Physics (9%)",
+                "Medicine (6%)"
               ],
               "range": [
                 "#b45309",
@@ -336,8 +425,9 @@
         }
       },
       "resources": [
-        "single-author-share"
-      ]
+        "single-author-share-core"
+      ],
+      "description": "Share of articles in core journals with a single author, 1950 to 2025."
     }
   ]
 }
